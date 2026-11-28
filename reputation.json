@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T22:15:07Z",
+ "generated": "2026-11-28T22:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3126,
+ "count": 3127,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -16673,6 +16673,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "177.93.61.202",
+   "reputation_score": 25,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-10-28T00:12:58.512218Z",
+   "last_seen": "2026-11-28T22:21:19.252603Z",
+   "asn": "AS262186 TV AZTECA SUCURSAL COLOMBIA",
+   "as_name": "TV AZTECA SUCURSAL COLOMBIA",
+   "country": "CO",
+   "org": "TV AZTECA SUCURSAL COLOMBIA",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "azteca-comunicaciones.com",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "180.76.146.235",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -28475,7 +28493,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
