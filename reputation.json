@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:00:06Z",
+ "generated": "2026-11-28T19:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3124,
@@ -5945,6 +5945,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "193.47.62.149",
+   "reputation_score": 30,
+   "honeypot_attempts": 12,
+   "first_seen": "2026-11-28T18:43:58.712713Z",
+   "last_seen": "2026-11-28T19:06:46.013029Z",
+   "asn": "AS216014 BestDC Limited",
+   "as_name": "BestDC-Limited",
+   "country": "AD",
+   "org": "BestDC Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 12,
+   "command_count": 11,
+   "download_url_count": 0
+  },
+  {
    "ip": "196.188.93.169",
    "reputation_score": 30,
    "honeypot_attempts": 22,
@@ -7793,7 +7811,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -15125,24 +15143,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "193.47.62.149",
-   "reputation_score": 26,
-   "honeypot_attempts": 8,
-   "first_seen": "2026-11-28T18:43:58.712713Z",
-   "last_seen": "2026-11-28T18:58:19.816559Z",
-   "asn": "AS216014 BestDC Limited",
-   "as_name": "BestDC-Limited",
-   "country": "AD",
-   "org": "BestDC Limited",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 10,
-   "command_count": 9,
-   "download_url_count": 0
-  },
-  {
    "ip": "198.12.148.211",
    "reputation_score": 26,
    "honeypot_attempts": 6,
@@ -19475,7 +19475,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -28439,7 +28439,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29231,7 +29231,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -43559,7 +43559,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
