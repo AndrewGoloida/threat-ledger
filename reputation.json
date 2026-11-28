@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T18:45:06Z",
+ "generated": "2026-11-28T19:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3121,
+ "count": 3124,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -15125,6 +15125,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "193.47.62.149",
+   "reputation_score": 26,
+   "honeypot_attempts": 8,
+   "first_seen": "2026-11-28T18:43:58.712713Z",
+   "last_seen": "2026-11-28T18:58:19.816559Z",
+   "asn": "AS216014 BestDC Limited",
+   "as_name": "BestDC-Limited",
+   "country": "AD",
+   "org": "BestDC Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 10,
+   "command_count": 9,
+   "download_url_count": 0
+  },
+  {
    "ip": "198.12.148.211",
    "reputation_score": 26,
    "honeypot_attempts": 6,
@@ -19457,7 +19475,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -20543,6 +20561,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "113.177.27.200",
+   "reputation_score": 23,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-10-27T12:27:18.599294Z",
+   "last_seen": "2026-11-28T18:50:10.346392Z",
+   "asn": "AS45899 VNPT Corp",
+   "as_name": "VNPT-AS-VN",
+   "country": "VN",
+   "org": "VNPT",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "static.vnpt.vn",
+   "creds_tried_count": 3,
+   "command_count": 2,
+   "download_url_count": 0
+  },
+  {
    "ip": "122.114.12.133",
    "reputation_score": 23,
    "honeypot_attempts": 5,
@@ -20612,6 +20648,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "2.228.163.157",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-28T18:45:14.335680Z",
+   "last_seen": "2026-11-28T18:45:49.440215Z",
+   "asn": "AS12874 Fastweb SpA",
+   "as_name": "FASTWEB",
+   "country": "IT",
+   "org": "Fastweb Networks",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "2-228-163-157.ip192.fastwebnet.it",
+   "creds_tried_count": 3,
+   "command_count": 4,
    "download_url_count": 0
   },
   {
@@ -21095,7 +21149,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 3,
    "command_count": 4,
    "download_url_count": 0
@@ -33317,7 +33371,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49355,7 +49409,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "rw-00253-55.247.103.rcil.gov.in",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
