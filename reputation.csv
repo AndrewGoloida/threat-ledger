@@ -84,6 +84,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 109.160.32.157,42,33,2026-09-23T08:30:24.600182Z,2026-09-23T09:37:09.999595Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 109.160.32.170,42,32,2026-10-01T09:50:24.704552Z,2026-10-01T10:56:57.228165Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 130.12.180.51,42,74,2026-06-23T17:20:37.721807Z,2026-07-29T15:51:14.163103Z,AS202412 Omegatech LTD,OMEGATECH-AS,NL,Virtualine Technologies,True,False,False,,0,0,0
+152.53.246.71,42,4,2026-11-29T07:34:05.487970Z,2026-11-29T07:34:38.788091Z,AS197540 netcup GmbH,netcup-AS,DE,netcup GmbH,True,True,False,v2202511310141396426.nicesrv.de,4,3,0
 172.190.89.127,42,64,2026-07-25T02:05:33.782474Z,2026-07-25T03:00:09.364592Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 176.65.132.22,42,38,2026-06-24T21:27:35.433720Z,2026-06-26T09:37:06.205589Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 176.65.139.215,42,23,2026-06-30T08:22:05.090031Z,2026-06-30T09:27:00.493167Z,AS219502 Storm Industries LLC,STORMCLOUD-AS,NL,Storm Industries LLC,True,False,False,hk2.edge.stormedge.org,0,0,0
@@ -192,7 +193,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 45.153.34.167,33,13,2026-06-30T22:44:31.572754Z,2026-07-20T13:16:47.021426Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 45.153.34.181,33,13,2026-06-25T23:54:22.745898Z,2026-06-26T00:55:42.470467Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 45.198.224.48,33,5,2026-10-20T21:49:51.815999Z,2026-10-27T06:04:33.188172Z,AS215925 VPSVAULT.HOST LTD,VPSVAULTHOST,SE,Vpsvault.host LTD,True,True,False,,0,0,0
-70.34.202.108,33,5,2026-10-17T01:50:33.554454Z,2026-10-17T02:31:25.106664Z,"AS20473 The Constant Company, LLC",AS-VULTR,SE,Vultr,True,True,False,,0,0,0
+70.34.202.108,33,5,2026-10-17T01:50:33.554454Z,2026-10-17T02:31:25.106664Z,"AS20473 The Constant Company, LLC",AS-VULTR,SE,Vultr,True,True,False,70.34.202.108.vultrusercontent.com,0,0,0
 77.239.124.239,33,13,2026-08-02T20:44:25.836558Z,2026-08-02T21:45:29.792795Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 80.94.95.109,33,5,2026-10-14T12:27:39.067664Z,2026-10-14T18:49:52.550621Z,AS204428 SS-Net,SS-Net,HU,Unmanaged LTD,True,True,False,,0,0,0
 80.94.95.115,33,5,2026-09-08T19:41:05.452703Z,2026-09-09T20:51:38.909090Z,AS204428 SS-Net,SS-Net,HU,Unmanaged LTD,True,True,False,,0,0,0
@@ -1735,7 +1736,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 81.23.173.32,14,6,2026-08-26T02:10:46.925276Z,2026-09-07T21:30:35.573929Z,AS8359 MTS PJSC,MTS,RU,MTS Saransk Fixed Broadband Network,False,False,True,81-23-173-32.zgtk.ru,0,0,0
 81.28.167.30,14,6,2026-10-10T17:43:01.664344Z,2026-11-03T13:53:47.308522Z,AS8439 JSC AIST,AIST,RU,JSC AIST,False,False,False,,0,0,0
 81.192.46.29,14,6,2026-10-10T08:54:31.818700Z,2026-10-20T17:14:14.923801Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-29-46-192-81.adsl.iam.net.ma,0,0,0
-81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-32-46-192-81.adsl.iam.net.ma,0,0,0
+81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,invtfm5.ma,0,0,0
 81.192.46.45,14,6,2026-09-25T06:49:32.206685Z,2026-10-30T09:43:09.703649Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-45-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.49,14,6,2026-07-21T08:44:52.358930Z,2026-10-12T20:56:28.134072Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-49-46-192-81.adsl.iam.net.ma,0,0,0
 81.193.216.17,14,6,2026-10-18T21:15:44.092185Z,2026-11-27T14:37:36.175588Z,AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,MEO-RESIDENCIAL,PT,PT Comunicacoes S.A.,False,False,False,bl4-216-17.dsl.telepac.pt,0,0,0
@@ -2901,7 +2902,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 125.124.42.183,12,4,2026-09-30T12:33:39.818262Z,2026-10-31T23:13:40.618220Z,AS58461 CT HangZhou IDC,CT-HangZhou-IDC,CN,Chinanet,False,False,False,,0,0,0
 125.212.251.7,12,4,2026-11-04T19:54:03.999438Z,2026-11-04T19:54:14.177740Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,Viettel Group,False,False,False,mrspook.com,0,0,0
 125.215.199.37,12,4,2026-07-17T06:12:01.365173Z,2026-08-07T03:59:58.240465Z,AS4515 PCCW IMS Ltd (PCCW Business Internet Access),PCCW-AS-AP,HK,C S (hk) CO Limited,False,False,False,,0,0,0
-125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,www.sd4510.com.tw,0,0,0
+125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,mail.sd4510.com.tw,0,0,0
 125.228.154.55,12,4,2026-08-27T12:45:38.892563Z,2026-11-17T19:28:35.211826Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,125-228-154-55.hinet-ip.hinet.net,0,0,0
 129.121.142.45,12,4,2026-11-19T23:58:55.811310Z,2026-11-19T23:59:00.898800Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,False,False,False,129-121-142-45.unifiedlayer.com,0,0,0
 130.185.96.113,12,4,2026-07-21T11:50:27.285041Z,2026-08-06T19:05:24.275432Z,AS16116 Pelephone Communications Ltd.,Pelephone Communications Ltd.,IL,Pelephone Communications Ltd,False,False,True,,0,0,0
