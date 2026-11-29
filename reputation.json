@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T16:00:06Z",
+ "generated": "2026-11-29T16:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3145,
+ "count": 3146,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -15593,6 +15593,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "35.130.192.180",
+   "reputation_score": 25,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-11-25T09:38:24.409252Z",
+   "last_seen": "2026-11-29T16:04:13.417735Z",
+   "asn": "AS20115 Charter Communications LLC",
+   "as_name": "CHARTER-20115",
+   "country": "US",
+   "org": "Spectrum",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "syn-035-130-192-180.biz.spectrum.com",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "36.83.22.255",
    "reputation_score": 25,
    "honeypot_attempts": 17,
@@ -19565,7 +19583,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31445,7 +31463,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33587,7 +33605,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52433,7 +52451,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
