@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T22:30:06Z",
+ "generated": "2026-11-29T22:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3156,
+ "count": 3157,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -15665,6 +15665,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "41.77.220.188",
+   "reputation_score": 25,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-11-28T20:57:15.932158Z",
+   "last_seen": "2026-11-29T22:43:58.424067Z",
+   "asn": "AS37447 ORANGE RDC",
+   "as_name": "ORANGE-RDC",
+   "country": "CD",
+   "org": "Orange RDC",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": true,
+   "rdns": "",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "43.134.49.202",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -19655,7 +19673,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52631,7 +52649,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
