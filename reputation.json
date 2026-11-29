@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T09:30:07Z",
+ "generated": "2026-11-29T09:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3137,
+ "count": 3138,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -20687,6 +20687,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "41.90.100.147",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-29T09:33:05.850399Z",
+   "last_seen": "2026-11-29T09:33:48.740753Z",
+   "asn": "AS37061 Safaricom Limited",
+   "as_name": "Safaricom",
+   "country": "KE",
+   "org": "Safaricom Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "41.204.63.118",
    "reputation_score": 22,
    "honeypot_attempts": 6,
@@ -28295,7 +28313,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "static.reserve.wtt.net.hk",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29285,7 +29303,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33443,7 +33461,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -48149,7 +48167,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "82-64-88-208.subs.proxad.net",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
