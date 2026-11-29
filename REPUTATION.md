@@ -1,11 +1,11 @@
 # SSH Honeypot IP Reputation
 
-**3150 IPs** that made repeated unauthenticated SSH login attempts against a public
+**3151 IPs** that made repeated unauthenticated SSH login attempts against a public
 honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded list, and
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-11-29T20:15:06Z · 1084 from hosting/datacenter ranges · 22 progressed to running commands.
+Generated 2026-11-29T20:30:06Z · 1084 from hosting/datacenter ranges · 23 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -13,7 +13,7 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 
 | Country | IPs |
 |---------|-----|
-| CN | 459 |
+| CN | 460 |
 | US | 350 |
 | NL | 262 |
 | IN | 249 |
@@ -30,7 +30,7 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 |---------|-----|
 | MICROSOFT-CORP-MSN-AS-BLOCK | 157 |
 | BANATSYNC-SRL | 143 |
-| CHINANET-BACKBONE | 121 |
+| CHINANET-BACKBONE | 122 |
 | KIXS-AS-KR | 95 |
 | TECHTIES-AS | 88 |
 | ORACLE-BMC-31898 | 78 |
