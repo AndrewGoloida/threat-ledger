@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T04:00:06Z",
+ "generated": "2026-11-29T04:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3132,
+ "count": 3133,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -7703,7 +7703,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -19457,7 +19457,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -20516,6 +20516,24 @@
    "as_name": "VOLCANO-ENGINE",
    "country": "CN",
    "org": "Beijing Volcano Engine Technology Co., Ltd.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 2,
+   "download_url_count": 0
+  },
+  {
+   "ip": "120.48.112.221",
+   "reputation_score": 23,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-11-24T20:49:41.986677Z",
+   "last_seen": "2026-11-29T04:12:40.443037Z",
+   "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "as_name": "Baidu",
+   "country": "CN",
+   "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
@@ -28403,7 +28421,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -43649,7 +43667,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49517,7 +49535,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "rw-00253-55.247.103.rcil.gov.in",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52199,7 +52217,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
