@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T18:00:06Z",
+ "generated": "2026-11-29T18:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3148,
+ "count": 3149,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -18167,6 +18167,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "86.98.158.219",
+   "reputation_score": 24,
+   "honeypot_attempts": 6,
+   "first_seen": "2026-11-29T07:40:24.147607Z",
+   "last_seen": "2026-11-29T18:06:12.671458Z",
+   "asn": "AS5384 Emirates Internet",
+   "as_name": "EMIRATES-INTERNET",
+   "country": "AE",
+   "org": "Emirates Telecommunications Corporation",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "bba-86-98-158-219.alshamil.net.ae",
+   "creds_tried_count": 5,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "88.214.23.100",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -28691,7 +28709,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29483,7 +29501,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33641,7 +33659,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
