@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T09:45:07Z",
+ "generated": "2026-11-29T10:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3138,
+ "count": 3139,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -20687,6 +20687,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "38.156.2.156",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-29T09:45:05.456014Z",
+   "last_seen": "2026-11-29T09:45:40.756223Z",
+   "asn": "AS52762 TRIADE FIBRA",
+   "as_name": "TRIADE FIBRA",
+   "country": "BR",
+   "org": "Triade Fibra",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "41.90.100.147",
    "reputation_score": 22,
    "honeypot_attempts": 4,
@@ -29303,7 +29321,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31319,7 +31337,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33461,7 +33479,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49625,7 +49643,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "rw-00253-55.247.103.rcil.gov.in",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
