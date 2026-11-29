@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T10:15:06Z",
+ "generated": "2026-11-29T10:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3139,
+ "count": 3140,
  "records": [
   {
    "ip": "109.160.32.113",
@@ -20165,6 +20165,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "189.217.130.86",
+   "reputation_score": 24,
+   "honeypot_attempts": 6,
+   "first_seen": "2026-10-08T03:23:55.445132Z",
+   "last_seen": "2026-11-29T10:24:18.894194Z",
+   "asn": "AS28548 Cablevisi\u00f3n, S.A. de C.V.",
+   "as_name": "Cablevision, S.A. de C.V.",
+   "country": "MX",
+   "org": "Cablevisi\u00f3n, S.A. de C.V",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "customer-189-217-130-86.cablevision.net.mx",
+   "creds_tried_count": 3,
+   "command_count": 2,
+   "download_url_count": 0
+  },
+  {
    "ip": "193.24.211.206",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -31337,7 +31355,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33479,7 +33497,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52325,7 +52343,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
