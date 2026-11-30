@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:30:06Z",
+ "generated": "2026-11-30T16:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3182,
@@ -18125,7 +18125,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 3,
    "command_count": 2,
    "download_url_count": 0
@@ -31787,7 +31787,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34055,7 +34055,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "106.51.92.114.actcorp.in",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
