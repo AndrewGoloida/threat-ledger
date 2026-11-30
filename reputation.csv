@@ -1005,7 +1005,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 57.128.195.102,24,4,2026-07-13T22:50:28.426767Z,2026-07-14T17:46:29.311510Z,AS16276 OVH SAS,OVH,PL,OVH Sp. z o. o,True,False,False,vps-90f69158.vps.ovh.net,0,0,0
 59.153.151.173,24,4,2026-11-10T00:37:54.651132Z,2026-11-10T00:38:04.364381Z,AS55720 Gigabit Hosting Sdn Bhd,GIGABIT-MY,MY,Data Center Network Limited,True,False,False,,0,0,0
 60.217.227.87,24,16,2026-07-13T17:28:09.230218Z,2026-07-15T14:18:21.085642Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Shandong Province Network,False,False,False,,0,0,0
-61.219.156.91,24,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,lmresort.com.tw,2,3,0
+61.219.156.91,24,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,dns.lmresort.com.tw,2,3,0
 65.109.217.133,24,4,2026-11-13T08:42:19.760910Z,2026-11-13T08:42:28.322026Z,AS24940 Hetzner Online GmbH,HETZNER-AS,FI,Hetzner Online GmbH,True,False,False,static.133.217.109.65.clients.your-server.de,0,0,0
 67.215.249.166,24,4,2026-11-04T07:30:53.210143Z,2026-11-04T07:30:58.618767Z,AS36352 HostPapa,AS-COLOCROSSING,US,RackNerd LLC,True,False,False,lkywhjfvouws.nexusmods.com,0,0,0
 69.160.41.163,24,4,2026-11-05T15:36:52.855278Z,2026-11-05T15:37:01.551399Z,AS20454 SECURED SERVERS LLC,SSASN2,US,YEZDOLLC,True,False,False,,0,0,0
@@ -1154,6 +1154,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 27.79.2.39,23,15,2026-07-20T12:16:15.565845Z,2026-07-20T12:29:38.718681Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,localhost,0,0,0
 27.223.98.117,23,7,2026-07-11T04:00:45.135230Z,2026-07-23T00:47:24.589678Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,China Unicom Shandong Province Network,False,True,False,,0,0,0
 41.130.140.33,23,15,2026-07-13T19:14:40.450973Z,2026-07-27T14:35:20.440322Z,AS24863 Link Egypt (Link.NET),LINKdotNET-AS,EG,Link Egypt (Link.NET),False,False,False,,0,0,0
+45.123.110.70,23,5,2026-11-24T14:10:00.970485Z,2026-11-30T15:25:16.953988Z,AS45775 WISH NET PRIVATE LIMITED,WISHNET-AS-AP,IN,Wish NET Private Limited,False,False,False,,8,2,0
 87.103.126.54,23,15,2026-07-07T23:31:58.437019Z,2026-07-26T15:42:18.154336Z,AS12353 Vodafone Portugal,VODAFONE-PT,PT,VDF,False,False,False,54.126.103.87.rev.vodafone.pt,0,0,0
 109.122.197.120,23,5,2026-11-30T06:12:20.368224Z,2026-11-30T06:13:25.539181Z,AS213887 WAIcore Ltd,WAICORE-LTD,DE,WAIcore Ltd,False,False,False,instance196382.waicore.network,4,4,0
 112.194.142.167,23,7,2026-07-09T16:49:16.111096Z,2026-07-27T21:19:49.444243Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,China Unicom CHINA169 Sichuan Province Network,False,True,False,,0,0,0
@@ -1194,6 +1195,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 175.4.130.152,22,14,2026-07-13T19:03:25.962222Z,2026-07-14T22:08:07.913760Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet HN,False,False,False,,0,0,0
 177.185.141.2,22,4,2026-11-30T11:30:15.211729Z,2026-11-30T11:30:21.323487Z,AS52936 ONCABO LTDA,ONCABO LTDA,BR,Oncabo Ltda,False,False,False,,2,3,0
 178.216.165.187,22,14,2026-07-08T08:14:03.154756Z,2026-07-29T07:30:17.117296Z,AS29069 PJSC Rostelecom,TLK-AS,RU,"""Noginskaya telecommunicacionnaya companiya"" Ltd",False,False,False,,0,0,0
+179.42.52.83,22,4,2026-11-30T15:27:00.786115Z,2026-11-30T15:27:08.953849Z,AS271156 MEPLO EMPREENDIMENTOS TECNOLOGICOS LTDA,MEPLO EMPREENDIMENTOS TECNOLOGICOS LTDA,BR,Meplo Empreendimentos Tecnologicos Ltda,False,False,False,ip-179-42-52-83.meplo.net.br,4,3,0
 182.60.128.241,22,14,2026-07-09T01:03:54.370538Z,2026-07-24T09:30:27.873012Z,AS9829 National Internet Backbone,BSNL-NIB,IN,Mahanagar Telephone Nigam Limited,False,False,False,static-mum-182.60.128.241.mtnl.net.in,0,0,0
 185.153.231.36,22,6,2026-09-19T02:09:35.006942Z,2026-09-21T10:24:39.764338Z,AS218608 SAHINNETWORK INTERNET BILISIM HIZMETLERI LIMITED SIRKETI,SAHINNETWORK,TR,Sahinnetwork Internet Bilisim Hizmetleri Limited Sirketi,False,True,False,36231.rdns.sahinnet.name.tr,0,0,0
 187.217.36.136,22,14,2026-07-14T02:35:03.350441Z,2026-07-27T17:52:32.224165Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Uninet S.A. de C.V,False,False,False,customer-187-217-36-136.uninet-ide.com.mx,0,0,0
@@ -1215,7 +1217,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 14.103.118.197,21,5,2026-08-26T07:53:39.613961Z,2026-11-28T00:23:27.328774Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,China Internet Network Information Center,False,True,False,,0,0,0
 24.142.170.231,21,13,2026-07-08T02:34:30.023346Z,2026-07-28T11:42:00.128605Z,AS10796 Charter Communications Inc,TWC-10796-MIDWEST,US,Spectrum,False,False,False,syn-024-142-170-231.biz.spectrum.com,0,0,0
 41.220.3.101,21,5,2026-07-08T05:37:22.555702Z,2026-07-27T07:54:02.175137Z,AS29032 DATANET LLC,DATANET-UG,UG,DATANET.COM LLC,False,True,False,,0,0,0
-58.17.6.119,21,5,2026-07-11T14:11:45.599397Z,2026-07-26T11:56:10.066168Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Jiangxi Province Network,False,True,False,119.6.17.58.adsl-pool.jx.chinaunicom.com,0,0,0
+58.17.6.119,21,5,2026-07-11T14:11:45.599397Z,2026-07-26T11:56:10.066168Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Jiangxi Province Network,False,True,False,,0,0,0
 58.34.174.90,21,5,2026-07-10T23:06:18.222857Z,2026-07-22T22:05:39.515969Z,AS4812 China Telecom (Group),CHINANET-SH-AP,CN,Chinanet SH,False,True,False,,0,0,0
 60.175.91.53,21,5,2026-07-09T14:16:11.536063Z,2026-07-29T23:46:33.051724Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet AH,False,True,False,,0,0,0
 103.147.248.44,21,5,2026-07-10T15:44:31.152543Z,2026-07-28T08:41:45.806514Z,AS153283 Softcrop It,SOFTCROP-AS-IN,IN,Softcrop It,False,True,False,,0,0,0
@@ -1604,7 +1606,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 1.222.42.237,14,6,2026-09-04T09:55:08.529195Z,2026-11-02T06:39:09.099011Z,AS3786 LG DACOM Corporation,LGDACOM,KR,Boranet,False,False,False,,0,0,0
 1.238.106.229,14,6,2026-07-24T06:30:58.192525Z,2026-10-01T05:31:42.187514Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 1.247.245.61,14,6,2026-07-08T10:50:28.699616Z,2026-07-22T23:09:51.661125Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,SK Broadband Co Ltd,False,False,False,,0,0,0
-2.55.122.202,14,6,2026-07-09T11:26:02.278127Z,2026-07-26T05:46:08.273227Z,AS12400 Partner Communications Ltd.,PARTNER-AS,IL,Partner Communications,False,False,True,2-55-122-202.orange.net.il,0,0,0
+2.55.122.202,14,6,2026-07-09T11:26:02.278127Z,2026-07-26T05:46:08.273227Z,AS12400 Partner Communications Ltd.,PARTNER-AS,IL,Partner Communications,False,False,True,31-154-122-202.orange.net.il,0,0,0
 2.180.32.104,14,6,2026-08-08T18:18:45.874406Z,2026-09-29T09:55:15.984846Z,AS58224 Iran Telecommunication Company PJS,TCI,IR,Telecommunication Company,False,False,False,,0,0,0
 5.89.75.194,14,6,2026-08-12T07:47:20.480354Z,2026-08-26T09:28:33.265239Z,AS30722 Fastweb SpA,VODAFONE-IT-ASN,IT,Vodafone,False,False,False,net-5-89-75-194.cust.vodafonedsl.it,0,0,0
 5.165.19.3,14,6,2026-09-21T09:22:52.150731Z,2026-10-01T13:46:12.939396Z,"AS51604 JSC ""ER-Telecom Holding""",EKAT-AS,RU,"JSC ""ER-Telecom Holding"" Yekaterinburg Branch",False,False,False,5x165x19x3.dynamic.ekat.ertelecom.ru,0,0,0
@@ -1648,7 +1650,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 39.117.79.36,14,6,2026-07-15T10:50:39.814140Z,2026-08-04T10:57:56.634571Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 39.181.2.46,14,6,2026-07-13T19:34:49.691798Z,2026-07-15T08:26:04.055773Z,AS56041 China Mobile communications corporation,CMNET-Zhejiang-AP,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 41.93.28.12,14,6,2026-07-26T13:58:11.536393Z,2026-07-30T02:09:54.143080Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,tmsmocu.ternet.or.tz,0,0,0
-41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,portal.ternet.or.tz,0,0,0
+41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,membership.ternet.or.tz,0,0,0
 41.93.32.39,14,6,2026-07-22T19:42:15.092344Z,2026-10-01T07:22:54.821137Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Ternet Services,False,False,False,,0,0,0
 41.93.82.201,14,6,2026-10-01T09:51:35.689775Z,2026-10-09T16:49:25.360724Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Tanzania Education And Research Network,False,False,False,,0,0,0
 41.111.227.10,14,6,2026-08-27T22:23:05.988075Z,2026-09-23T13:56:24.162349Z,AS36947 Telecom Algeria,ALGTEL-AS,DZ,Algerie Telecom,False,False,False,,0,0,0
@@ -1760,7 +1762,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 81.23.173.32,14,6,2026-08-26T02:10:46.925276Z,2026-09-07T21:30:35.573929Z,AS8359 MTS PJSC,MTS,RU,MTS Saransk Fixed Broadband Network,False,False,True,81-23-173-32.zgtk.ru,0,0,0
 81.28.167.30,14,6,2026-10-10T17:43:01.664344Z,2026-11-03T13:53:47.308522Z,AS8439 JSC AIST,AIST,RU,JSC AIST,False,False,False,,0,0,0
 81.192.46.29,14,6,2026-10-10T08:54:31.818700Z,2026-10-20T17:14:14.923801Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-29-46-192-81.adsl.iam.net.ma,0,0,0
-81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,invtfm5.ma,0,0,0
+81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-32-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.45,14,6,2026-09-25T06:49:32.206685Z,2026-10-30T09:43:09.703649Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-45-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.49,14,6,2026-07-21T08:44:52.358930Z,2026-10-12T20:56:28.134072Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-49-46-192-81.adsl.iam.net.ma,0,0,0
 81.193.216.17,14,6,2026-10-18T21:15:44.092185Z,2026-11-27T14:37:36.175588Z,AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,MEO-RESIDENCIAL,PT,PT Comunicacoes S.A.,False,False,False,bl4-216-17.dsl.telepac.pt,0,0,0
@@ -1868,7 +1870,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 103.167.89.222,14,6,2026-09-27T23:37:36.230857Z,2026-10-15T22:49:51.821573Z,AS151858 INTERDIGI JOINT STOCK COMPANY,INTERDIGI-VN,VN,Jobkey Joint Stock Company,False,False,False,,0,0,0
 103.172.20.218,14,6,2026-08-04T13:49:12.255384Z,2026-09-07T21:27:47.318123Z,AS142383 PT Vaiotech Lintas Nusantara,IDNIC-VTNET-AS-ID,ID,PT Vaiotech Lintas Nusantara,False,False,False,,0,0,0
 103.176.20.115,14,6,2026-07-26T08:17:10.688477Z,2026-08-05T19:05:14.861596Z,AS131366 Lanit Technology and Communication Joint Stock Company,LANIT-AS-VN,VN,Giap Bich Ngoc Communication Company Limited,False,False,False,,0,0,0
-103.176.64.36,14,6,2026-07-27T21:53:20.926950Z,2026-09-08T17:41:07.326653Z,AS147246 World Fibernet Private Limited,WFPVTLTD-AS-IN,IN,World Fibernet Private Limited,False,False,False,36.64.176.103.in-addr.arpa,0,0,0
+103.176.64.36,14,6,2026-07-27T21:53:20.926950Z,2026-09-08T17:41:07.326653Z,AS147246 World Fibernet Private Limited,WFPVTLTD-AS-IN,IN,World Fibernet Private Limited,False,False,False,,0,0,0
 103.187.165.26,14,6,2026-08-17T01:03:56.158187Z,2026-11-27T17:14:42.292702Z,AS149897 PT Amanusa Telemedia Mahardika,TARA-NET-AS-ID,ID,PT Amanusa Telemedia Mahardika,False,False,False,host-103-187-165-26.taranet.id,0,0,0
 103.189.208.13,14,6,2026-10-23T23:38:01.880420Z,2026-10-28T13:26:37.690805Z,AS149111 TEDEV TECHNOLOGICAL DEVELOPMENT COMPANY LIMITED,TEDEV-VN,VN,TEDEV,False,False,False,,0,0,0
 103.191.14.210,14,6,2026-09-01T09:21:15.215944Z,2026-09-25T14:57:33.712784Z,AS38513 PT Aplikanusa Lintasarta,LINTASARTA-AS-ID,ID,PT NAWASENA WASA ANUGERAH,False,False,False,,0,0,0

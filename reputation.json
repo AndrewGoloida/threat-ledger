@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T15:15:06Z",
+ "generated": "2026-11-30T15:30:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3178,
+ "count": 3180,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -18125,7 +18125,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 3,
    "command_count": 2,
    "download_url_count": 0
@@ -20795,6 +20795,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "45.123.110.70",
+   "reputation_score": 23,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-11-24T14:10:00.970485Z",
+   "last_seen": "2026-11-30T15:25:16.953988Z",
+   "asn": "AS45775 WISH NET PRIVATE LIMITED",
+   "as_name": "WISHNET-AS-AP",
+   "country": "IN",
+   "org": "Wish NET Private Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 8,
+   "download_url_count": 0
+  },
+  {
    "ip": "87.103.126.54",
    "reputation_score": 23,
    "honeypot_attempts": 15,
@@ -21515,6 +21533,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "179.42.52.83",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-30T15:27:00.786115Z",
+   "last_seen": "2026-11-30T15:27:08.953849Z",
+   "asn": "AS271156 MEPLO EMPREENDIMENTOS TECNOLOGICOS LTDA",
+   "as_name": "MEPLO EMPREENDIMENTOS TECNOLOGICOS LTDA",
+   "country": "BR",
+   "org": "Meplo Empreendimentos Tecnologicos Ltda",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "ip-179-42-52-83.meplo.net.br",
+   "creds_tried_count": 3,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "182.60.128.241",
    "reputation_score": 22,
    "honeypot_attempts": 14,
@@ -21905,7 +21941,7 @@
    "is_hosting": false,
    "is_proxy": true,
    "is_mobile": false,
-   "rdns": "119.6.17.58.adsl-pool.jx.chinaunicom.com",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -28907,7 +28943,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29699,7 +29735,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31715,7 +31751,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33659,7 +33695,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "36.64.176.103.in-addr.arpa",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
