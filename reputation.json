@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T18:45:06Z",
+ "generated": "2026-11-30T19:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3184,
+ "count": 3186,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -2468,6 +2468,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "50.6.207.146",
+   "reputation_score": 35,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-10-27T22:41:40.817894Z",
+   "last_seen": "2026-11-30T18:52:30.351566Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "US",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "50-6-207-146.unifiedlayer.com",
+   "creds_tried_count": 2,
+   "command_count": 8,
    "download_url_count": 0
   },
   {
@@ -20219,6 +20237,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "176.124.88.29",
+   "reputation_score": 24,
+   "honeypot_attempts": 6,
+   "first_seen": "2026-11-25T13:08:46.354672Z",
+   "last_seen": "2026-11-30T18:49:38.960888Z",
+   "asn": "AS21299 Kar-Tel LLC",
+   "as_name": "KAR-TEL-AS",
+   "country": "KZ",
+   "org": "Kartel Fttb",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 3,
+   "command_count": 2,
+   "download_url_count": 0
+  },
+  {
    "ip": "177.174.0.3",
    "reputation_score": 24,
    "honeypot_attempts": 16,
@@ -29807,7 +29843,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34019,7 +34055,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
