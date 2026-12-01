@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T09:15:06Z",
+ "generated": "2026-12-01T09:30:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3192,
+ "count": 3193,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -18653,6 +18653,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "102.220.161.85",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-09-16T20:43:05.848849Z",
+   "last_seen": "2026-12-01T09:20:19.796281Z",
+   "asn": "AS197769 VPS Dedicated LLC",
+   "as_name": "VPSDEDICATED-AS",
+   "country": "SI",
+   "org": "Network",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "102.220.161.170",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -29609,7 +29627,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31643,7 +31661,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44279,7 +44297,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
