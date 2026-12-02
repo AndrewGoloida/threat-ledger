@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T03:00:06Z",
+ "generated": "2026-12-02T03:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3208,
+ "count": 3209,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -3509,7 +3509,7 @@
    "is_hosting": true,
    "is_proxy": true,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "70.34.202.108.vultrusercontent.com",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21659,6 +21659,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "196.92.7.247",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-07-27T22:14:27.536538Z",
+   "last_seen": "2026-12-02T03:00:13.443192Z",
+   "asn": "AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM",
+   "as_name": "IAM-AS",
+   "country": "MA",
+   "org": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 16,
+   "download_url_count": 0
+  },
+  {
    "ip": "197.50.68.109",
    "reputation_score": 22,
    "honeypot_attempts": 14,
@@ -28925,7 +28943,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29717,7 +29735,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31085,7 +31103,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31751,7 +31769,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33947,7 +33965,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -53405,7 +53423,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
