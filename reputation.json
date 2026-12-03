@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T14:30:06Z",
+ "generated": "2026-12-03T14:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3232,
+ "count": 3235,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -3344,6 +3344,24 @@
    "as_name": "UCLOUD-HK-AS-AP",
    "country": "TW",
    "org": "UCloud (HK) Holdings Group Limited",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 14,
+   "download_url_count": 0
+  },
+  {
+   "ip": "154.116.254.157",
+   "reputation_score": 34,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-06T17:32:16.820418Z",
+   "last_seen": "2026-12-03T14:32:51.028378Z",
+   "asn": "AS327806 CENTRO NACIONAL DAS TECNOLOGIAS DE INFORMACAO",
+   "as_name": "CNTI-AS",
+   "country": "AO",
+   "org": "Infosi",
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
@@ -20267,7 +20285,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21569,6 +21587,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "87.103.175.140",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-28T20:16:30.171151Z",
+   "last_seen": "2026-12-03T14:42:31.026550Z",
+   "asn": "AS12389 PJSC Rostelecom",
+   "as_name": "ROSTELECOM-AS",
+   "country": "RU",
+   "org": "OJSC Sibirtelecom",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 16,
+   "download_url_count": 0
+  },
+  {
    "ip": "91.92.199.36",
    "reputation_score": 22,
    "honeypot_attempts": 6,
@@ -21890,6 +21926,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "115.190.138.163",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-24T21:04:09.132323Z",
+   "last_seen": "2026-12-03T14:32:49.119952Z",
+   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
+   "as_name": "VOLCANO-ENGINE",
+   "country": "CN",
+   "org": "GWBN-WUHAN's IP",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 3,
    "download_url_count": 0
   },
   {
@@ -29447,7 +29501,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30239,7 +30293,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31625,7 +31679,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36863,7 +36917,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "165-249-161-131.internetcyber.com.br",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
