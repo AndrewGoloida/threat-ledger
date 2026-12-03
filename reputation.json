@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T00:00:06Z",
+ "generated": "2026-12-03T00:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3215,
+ "count": 3216,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -21767,6 +21767,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "172.56.105.143",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-27T23:19:59.105738Z",
+   "last_seen": "2026-12-03T00:07:36.539722Z",
+   "asn": "AS21928 T-Mobile USA, Inc.",
+   "as_name": "T-MOBILE-AS21928",
+   "country": "US",
+   "org": "T-Mobile USA, Inc.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": true,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 16,
+   "download_url_count": 0
+  },
+  {
    "ip": "175.4.130.152",
    "reputation_score": 22,
    "honeypot_attempts": 14,
@@ -29141,7 +29159,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31985,7 +32003,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36557,7 +36575,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "165-249-161-131.internetcyber.com.br",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44459,7 +44477,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -53549,7 +53567,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
