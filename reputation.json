@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T02:30:06Z",
+ "generated": "2026-12-03T02:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3217,
+ "count": 3219,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -650,6 +650,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "35.222.117.243",
+   "reputation_score": 42,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-27T14:13:35.625239Z",
+   "last_seen": "2026-12-03T02:40:55.281408Z",
+   "asn": "AS396982 Google LLC",
+   "as_name": "GOOGLE-CLOUD-PLATFORM",
+   "country": "US",
+   "org": "Google Cloud (us-central1)",
+   "is_hosting": true,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "243.117.222.35.bc.googleusercontent.com",
+   "creds_tried_count": 1,
+   "command_count": 14,
    "download_url_count": 0
   },
   {
@@ -20123,7 +20141,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21314,6 +21332,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "59.103.237.123",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-27T08:53:51.850327Z",
+   "last_seen": "2026-12-03T02:44:03.280444Z",
+   "asn": "AS17557 Pakistan Telecommunication Company Limited",
+   "as_name": "PKTELECOM-AS-PK",
+   "country": "PK",
+   "org": "Pakistan Telecommuication company limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 16,
    "download_url_count": 0
   },
   {
@@ -29177,7 +29213,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31355,7 +31391,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32021,7 +32057,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -53585,7 +53621,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
