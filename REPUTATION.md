@@ -1,11 +1,11 @@
 # SSH Honeypot IP Reputation
 
-**3231 IPs** that made repeated unauthenticated SSH login attempts against a public
+**3232 IPs** that made repeated unauthenticated SSH login attempts against a public
 honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded list, and
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-12-03T13:45:07Z · 1120 from hosting/datacenter ranges · 16 progressed to running commands.
+Generated 2026-12-03T14:00:07Z · 1121 from hosting/datacenter ranges · 17 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -34,7 +34,7 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 | KIXS-AS-KR | 97 |
 | TECHTIES-AS | 86 |
 | ORACLE-BMC-31898 | 86 |
-| DIGITALOCEAN-ASN | 78 |
+| DIGITALOCEAN-ASN | 79 |
 | VOLCANO-ENGINE | 61 |
 | CHINA169-Backbone | 60 |
 | UCLOUD-HK-AS-AP | 57 |
