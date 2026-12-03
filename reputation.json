@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T16:45:06Z",
+ "generated": "2026-12-03T17:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3236,
+ "count": 3237,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20285,7 +20285,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29501,7 +29501,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31679,7 +31679,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34523,7 +34523,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -48601,6 +48601,24 @@
    "is_mobile": false,
    "rdns": "dsl-dhcp-katytxxchrc-64-92-3-141.consolidated.net",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "64.207.225.55",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-14T03:41:39.713664Z",
+   "last_seen": "2026-12-03T16:58:11.403983Z",
+   "asn": "AS22773 Cox Communications, LLC",
+   "as_name": "ASN-CXA-ALL-CCI-22773-RDC",
+   "country": "US",
+   "org": "Page Plus",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "wsip-64-207-225-55.tu.ok.cox.net",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
