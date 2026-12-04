@@ -5,7 +5,7 @@ honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-12-04T00:00:06Z · 1020 from hosting/datacenter ranges · 23 progressed to running commands.
+Generated 2026-12-04T00:15:06Z · 1124 from hosting/datacenter ranges · 23 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -13,28 +13,28 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 
 | Country | IPs |
 |---------|-----|
-| CN | 441 |
-| US | 318 |
-| NL | 248 |
-| IN | 226 |
-| KR | 151 |
-| HK | 128 |
-| VN | 127 |
+| CN | 472 |
+| US | 360 |
+| NL | 263 |
+| IN | 256 |
+| KR | 163 |
+| VN | 151 |
+| HK | 132 |
 | BR | 126 |
-| RU | 115 |
+| RU | 116 |
 | ID | 92 |
 
 ## Top source networks (ASN)
 
 | Network | IPs |
 |---------|-----|
+| MICROSOFT-CORP-MSN-AS-BLOCK | 161 |
 | BANATSYNC-SRL | 146 |
-| CHINANET-BACKBONE | 112 |
-| KIXS-AS-KR | 92 |
+| CHINANET-BACKBONE | 120 |
+| KIXS-AS-KR | 97 |
 | TECHTIES-AS | 86 |
 | ORACLE-BMC-31898 | 86 |
 | DIGITALOCEAN-ASN | 79 |
-| MICROSOFT-CORP-MSN-AS-BLOCK | 78 |
-| CHINA169-Backbone | 59 |
+| VOLCANO-ENGINE | 62 |
+| CHINA169-Backbone | 60 |
 | UCLOUD-HK-AS-AP | 57 |
-| VOLCANO-ENGINE | 45 |
