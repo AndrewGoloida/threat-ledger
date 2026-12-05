@@ -1,11 +1,11 @@
 # SSH Honeypot IP Reputation
 
-**3252 IPs** that made repeated unauthenticated SSH login attempts against a public
+**3253 IPs** that made repeated unauthenticated SSH login attempts against a public
 honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded list, and
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-12-05T22:30:06Z · 1127 from hosting/datacenter ranges · 5 progressed to running commands.
+Generated 2026-12-05T22:45:06Z · 1128 from hosting/datacenter ranges · 5 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -14,7 +14,7 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 | Country | IPs |
 |---------|-----|
 | CN | 477 |
-| US | 361 |
+| US | 362 |
 | NL | 264 |
 | IN | 257 |
 | KR | 163 |
@@ -32,8 +32,8 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 | BANATSYNC-SRL | 146 |
 | CHINANET-BACKBONE | 121 |
 | KIXS-AS-KR | 97 |
+| ORACLE-BMC-31898 | 87 |
 | TECHTIES-AS | 86 |
-| ORACLE-BMC-31898 | 86 |
 | DIGITALOCEAN-ASN | 80 |
 | VOLCANO-ENGINE | 64 |
 | CHINA169-Backbone | 60 |
