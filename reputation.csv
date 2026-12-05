@@ -1230,6 +1230,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 182.60.128.241,22,14,2026-07-09T01:03:54.370538Z,2026-07-24T09:30:27.873012Z,AS9829 National Internet Backbone,BSNL-NIB,IN,Mahanagar Telephone Nigam Limited,False,False,False,static-mum-182.60.128.241.mtnl.net.in,0,0,0
 185.153.231.36,22,6,2026-09-19T02:09:35.006942Z,2026-09-21T10:24:39.764338Z,AS218608 SAHINNETWORK INTERNET BILISIM HIZMETLERI LIMITED SIRKETI,SAHINNETWORK,TR,Sahinnetwork Internet Bilisim Hizmetleri Limited Sirketi,False,True,False,36231.rdns.sahinnet.name.tr,0,0,0
 187.217.36.136,22,14,2026-07-14T02:35:03.350441Z,2026-07-27T17:52:32.224165Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Uninet S.A. de C.V,False,False,False,customer-187-217-36-136.uninet-ide.com.mx,0,0,0
+189.178.29.123,22,4,2026-12-03T15:01:49.526678Z,2026-12-05T21:32:57.192361Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-123-29-178-189-dynamic.prod-infinitum.com.mx,8,2,0
 189.201.193.218,22,14,2026-07-13T22:19:19.856720Z,2026-07-27T17:08:34.998360Z,"AS262944 Spectro Networks Telecomunicaciones, S. de R.L. de C.V.","Spectro Networks Telecomunicaciones, S. de R.L. de C.V.",MX,"Spectro Networks Telecomunicaciones, S. de R.L. de C.V",False,False,False,,0,0,0
 190.12.109.162,22,14,2026-07-07T22:38:58.812763Z,2026-07-29T06:53:19.982873Z,AS11014 CPS,CPS,AR,CPS,False,False,False,host162.109.12.190.cps.com.ar,0,0,0
 194.31.8.12,22,6,2026-07-09T19:53:33.265339Z,2026-07-27T16:04:33.408311Z,AS210580 Internet Exchange Association of Georgia,GEORGIAIXP,GE,Internet Exchange Association of Georgia,False,True,False,,0,0,0
@@ -1754,7 +1755,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 61.76.136.25,14,6,2026-10-07T20:17:07.913580Z,2026-10-24T08:13:04.451545Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 61.129.41.146,14,6,2026-07-22T16:31:54.144187Z,2026-09-29T04:19:58.144206Z,AS4812 China Telecom (Group),CHINANET-SH-AP,CN,China Telecom (Group),False,False,False,,0,0,0
 61.155.106.101,14,6,2026-08-25T21:50:57.224934Z,2026-11-10T19:15:19.119457Z,"AS137702 Nanjing, Jiangsu Province, P.R.China.",CHINATELECOM-JIANGSU-NANJING-IDC,CN,Chinanet JS,False,False,False,,0,0,0
-61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,dns.lmresort.com.tw,0,0,0
+61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,lmresort.com.tw,0,0,0
 61.222.211.114,14,6,2026-09-02T14:03:14.841649Z,2026-10-18T09:16:33.862204Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,61-222-211-114.hinet-ip.hinet.net,0,0,0
 62.16.41.154,14,6,2026-09-19T11:08:45.136603Z,2026-10-06T15:22:26.767520Z,AS15640 MTS PJSC,FPIC-AS,RU,CCL Home34,False,False,True,homeuser41-154.ccl.perm.ru,0,0,0
 64.72.74.162,14,6,2026-07-09T12:07:06.038274Z,2026-07-28T02:57:42.413623Z,AS46887 Zayo Bandwidth,ZAYO-CCF-AS46887,US,Zayo Bandwidth,False,False,False,host-64-72-74-162.lightower.net,0,0,0
