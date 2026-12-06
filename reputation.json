@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T23:15:07Z",
+ "generated": "2026-12-06T23:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3282,
+ "count": 3285,
  "records": [
   {
    "ip": "77.239.124.213",
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21620,6 +21620,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "187.230.113.226",
+   "reputation_score": 23,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-06T23:15:35.444412Z",
+   "last_seen": "2026-12-06T23:16:39.940854Z",
+   "asn": "AS8151 Uninet S.A. de C.V.",
+   "as_name": "UNINET",
+   "country": "MX",
+   "org": "Uninet S.A. de C.V",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "dsl-187-230-113-226-dyn.prod-infinitum.com.mx",
+   "creds_tried_count": 4,
+   "command_count": 4,
    "download_url_count": 0
   },
   {
@@ -29555,7 +29573,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30347,7 +30365,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49883,6 +49901,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "82.162.62.182",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-16T16:04:24.384505Z",
+   "last_seen": "2026-12-06T23:16:50.736828Z",
+   "asn": "AS12389 PJSC Rostelecom",
+   "as_name": "ROSTELECOM-AS",
+   "country": "RU",
+   "org": "Primorye NET",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "83.166.50.15",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -50707,6 +50743,24 @@
    "is_mobile": false,
    "rdns": "95-165-142-8.static.spd-mgts.ru",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "95.165.159.70",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-12T14:25:24.868918Z",
+   "last_seen": "2026-12-06T23:19:27.506151Z",
+   "asn": "AS25513 PJSC Moscow city telephone network",
+   "as_name": "ASN-MGTS-USPD",
+   "country": "RU",
+   "org": "OAO Mgts)",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "95-165-159-70.static.spd-mgts.ru",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54557,7 +54611,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
