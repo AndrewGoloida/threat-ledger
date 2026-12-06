@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T22:45:07Z",
+ "generated": "2026-12-06T23:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3279,
+ "count": 3281,
  "records": [
   {
    "ip": "77.239.124.213",
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29555,7 +29555,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30347,7 +30347,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32399,7 +32399,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52583,6 +52583,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "115.42.71.62",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T22:21:18.990643Z",
+   "last_seen": "2026-12-06T22:57:00.781180Z",
+   "asn": "AS132165 Connect Communications",
+   "as_name": "CONNECT-AS-AP",
+   "country": "PK",
+   "org": "DGN TEKNOLOJI",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "115.190.128.221",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -54521,7 +54539,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57403,6 +57421,24 @@
    "is_mobile": false,
    "rdns": "201-63-67-250.customer.tdatabrasil.net.br",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "201.63.138.70",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-08-24T02:13:36.955492Z",
+   "last_seen": "2026-12-06T22:57:13.038391Z",
+   "asn": "AS10429 TELEF\u00d4NICA BRASIL S.A",
+   "as_name": "TELEF\u00d4NICA BRASIL S.A",
+   "country": "BR",
+   "org": "TELEF\ufffdNICA BRASIL S.A",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "201-63-138-70.customer.tdatabrasil.net.br",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
