@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T04:45:07Z",
+ "generated": "2026-12-07T05:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3318,
+ "count": 3324,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29555,7 +29555,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31733,7 +31733,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -51719,6 +51719,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "103.176.160.146",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-13T00:47:57.437546Z",
+   "last_seen": "2026-12-07T04:55:22.873303Z",
+   "asn": "AS141526 Jbn Online Private Limited",
+   "as_name": "JBNOPL-AS-IN",
+   "country": "IN",
+   "org": "JBN Solution Private Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "103.191.204.229",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -55013,6 +55031,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "136.50.162.34",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-03T17:13:34.275935Z",
+   "last_seen": "2026-12-07T04:46:36.963015Z",
+   "asn": "AS16591 Google Fiber Inc.",
+   "as_name": "GOOGLE-FIBER",
+   "country": "US",
+   "org": "Google Fiber Inc",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "136-50-162-34.googlefiber.net",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "136.185.6.181",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -55837,6 +55873,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "176.99.110.229",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-17T22:52:09.669302Z",
+   "last_seen": "2026-12-07T04:46:26.185265Z",
+   "asn": "AS208397 INFOSTROY AS",
+   "as_name": "INFOSTROY-AS",
+   "country": "UA",
+   "org": "Infostroy LLC",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "176-99-110-229.giga.net.ru",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57263,6 +57317,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "187.92.28.238",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-18T01:28:39.781658Z",
+   "last_seen": "2026-12-07T04:59:05.839277Z",
+   "asn": "AS10429 TELEF\u00d4NICA BRASIL S.A",
+   "as_name": "TELEF\u00d4NICA BRASIL S.A",
+   "country": "BR",
+   "org": "TELEF\ufffdNICA BRASIL S.A",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "187-92-28-238.customer.tdatabrasil.net.br",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "187.93.68.178",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -57961,6 +58033,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "201.15.149.254",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-12T21:42:42.933623Z",
+   "last_seen": "2026-12-07T04:54:07.792509Z",
+   "asn": "AS8167 V tal",
+   "as_name": "V tal",
+   "country": "BR",
+   "org": "V tal",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "201-15-149-254.pltce300.ipd.brasiltelecom.net.br",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58861,6 +58951,24 @@
    "is_mobile": false,
    "rdns": "217-211-15-160-no600.tbcn.telia.com",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "217.211.91.162",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-08-21T05:47:32.662679Z",
+   "last_seen": "2026-12-07T04:46:14.801300Z",
+   "asn": "AS3301 Telia Company AB",
+   "as_name": "TELIANET-SWEDEN",
+   "country": "SE",
+   "org": "Telia Company AB",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "217-211-91-162-no2550.tbcn.telia.com",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
