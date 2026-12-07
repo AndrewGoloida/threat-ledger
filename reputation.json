@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T07:00:06Z",
+ "generated": "2026-12-07T07:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3340,
+ "count": 3343,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20411,7 +20411,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29609,7 +29609,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31787,7 +31787,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32453,7 +32453,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49271,6 +49271,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "65.20.189.52",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-08-23T01:27:07.524657Z",
+   "last_seen": "2026-12-07T07:09:26.891966Z",
+   "asn": "AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd",
+   "as_name": "HulumTele",
+   "country": "IQ",
+   "org": "Earthlink Telecommunications Equipment Trading & Services DMCC",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "65.20.237.119",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -54113,6 +54131,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "119.156.28.157",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-23T16:51:37.520896Z",
+   "last_seen": "2026-12-07T07:02:05.271903Z",
+   "asn": "AS17557 Pakistan Telecommunication Company Limited",
+   "as_name": "PKTELECOM-AS-PK",
+   "country": "PK",
+   "org": "Pakistan Telecommuication company limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "119.160.166.237",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -55151,7 +55187,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55225,6 +55261,24 @@
    "is_mobile": true,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "131.161.184.46",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-15T02:02:25.638991Z",
+   "last_seen": "2026-12-07T07:00:09.976304Z",
+   "asn": "AS52444 Pogliotti & Pogliotti Construcciones S.A.",
+   "as_name": "Pogliotti & Pogliotti Construcciones S.A.",
+   "country": "AR",
+   "org": "Coop. de Electricidad y otros Serv. Publicos Carlos Tejedor",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
