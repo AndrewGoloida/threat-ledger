@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T01:00:06Z",
+ "generated": "2026-12-07T01:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3293,
+ "count": 3295,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -30311,7 +30311,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31697,7 +31697,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46463,6 +46463,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "24.211.86.244",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-14T12:11:22.619680Z",
+   "last_seen": "2026-12-07T01:01:42.401729Z",
+   "asn": "AS11426 Charter Communications Inc",
+   "as_name": "TWC-11426-CAROLINAS",
+   "country": "US",
+   "org": "Spectrum",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "syn-024-211-086-244.res.spectrum.com",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "24.229.22.106",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -50365,6 +50383,24 @@
    "is_mobile": false,
    "rdns": "a89-153-125-230.cpe.netcabo.pt",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "89.160.34.69",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T19:06:06.707452Z",
+   "last_seen": "2026-12-07T01:14:43.523791Z",
+   "asn": "AS29518 Bredband2 AB",
+   "as_name": "BREDBAND2",
+   "country": "SE",
+   "org": "Bredband2 AB",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "89-160-34-69.cust.bredband2.com",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
