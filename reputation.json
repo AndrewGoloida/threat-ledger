@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T03:30:06Z",
+ "generated": "2026-12-07T03:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3308,
+ "count": 3310,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -24551,7 +24551,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31715,7 +31715,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32381,7 +32381,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34595,7 +34595,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -50261,6 +50261,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "85.24.200.219",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T20:44:37.727371Z",
+   "last_seen": "2026-12-07T03:37:15.886851Z",
+   "asn": "AS8473 Bahnhof AB",
+   "as_name": "BAHNHOF",
+   "country": "SE",
+   "org": "General Private",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "h-85-24-200-219.A158.priv.bahnhof.se",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "85.29.246.199",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -56215,6 +56233,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "180.165.49.128",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T18:45:58.394833Z",
+   "last_seen": "2026-12-07T03:37:09.590003Z",
+   "asn": "AS4812 China Telecom (Group)",
+   "as_name": "CHINANET-SH-AP",
+   "country": "CN",
+   "org": "Chinanet SH",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
