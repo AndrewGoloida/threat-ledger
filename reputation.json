@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T00:00:07Z",
+ "generated": "2026-12-07T00:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3286,
+ "count": 3288,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31697,7 +31697,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34577,7 +34577,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -56111,6 +56111,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "182.66.211.2",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T17:22:50.957948Z",
+   "last_seen": "2026-12-07T00:12:33.870595Z",
+   "asn": "AS9498 BHARTI Airtel Ltd.",
+   "as_name": "BBIL-AP",
+   "country": "IN",
+   "org": "Bharti Airtel Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "abts-north-dynamic-2.211.66.182.airtelbroadband.in",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "182.79.218.101",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -56449,6 +56467,24 @@
    "is_mobile": false,
    "rdns": "nova-185-040-122-250.cpe.novanet.is",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "185.75.181.87",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T18:01:08.783949Z",
+   "last_seen": "2026-12-07T00:10:22.425539Z",
+   "asn": "AS25341 \"Nauchno proizvodstvennaya Firma \"Raspredelennaya Obrabotka Informacii\" LLC",
+   "as_name": "LINIYA-AS",
+   "country": "RU",
+   "org": "Npfroi",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "181.87.roitl.ru",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
