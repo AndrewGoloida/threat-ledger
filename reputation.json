@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T06:45:07Z",
+ "generated": "2026-12-07T07:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3337,
+ "count": 3340,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -19391,6 +19391,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "103.53.158.121",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-10T00:44:25.325554Z",
+   "last_seen": "2026-12-07T06:55:22.625414Z",
+   "asn": "AS63765 HOSTVN Technology Solutions Joint Stock Company",
+   "as_name": "HOSTVN-VN",
+   "country": "VN",
+   "org": "HOP Long Technology Joint Stock Company",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "103.151.234.129",
    "reputation_score": 24,
    "honeypot_attempts": 16,
@@ -20393,7 +20411,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29591,7 +29609,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -50693,6 +50711,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "89.233.203.159",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-23T19:20:33.529539Z",
+   "last_seen": "2026-12-07T06:53:05.759448Z",
+   "asn": "AS29518 Bredband2 AB",
+   "as_name": "BREDBAND2",
+   "country": "SE",
+   "org": "Bredband2 AB",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "89-233-203-159.cust.bredband2.com",
+   "creds_tried_count": 3,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "90.70.76.142",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -55115,7 +55151,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57259,6 +57295,24 @@
    "is_mobile": false,
    "rdns": "185.255.212.178.ip.karnobat.net",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "186.80.230.116",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-06T22:33:48.631174Z",
+   "last_seen": "2026-12-07T06:54:27.316569Z",
+   "asn": "AS10620 Telmex Colombia S.A.",
+   "as_name": "Telmex Colombia S.A.",
+   "country": "CO",
+   "org": "Telmex Colombia S.A.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "dynamic-ip-18680230116.cable.net.co",
+   "creds_tried_count": 3,
    "command_count": 0,
    "download_url_count": 0
   },
