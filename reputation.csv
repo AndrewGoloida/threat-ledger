@@ -1467,7 +1467,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 139.5.19.235,16,8,2026-07-13T18:23:02.958377Z,2026-07-14T16:22:16.118990Z,AS133676 Precious netcom pvt ltd,PNPL-AS,IN,Precious netcom pvt ltd,False,False,False,,0,0,0
 141.11.21.65,16,8,2026-07-14T20:28:10.918061Z,2026-07-15T13:43:59.735972Z,AS16276 OVH SAS,OVH,NL,OVH SAS,False,False,False,,0,0,0
 150.140.180.231,16,8,2026-07-13T19:04:39.190357Z,2026-07-14T06:03:34.689204Z,AS5408 National Infrastructures for Research and Technology S.A.,GR-NET,GR,University of Patras,False,False,False,,0,0,0
-171.231.195.215,16,8,2026-07-09T13:32:25.107266Z,2026-07-09T13:38:03.577141Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.195.215,16,8,2026-07-09T13:32:25.107266Z,2026-07-09T13:38:03.577141Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 175.139.244.181,16,8,2026-07-14T18:18:18.920982Z,2026-07-27T10:42:30.886373Z,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,TTSSB-MY,MY,Adsl Streamyx,False,False,False,,0,0,0
 177.45.72.14,16,8,2026-11-02T02:12:47.399153Z,2026-11-06T07:54:13.610278Z,AS19182 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,BR,TELEF�NICA BRASIL S.A,False,False,False,177-45-72-14.user.ajato.com.br,0,0,0
 178.178.194.151,16,8,2026-07-10T09:52:55.888706Z,2026-07-29T09:14:37.328197Z,AS25159 PJSC MegaFon,SONICDUO-AS,RU,MegaFon,False,False,True,,0,0,0
@@ -1583,7 +1583,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 163.7.6.41,15,7,2026-10-28T05:16:26.347293Z,2026-11-05T13:35:27.833339Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus Pte. Ltd,False,False,False,,0,0,0
 169.211.232.182,15,7,2026-07-10T08:18:17.777468Z,2026-07-24T16:20:05.323908Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 171.8.42.112,15,7,2026-07-12T04:32:07.886696Z,2026-07-25T21:45:40.050520Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet HA,False,False,False,8.171.broad.ha.dynamic.163data.com.cn,0,0,0
-171.231.199.155,15,7,2026-07-15T09:08:00.409140Z,2026-07-15T09:13:42.670282Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.199.155,15,7,2026-07-15T09:08:00.409140Z,2026-07-15T09:13:42.670282Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.237.176.209,15,7,2026-08-07T11:41:39.819441Z,2026-11-08T12:41:40.962038Z,AS38731 Vietel - CHT Compamy Ltd,VTDC-AS-VN,VN,Viettel Corporation,False,False,False,,0,0,0
 171.254.93.44,15,7,2026-09-10T22:52:46.860040Z,2026-11-17T11:32:55.914959Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 176.10.203.54,15,7,2026-07-10T15:46:53.393631Z,2026-07-23T18:02:59.333609Z,AS8473 Bahnhof AB,BAHNHOF,SE,General Private NET A463,False,False,False,h-176-10-203-54.A463.priv.bahnhof.se,0,0,0
@@ -1640,7 +1640,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 1.222.42.237,14,6,2026-09-04T09:55:08.529195Z,2026-11-02T06:39:09.099011Z,AS3786 LG DACOM Corporation,LGDACOM,KR,Boranet,False,False,False,,0,0,0
 1.238.106.229,14,6,2026-07-24T06:30:58.192525Z,2026-10-01T05:31:42.187514Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 1.247.245.61,14,6,2026-07-08T10:50:28.699616Z,2026-07-22T23:09:51.661125Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,SK Broadband Co Ltd,False,False,False,,0,0,0
-2.55.122.202,14,6,2026-07-09T11:26:02.278127Z,2026-07-26T05:46:08.273227Z,AS12400 Partner Communications Ltd.,PARTNER-AS,IL,Partner Communications,False,False,True,2-55-122-202.orange.net.il,0,0,0
+2.55.122.202,14,6,2026-07-09T11:26:02.278127Z,2026-07-26T05:46:08.273227Z,AS12400 Partner Communications Ltd.,PARTNER-AS,IL,Partner Communications,False,False,True,31-154-122-202.orange.net.il,0,0,0
 2.180.32.104,14,6,2026-08-08T18:18:45.874406Z,2026-09-29T09:55:15.984846Z,AS58224 Iran Telecommunication Company PJS,TCI,IR,Telecommunication Company,False,False,False,,0,0,0
 5.89.75.194,14,6,2026-08-12T07:47:20.480354Z,2026-08-26T09:28:33.265239Z,AS30722 Fastweb SpA,VODAFONE-IT-ASN,IT,Vodafone,False,False,False,net-5-89-75-194.cust.vodafonedsl.it,0,0,0
 5.165.19.3,14,6,2026-09-21T09:22:52.150731Z,2026-10-01T13:46:12.939396Z,"AS51604 JSC ""ER-Telecom Holding""",EKAT-AS,RU,"JSC ""ER-Telecom Holding"" Yekaterinburg Branch",False,False,False,5x165x19x3.dynamic.ekat.ertelecom.ru,0,0,0
@@ -1761,7 +1761,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 61.76.136.25,14,6,2026-10-07T20:17:07.913580Z,2026-10-24T08:13:04.451545Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 61.129.41.146,14,6,2026-07-22T16:31:54.144187Z,2026-09-29T04:19:58.144206Z,AS4812 China Telecom (Group),CHINANET-SH-AP,CN,China Telecom (Group),False,False,False,,0,0,0
 61.155.106.101,14,6,2026-08-25T21:50:57.224934Z,2026-11-10T19:15:19.119457Z,"AS137702 Nanjing, Jiangsu Province, P.R.China.",CHINATELECOM-JIANGSU-NANJING-IDC,CN,Chinanet JS,False,False,False,,0,0,0
-61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,dns.lmresort.com.tw,0,0,0
+61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,lmresort.com.tw,0,0,0
 61.222.211.114,14,6,2026-09-02T14:03:14.841649Z,2026-10-18T09:16:33.862204Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,61-222-211-114.hinet-ip.hinet.net,0,0,0
 62.16.41.154,14,6,2026-09-19T11:08:45.136603Z,2026-10-06T15:22:26.767520Z,AS15640 MTS PJSC,FPIC-AS,RU,CCL Home34,False,False,True,homeuser41-154.ccl.perm.ru,0,0,0
 64.72.74.162,14,6,2026-07-09T12:07:06.038274Z,2026-07-28T02:57:42.413623Z,AS46887 Zayo Bandwidth,ZAYO-CCF-AS46887,US,Zayo Bandwidth,False,False,False,host-64-72-74-162.lightower.net,0,0,0
@@ -2438,6 +2438,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 103.159.199.43,13,5,2026-09-24T10:13:02.168694Z,2026-09-29T05:58:29.151352Z,AS131111 PT Mora Telematika Indonesia,CEPATNET-AS-ID,ID,MORATELINDONAP,False,False,False,ip-103-159-199-43.moratelindo.net.id,0,0,0
 103.170.215.118,13,5,2026-10-17T14:02:01.897928Z,2026-11-19T18:30:00.239341Z,AS141514 Sancfil Technologies Internet Services Pvt.Ltd,SANCFILT-AS-IN,IN,SSV Telecom Private Limited,False,False,False,,0,0,0
 103.174.145.35,13,5,2026-07-09T11:20:42.922018Z,2026-07-19T10:00:17.732528Z,AS135718 DISHAWAVES INFONET PVT. LTD,DISHAWAVESINFONET-AS,IN,Vaidik Netsol OPC PVT LTD,False,False,False,,0,0,0
+103.176.160.146,13,5,2026-11-13T00:47:57.437546Z,2026-12-07T05:05:38.097896Z,AS141526 Jbn Online Private Limited,JBNOPL-AS-IN,IN,JBN Solution Private Limited,False,False,False,,0,2,0
 103.220.16.51,13,5,2026-07-08T15:59:05.387572Z,2026-07-15T11:25:22.737609Z,AS58765 B TEL INTERNET PRIVATE LIMITED,BTEL-AS-IN,IN,Linkin Commucation PVT LTD,False,False,False,,0,0,0
 109.122.197.120,13,5,2026-11-30T06:12:20.368224Z,2026-11-30T06:13:25.539181Z,AS213887 WAIcore Ltd,WAICORE-LTD,DE,WAIcore Ltd,False,False,False,instance196382.waicore.network,0,0,0
 110.25.109.54,13,5,2026-07-08T12:32:15.259905Z,2026-07-18T16:37:16.302173Z,"AS9674 Far EastTone Telecommunication Co., Ltd.",FET-TW,TW,"Far EasTone Telecommunication Co., Ltd.",False,False,False,110-25-109-54.adsl.fetnet.net,0,0,0
@@ -2872,7 +2873,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 103.172.28.62,12,4,2026-11-14T20:43:38.967024Z,2026-11-14T20:43:47.080021Z,AS146956 Hamid Electronics and Automobiles,HEAA-AS-AP,BD,Hamid Electronics & Automobiles,False,False,False,,0,0,0
 103.172.113.196,12,4,2026-10-21T12:50:52.155589Z,2026-12-02T22:00:51.187521Z,AS146988 Astha Networks,ASTHANETWORKS-AS-AP,BD,Omit Odhikary,False,False,False,,0,0,0
 103.174.64.201,12,4,2026-11-09T11:52:28.138488Z,2026-11-09T11:52:38.466984Z,AS147126 PT Patra Sinar Teknologi,IDNIC-PTPASTI-AS-ID,ID,PT Patra Sinar Teknologi,False,False,False,,0,0,0
-103.176.160.146,12,4,2026-11-13T00:47:57.437546Z,2026-12-07T04:55:22.873303Z,AS141526 Jbn Online Private Limited,JBNOPL-AS-IN,IN,JBN Solution Private Limited,False,False,False,,0,1,0
 103.191.204.229,12,4,2026-08-21T16:35:39.236229Z,2026-08-29T05:23:36.219701Z,AS150019 Vishwamani Solutions Pvt Ltd,VISHWAMAN-AS-IN,IN,Vishwamani Solutions Pvt Ltd,False,False,False,,0,0,0
 103.195.238.14,12,4,2026-11-17T17:24:20.273286Z,2026-11-17T17:25:53.240800Z,AS151858 INTERDIGI JOINT STOCK COMPANY,INTERDIGI-VN,VN,AZ Viet NAM Communications Technology Company Limited,False,False,False,,0,0,0
 103.211.21.213,12,4,2026-11-15T08:04:06.258501Z,2026-12-06T19:18:25.894709Z,AS135872 GTPL KCBPL BROADBAND PVT LTD,GTPLKCBPL-AS,IN,Gtpl Kcbpl Broadband PVT LTD,False,False,False,213-21.211.103.static.gtplkcbpl.in,0,0,0
@@ -3052,7 +3052,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 125.124.42.183,12,4,2026-09-30T12:33:39.818262Z,2026-10-31T23:13:40.618220Z,AS58461 CT HangZhou IDC,CT-HangZhou-IDC,CN,Chinanet,False,False,False,,0,0,0
 125.212.251.7,12,4,2026-11-04T19:54:03.999438Z,2026-11-04T19:54:14.177740Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,Viettel Group,False,False,False,mrspook.com,0,0,0
 125.215.199.37,12,4,2026-07-17T06:12:01.365173Z,2026-08-07T03:59:58.240465Z,AS4515 PCCW IMS Ltd (PCCW Business Internet Access),PCCW-AS-AP,HK,C S (hk) CO Limited,False,False,False,,0,0,0
-125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,www.sd4510.com.tw,0,0,0
+125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,mail.sd4510.com.tw,0,0,0
 125.228.154.55,12,4,2026-08-27T12:45:38.892563Z,2026-11-17T19:28:35.211826Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,125-228-154-55.hinet-ip.hinet.net,0,0,0
 129.121.142.45,12,4,2026-11-19T23:58:55.811310Z,2026-11-19T23:59:00.898800Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,False,False,False,129-121-142-45.unifiedlayer.com,0,0,0
 130.185.96.113,12,4,2026-07-21T11:50:27.285041Z,2026-08-06T19:05:24.275432Z,AS16116 Pelephone Communications Ltd.,Pelephone Communications Ltd.,IL,Pelephone Communications Ltd,False,False,True,,0,0,0
@@ -3086,12 +3086,12 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 171.231.181.120,12,4,2026-10-15T16:06:31.648647Z,2026-10-15T16:06:41.495851Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.189.154,12,4,2026-08-16T05:59:54.767553Z,2026-08-16T06:03:05.436605Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.194.18,12,4,2026-12-02T18:18:28.868695Z,2026-12-02T18:18:52.165914Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-171.231.194.170,12,4,2026-10-09T17:52:48.832638Z,2026-10-09T17:53:10.982047Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.231.195.14,12,4,2026-11-12T07:38:09.226743Z,2026-11-12T07:38:30.002193Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.231.195.149,12,4,2026-10-28T04:18:40.503877Z,2026-10-28T04:18:49.838570Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.243.149.187,12,4,2026-11-07T01:04:44.442439Z,2026-11-07T01:05:00.682276Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.194.170,12,4,2026-10-09T17:52:48.832638Z,2026-10-09T17:53:10.982047Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.195.14,12,4,2026-11-12T07:38:09.226743Z,2026-11-12T07:38:30.002193Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.195.149,12,4,2026-10-28T04:18:40.503877Z,2026-10-28T04:18:49.838570Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.243.149.187,12,4,2026-11-07T01:04:44.442439Z,2026-11-07T01:05:00.682276Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.243.149.238,12,4,2026-09-30T07:02:12.017370Z,2026-09-30T07:02:33.376102Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.243.150.47,12,4,2026-10-25T06:49:54.132722Z,2026-10-25T06:50:07.822250Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.243.150.47,12,4,2026-10-25T06:49:54.132722Z,2026-10-25T06:50:07.822250Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 172.56.105.143,12,4,2026-11-27T23:19:59.105738Z,2026-12-03T00:07:36.539722Z,"AS21928 T-Mobile USA, Inc.",T-MOBILE-AS21928,US,"T-Mobile USA, Inc.",False,False,True,,0,0,0
 173.163.186.155,12,4,2026-07-27T11:30:52.028692Z,2026-07-27T12:20:46.881605Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,MEM VET HOSP OLD FOR,False,False,False,,0,0,0
 174.94.236.211,12,4,2026-07-08T06:55:58.908222Z,2026-08-02T01:54:32.722397Z,AS577 Bell Canada,BACOM,CA,"Bell Mobility, Inc.",False,False,False,,0,0,0
@@ -3143,6 +3143,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 182.31.212.167,12,4,2026-08-27T13:09:07.306437Z,2026-11-17T16:15:17.154676Z,AS9694 Seokyung Cable Television Co.. Ltd.,SEOKYUNG-CATV-AS-KR,KR,Seokyung Cable Television Co.. Ltd,False,False,False,,0,0,0
 182.52.72.164,12,4,2026-08-18T06:22:47.412841Z,2026-08-24T07:06:19.783534Z,AS23969 TOT Public Company Limited,TOT-NET,TH,TOT Public Company Limited,False,False,False,node-eck.pool-182-52.dynamic.nt-isp.net,0,0,0
 182.66.211.2,12,4,2026-11-23T17:22:50.957948Z,2026-12-07T00:12:33.870595Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,False,abts-north-dynamic-2.211.66.182.airtelbroadband.in,0,1,0
+182.76.107.16,12,4,2026-11-23T20:38:56.335033Z,2026-12-07T05:03:00.382459Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Ltd,False,False,True,nsg-static-16.107.76.182-airtel.com,0,2,0
 182.79.218.101,12,4,2026-07-14T20:24:18.350632Z,2026-08-04T11:05:23.810335Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel,False,False,True,,0,0,0
 182.93.95.214,12,4,2026-08-23T19:35:24.245232Z,2026-10-06T15:28:38.203572Z,"AS4007 Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",SUBISU-CABLENET-AS-AP,NP,Subisu Cablenet,False,False,False,,0,0,0
 182.95.186.182,12,4,2026-08-21T15:07:48.088243Z,2026-08-24T16:50:48.485594Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,False,,0,0,0
