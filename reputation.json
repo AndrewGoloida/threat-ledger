@@ -1,27 +1,9 @@
 {
- "generated": "2026-12-06T23:45:07Z",
+ "generated": "2026-12-07T00:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3286,
  "records": [
-  {
-   "ip": "77.239.124.213",
-   "reputation_score": 52,
-   "honeypot_attempts": 23,
-   "first_seen": "2026-12-06T09:35:16.768007Z",
-   "last_seen": "2026-12-06T10:42:05.033175Z",
-   "asn": "AS198364 BANATSYNC SRL",
-   "as_name": "BANATSYNC-SRL",
-   "country": "FR",
-   "org": "RocketCloud",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 23,
-   "command_count": 23,
-   "download_url_count": 0
-  },
   {
    "ip": "2.57.121.25",
    "reputation_score": 50,
@@ -982,6 +964,24 @@
    "honeypot_attempts": 29,
    "first_seen": "2026-10-25T09:58:36.397932Z",
    "last_seen": "2026-10-25T11:01:34.020971Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "77.239.124.213",
+   "reputation_score": 42,
+   "honeypot_attempts": 23,
+   "first_seen": "2026-12-06T09:35:16.768007Z",
+   "last_seen": "2026-12-06T10:42:05.033175Z",
    "asn": "AS198364 BANATSYNC SRL",
    "as_name": "BANATSYNC-SRL",
    "country": "FR",
@@ -2201,24 +2201,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "152.136.204.48",
-   "reputation_score": 37,
-   "honeypot_attempts": 7,
-   "first_seen": "2026-10-28T01:56:09.619706Z",
-   "last_seen": "2026-12-06T05:37:26.923107Z",
-   "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited",
-   "as_name": "TENCENT-NET-AP",
-   "country": "CN",
-   "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 4,
-   "download_url_count": 0
-  },
-  {
    "ip": "153.37.177.219",
    "reputation_score": 37,
    "honeypot_attempts": 21,
@@ -2234,24 +2216,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "154.221.20.92",
-   "reputation_score": 37,
-   "honeypot_attempts": 7,
-   "first_seen": "2026-09-05T23:00:48.343262Z",
-   "last_seen": "2026-12-06T17:31:53.854493Z",
-   "asn": "AS142403 YISU CLOUD LTD",
-   "as_name": "YISUCLOUDLTD-HK",
-   "country": "HK",
-   "org": "Asline Limited",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 4,
    "download_url_count": 0
   },
   {
@@ -2702,24 +2666,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "20.184.59.236",
-   "reputation_score": 34,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-06T00:25:47.329402Z",
-   "last_seen": "2026-12-06T00:26:23.798864Z",
-   "asn": "AS8075 Microsoft Corporation",
-   "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK",
-   "country": "SG",
-   "org": "Microsoft Azure Cloud (southeastasia)",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 4,
    "download_url_count": 0
   },
   {
@@ -8069,6 +8015,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "152.136.204.48",
+   "reputation_score": 27,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-10-28T01:56:09.619706Z",
+   "last_seen": "2026-12-06T05:37:26.923107Z",
+   "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited",
+   "as_name": "TENCENT-NET-AP",
+   "country": "CN",
+   "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "154.80.128.174",
    "reputation_score": 27,
    "honeypot_attempts": 7,
@@ -8092,6 +8056,24 @@
    "honeypot_attempts": 7,
    "first_seen": "2026-07-21T23:24:44.034435Z",
    "last_seen": "2026-11-21T01:37:59.292087Z",
+   "asn": "AS142403 YISU CLOUD LTD",
+   "as_name": "YISUCLOUDLTD-HK",
+   "country": "HK",
+   "org": "Asline Limited",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "154.221.20.92",
+   "reputation_score": 27,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-09-05T23:00:48.343262Z",
+   "last_seen": "2026-12-06T17:31:53.854493Z",
    "asn": "AS142403 YISU CLOUD LTD",
    "as_name": "YISUCLOUDLTD-HK",
    "country": "HK",
@@ -18005,6 +17987,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "20.184.59.236",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-06T00:25:47.329402Z",
+   "last_seen": "2026-12-06T00:26:23.798864Z",
+   "asn": "AS8075 Microsoft Corporation",
+   "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK",
+   "country": "SG",
+   "org": "Microsoft Azure Cloud (southeastasia)",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "20.197.11.4",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -20357,7 +20357,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -20412,7 +20412,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -20502,7 +20502,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21623,24 +21623,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "187.230.113.226",
-   "reputation_score": 23,
-   "honeypot_attempts": 5,
-   "first_seen": "2026-12-06T23:15:35.444412Z",
-   "last_seen": "2026-12-06T23:16:39.940854Z",
-   "asn": "AS8151 Uninet S.A. de C.V.",
-   "as_name": "UNINET",
-   "country": "MX",
-   "org": "Uninet S.A. de C.V",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "dsl-187-230-113-226-dyn.prod-infinitum.com.mx",
-   "creds_tried_count": 4,
-   "command_count": 4,
-   "download_url_count": 0
-  },
-  {
    "ip": "41.204.63.118",
    "reputation_score": 22,
    "honeypot_attempts": 6,
@@ -21692,24 +21674,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "78.17.187.4",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-02T06:40:05.751969Z",
-   "last_seen": "2026-12-06T21:51:07.767944Z",
-   "asn": "AS207003 Web1 Oy",
-   "as_name": "WEB1-AS",
-   "country": "FI",
-   "org": "Web1 Oy",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 2,
    "download_url_count": 0
   },
   {
@@ -22070,24 +22034,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "121.167.150.214",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-11-28T17:45:37.961370Z",
-   "last_seen": "2026-12-06T06:55:59.135142Z",
-   "asn": "AS4766 Korea Telecom",
-   "as_name": "KIXS-AS-KR",
-   "country": "KR",
-   "org": "Kornet",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 9,
    "download_url_count": 0
   },
   {
@@ -30365,7 +30311,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34631,7 +34577,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44963,7 +44909,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -45504,6 +45450,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "dsl-78-33-212-187-dynamic.prod-infinitum.com.mx",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "187.230.113.226",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-06T23:15:35.444412Z",
+   "last_seen": "2026-12-06T23:16:39.940854Z",
+   "asn": "AS8151 Uninet S.A. de C.V.",
+   "as_name": "UNINET",
+   "country": "MX",
+   "org": "Uninet S.A. de C.V",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "dsl-187-230-113-226-dyn.prod-infinitum.com.mx",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46224,7 +46188,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46890,7 +46854,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47430,7 +47394,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47736,7 +47700,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "h-46-59-109-240.A463.priv.bahnhof.se",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -48762,7 +48726,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -48798,7 +48762,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-north-static-015.239.246.61.airtelbroadband.in",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49451,6 +49415,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "78.17.187.4",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-02T06:40:05.751969Z",
+   "last_seen": "2026-12-06T21:51:07.767944Z",
+   "asn": "AS207003 Web1 Oy",
+   "as_name": "WEB1-AS",
+   "country": "FI",
+   "org": "Web1 Oy",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "78.66.44.23",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -49914,7 +49896,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50760,7 +50742,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "95-165-159-70.static.spd-mgts.ru",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50796,7 +50778,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "99-121-112-251.lightspeed.gdrpmi.sbcglobal.net",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51174,7 +51156,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "ip-58.40.hsp.net.id",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51534,7 +51516,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "213-21.211.103.static.gtplkcbpl.in",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -52668,7 +52650,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -52920,7 +52902,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "dynamic-ip-adsl.viettel.vn",
-   "creds_tried_count": 3,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -52938,7 +52920,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "dynamic-ip-adsl.viettel.vn",
-   "creds_tried_count": 4,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53424,7 +53406,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53910,7 +53892,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53992,6 +53974,24 @@
    "honeypot_attempts": 4,
    "first_seen": "2026-11-02T17:51:53.631680Z",
    "last_seen": "2026-12-02T00:28:25.509565Z",
+   "asn": "AS4766 Korea Telecom",
+   "as_name": "KIXS-AS-KR",
+   "country": "KR",
+   "org": "Kornet",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "121.167.150.214",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-28T17:45:37.961370Z",
+   "last_seen": "2026-12-06T06:55:59.135142Z",
    "asn": "AS4766 Korea Telecom",
    "as_name": "KIXS-AS-KR",
    "country": "KR",
@@ -54180,7 +54180,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-tn-static-015.72.165.122.airtelbroadband.in",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54198,7 +54198,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-kk-static-042.49.166.122.airtelbroadband.in",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54611,7 +54611,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55530,7 +55530,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55962,7 +55962,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "180-176-211-166.dynamic.kbronet.com.tw",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56718,7 +56718,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "187-50-226-182.customer.tdatabrasil.net.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56754,7 +56754,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "187-51-219-26.customer.tdatabrasil.net.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57528,7 +57528,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "201-63-138-70.customer.tdatabrasil.net.br",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57600,7 +57600,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "arpa.static.242.94.53.202.nettlinx.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
