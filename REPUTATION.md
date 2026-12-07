@@ -1,11 +1,11 @@
 # SSH Honeypot IP Reputation
 
-**3310 IPs** that made repeated unauthenticated SSH login attempts against a public
+**3313 IPs** that made repeated unauthenticated SSH login attempts against a public
 honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded list, and
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-12-07T03:45:06Z · 1134 from hosting/datacenter ranges · 1 progressed to running commands.
+Generated 2026-12-07T04:00:06Z · 1135 from hosting/datacenter ranges · 1 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -13,13 +13,13 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 
 | Country | IPs |
 |---------|-----|
-| CN | 485 |
+| CN | 486 |
 | US | 366 |
 | NL | 264 |
 | IN | 264 |
-| KR | 167 |
+| KR | 168 |
 | VN | 154 |
-| HK | 133 |
+| HK | 134 |
 | BR | 133 |
 | RU | 123 |
 | ID | 94 |
@@ -31,7 +31,7 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 | MICROSOFT-CORP-MSN-AS-BLOCK | 163 |
 | BANATSYNC-SRL | 147 |
 | CHINANET-BACKBONE | 124 |
-| KIXS-AS-KR | 100 |
+| KIXS-AS-KR | 101 |
 | ORACLE-BMC-31898 | 87 |
 | TECHTIES-AS | 86 |
 | DIGITALOCEAN-ASN | 80 |
