@@ -1698,7 +1698,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 39.117.79.36,14,6,2026-07-15T10:50:39.814140Z,2026-08-04T10:57:56.634571Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 39.181.2.46,14,6,2026-07-13T19:34:49.691798Z,2026-07-15T08:26:04.055773Z,AS56041 China Mobile communications corporation,CMNET-Zhejiang-AP,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 41.93.28.12,14,6,2026-07-26T13:58:11.536393Z,2026-07-30T02:09:54.143080Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,tmsmocu.ternet.or.tz,0,0,0
-41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,portal.ternet.or.tz,0,0,0
+41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,membership.ternet.or.tz,0,0,0
 41.93.32.39,14,6,2026-07-22T19:42:15.092344Z,2026-10-01T07:22:54.821137Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Ternet Services,False,False,False,,0,0,0
 41.93.82.201,14,6,2026-10-01T09:51:35.689775Z,2026-10-09T16:49:25.360724Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Tanzania Education And Research Network,False,False,False,,0,0,0
 41.111.227.10,14,6,2026-08-27T22:23:05.988075Z,2026-09-23T13:56:24.162349Z,AS36947 Telecom Algeria,ALGTEL-AS,DZ,Algerie Telecom,False,False,False,,0,0,0
@@ -2832,7 +2832,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 90.70.76.142,12,4,2026-08-21T13:18:04.974764Z,2026-08-27T18:32:42.950104Z,AS3215 Orange S.A.,AS3215,FR,Orange,False,False,False,lfbn-rou-1-615-142.w90-70.abo.wanadoo.fr,0,0,0
 90.152.180.248,12,4,2026-08-22T14:20:35.028381Z,2026-08-31T03:33:11.735330Z,AS8562 A1 Telekom Austria AG,LICPLUS-AS,AT,FIXIP-A1TA,False,False,False,90-152-180-248.static.highway.a1.net,0,0,0
 91.144.158.231,12,4,2026-11-12T01:54:20.585450Z,2026-11-12T01:54:26.917661Z,"AS42116 JSC ""ER-Telecom Holding""",ERTH-NCHLN-AS,RU,"CJSC ""ER-Telecom Holding"" Naberezhnye Chelny branch",False,False,False,91x144x158x231.static-business.chelny.ertelecom.ru,0,0,0
-91.146.167.76,12,4,2026-08-23T05:13:33.718113Z,2026-08-29T17:46:18.327912Z,AS8462 Tarr Kft.,TARR1,HU,Tarr Ltd,False,False,False,,0,0,0
+91.146.167.76,12,4,2026-08-23T05:13:33.718113Z,2026-08-29T17:46:18.327912Z,AS8462 Tarr Kft.,TARR1,HU,Tarr Ltd,False,False,False,fix167-76.cable.tolna.net,0,0,0
 91.187.212.130,12,4,2026-11-24T18:23:45.735980Z,2026-12-01T20:14:35.217282Z,AS31115 INTRED S.p.A.,INTRED-AS,IT,INTRED xDSL L BUSINESS NET B061,False,False,False,host-91.187.212-130.pool.intred.it,0,0,0
 92.62.74.41,12,4,2026-07-12T08:40:50.278844Z,2026-07-22T15:49:15.635208Z,AS29061 CJSC SAIMA TELECOM,SAIMANET-AS,KG,Saimanet,False,False,False,92-62-74-41.saimanet.kg,0,0,0
 92.255.196.185,12,4,2026-07-19T12:04:35.494744Z,2026-08-05T20:55:27.459949Z,"AS41668 JSC ""ER-Telecom Holding""",ERTH-KAZAN-AS,RU,"JSC ""ER-Telecom Holding"" Kazan' Branch",False,False,False,92x255x196x185.static-customer.kzn.ertelecom.ru,0,0,0
