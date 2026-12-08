@@ -32,6 +32,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 31.57.184.247,44,16,2026-08-09T00:49:33.919593Z,2026-08-11T13:37:56.886408Z,AS197769 VPS Dedicated LLC,VPSDEDICATED-AS,US,VPS Dedicated LLC,True,True,False,,0,0,0
 77.239.124.238,44,16,2026-07-26T22:47:56.178449Z,2026-07-26T23:51:05.069128Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,True,False,,0,0,0
 209.99.190.186,44,16,2026-11-15T01:55:10.061114Z,2026-11-15T02:21:21.033022Z,AS402253 SKN Subnet & Telecom Ltd,SKN-NETWORK-1,CH,HostRoyale Technologies,True,True,False,,0,0,0
+77.239.124.143,43,13,2026-12-08T07:34:44.481375Z,2026-12-08T08:35:50.969727Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,13,13,0
 195.178.110.26,43,15,2026-07-14T20:29:55.341270Z,2026-07-14T20:56:18.307830Z,AS48090 TECHOFF SRV LIMITED,DMZHOST,AD,Techoff SRV Limited,True,True,False,,0,0,0
 2.57.122.168,42,425,2026-07-05T23:38:11.780670Z,2026-07-28T13:57:53.957579Z,AS47890 UNMANAGED LTD,UNMANAGED-DEDICATED-SERVERS,NL,Techoff SRV Limited,True,False,False,,0,0,0
 2.57.122.209,42,371,2026-07-01T09:30:04.005031Z,2026-07-27T22:36:03.899849Z,AS47890 UNMANAGED LTD,UNMANAGED-DEDICATED-SERVERS,NL,Techoff SRV Limited,True,False,False,,0,0,0
@@ -104,6 +105,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 77.239.124.157,40,20,2026-11-05T05:21:18.708513Z,2026-11-05T06:26:24.119718Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 77.239.124.252,40,12,2026-07-25T14:25:47.170330Z,2026-07-25T15:30:44.280801Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,True,False,,0,0,0
 45.148.10.61,39,11,2026-10-03T21:41:43.771430Z,2026-10-03T22:07:51.888847Z,AS48090 TECHOFF SRV LIMITED,DMZHOST,NL,Techoff SRV Limited,True,True,False,,0,0,0
+77.239.124.219,39,9,2026-12-08T07:37:33.965370Z,2026-12-08T08:40:16.127490Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,9,9,0
 91.92.47.96,39,11,2026-07-15T10:24:04.846682Z,2026-07-25T04:54:55.744302Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,True,False,,0,0,0
 155.103.69.40,39,19,2026-07-09T17:31:27.723735Z,2026-07-14T09:51:13.706264Z,"AS44382 Fiba Cloud Operation Company, LLC",WhiteLabel,TR,"White Label Services, LLC",True,False,False,static-155-103-69-40.whitelabelservices.us,0,0,0
 164.92.230.130,39,11,2026-10-11T20:41:40.405473Z,2026-10-11T21:06:58.396616Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,DE,"DigitalOcean, LLC",True,True,False,,0,0,0
@@ -460,7 +462,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 172.190.51.254,27,7,2026-08-03T07:46:59.889786Z,2026-11-21T03:09:49.867437Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 178.62.113.179,27,7,2026-09-01T22:43:18.312286Z,2026-09-01T22:59:32.104998Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,Digital Ocean,True,False,False,,0,0,0
 180.76.104.208,27,7,2026-07-07T22:10:29.273382Z,2026-07-28T06:48:14.154835Z,"AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",Baidu,CN,"Beijing Baidu Netcom Science and Technology Co., Ltd.",True,False,False,,0,0,0
-180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,,0,0,0
+180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,node-1byh.pool-180-180.dynamic.nt-isp.net,0,0,0
 206.189.26.120,27,7,2026-10-16T22:19:46.010575Z,2026-10-16T22:35:41.018532Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,"DigitalOcean, LLC",True,False,False,,0,0,0
 206.189.134.210,27,7,2026-07-19T20:43:38.776730Z,2026-07-19T21:01:54.602552Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,IN,"DigitalOcean, LLC",True,False,False,,0,0,0
 2.26.7.133,26,6,2026-07-30T02:09:19.446201Z,2026-08-06T07:38:11.809188Z,AS215439 PLAY2GO INTERNATIONAL LIMITED,PLAY2GO-NET,SE,Play2go Customers Network,True,False,False,,0,0,0
@@ -1808,7 +1810,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 81.23.173.32,14,6,2026-08-26T02:10:46.925276Z,2026-09-07T21:30:35.573929Z,AS8359 MTS PJSC,MTS,RU,MTS Saransk Fixed Broadband Network,False,False,True,81-23-173-32.zgtk.ru,0,0,0
 81.28.167.30,14,6,2026-10-10T17:43:01.664344Z,2026-11-03T13:53:47.308522Z,AS8439 JSC AIST,AIST,RU,JSC AIST,False,False,False,,0,0,0
 81.192.46.29,14,6,2026-10-10T08:54:31.818700Z,2026-10-20T17:14:14.923801Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-29-46-192-81.adsl.iam.net.ma,0,0,0
-81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-32-46-192-81.adsl.iam.net.ma,0,0,0
+81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,invtfm5.ma,0,0,0
 81.192.46.45,14,6,2026-09-25T06:49:32.206685Z,2026-10-30T09:43:09.703649Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-45-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.49,14,6,2026-07-21T08:44:52.358930Z,2026-10-12T20:56:28.134072Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-49-46-192-81.adsl.iam.net.ma,0,0,0
 81.193.216.17,14,6,2026-10-18T21:15:44.092185Z,2026-11-27T14:37:36.175588Z,AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,MEO-RESIDENCIAL,PT,PT Comunicacoes S.A.,False,False,False,bl4-216-17.dsl.telepac.pt,0,0,0
@@ -3072,7 +3074,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 125.124.42.183,12,4,2026-09-30T12:33:39.818262Z,2026-10-31T23:13:40.618220Z,AS58461 CT HangZhou IDC,CT-HangZhou-IDC,CN,Chinanet,False,False,False,,0,0,0
 125.212.251.7,12,4,2026-11-04T19:54:03.999438Z,2026-11-04T19:54:14.177740Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,Viettel Group,False,False,False,mrspook.com,0,0,0
 125.215.199.37,12,4,2026-07-17T06:12:01.365173Z,2026-08-07T03:59:58.240465Z,AS4515 PCCW IMS Ltd (PCCW Business Internet Access),PCCW-AS-AP,HK,C S (hk) CO Limited,False,False,False,,0,0,0
-125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,www.sd4510.com.tw,0,0,0
+125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,mail.sd4510.com.tw,0,0,0
 125.228.154.55,12,4,2026-08-27T12:45:38.892563Z,2026-11-17T19:28:35.211826Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,125-228-154-55.hinet-ip.hinet.net,0,0,0
 128.185.208.42,12,4,2026-11-16T05:58:36.774657Z,2026-12-07T06:25:49.080833Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,True,,0,0,0
 129.121.142.45,12,4,2026-11-19T23:58:55.811310Z,2026-11-19T23:59:00.898800Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,False,False,False,129-121-142-45.unifiedlayer.com,0,0,0
