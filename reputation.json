@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T00:00:07Z",
+ "generated": "2026-12-08T00:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3349,
+ "count": 3350,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20483,7 +20483,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34721,7 +34721,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55259,7 +55259,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -59023,6 +59023,24 @@
    "is_mobile": false,
    "rdns": "210.4.68-73.bdcom.com",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "210.6.41.224",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-25T09:00:16.701916Z",
+   "last_seen": "2026-12-08T00:06:30.230581Z",
+   "asn": "AS9269 Hong Kong Broadband Network Ltd.",
+   "as_name": "HKBN-AS-AP",
+   "country": "HK",
+   "org": "Hong Kong Broadband Network Ltd",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "210006041224.ctinets.com",
+   "creds_tried_count": 1,
    "command_count": 0,
    "download_url_count": 0
   },
