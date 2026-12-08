@@ -1,4 +1,5 @@
 ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,org,is_hosting,is_proxy,is_mobile,rdns,command_count,creds_tried_count,download_url_count
+77.239.124.208,52,22,2026-12-08T21:17:19.626067Z,2026-12-08T22:22:17.061702Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,22,22,0
 2.57.121.25,50,841,2026-06-24T11:50:38.355056Z,2026-07-30T03:44:24.290157Z,AS47890 UNMANAGED LTD,UNMANAGED-DEDICATED-SERVERS,GB,Unmanaged LTD,True,True,False,hosting25.tronicsat.com,0,0,0
 2.57.121.112,50,621,2026-06-24T11:51:17.735885Z,2026-07-30T04:20:16.203413Z,AS47890 UNMANAGED LTD,UNMANAGED-DEDICATED-SERVERS,GB,Unmanaged LTD,True,True,False,dns112.personaliseplus.com,0,0,0
 2.57.122.238,50,770,2026-07-02T10:03:45.105847Z,2026-07-29T22:40:01.862139Z,AS47890 UNMANAGED LTD,UNMANAGED-DEDICATED-SERVERS,NL,Techoff SRV Limited,True,True,False,,0,0,0
@@ -3076,7 +3077,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 125.124.42.183,12,4,2026-09-30T12:33:39.818262Z,2026-10-31T23:13:40.618220Z,AS58461 CT HangZhou IDC,CT-HangZhou-IDC,CN,Chinanet,False,False,False,,0,0,0
 125.212.251.7,12,4,2026-11-04T19:54:03.999438Z,2026-11-04T19:54:14.177740Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,Viettel Group,False,False,False,mrspook.com,0,0,0
 125.215.199.37,12,4,2026-07-17T06:12:01.365173Z,2026-08-07T03:59:58.240465Z,AS4515 PCCW IMS Ltd (PCCW Business Internet Access),PCCW-AS-AP,HK,C S (hk) CO Limited,False,False,False,,0,0,0
-125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,www.sd4510.com.tw,0,0,0
+125.227.174.182,12,4,2026-11-28T17:19:59.663300Z,2026-11-28T17:20:35.914508Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,mail.sd4510.com.tw,0,0,0
 125.228.154.55,12,4,2026-08-27T12:45:38.892563Z,2026-11-17T19:28:35.211826Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,125-228-154-55.hinet-ip.hinet.net,0,0,0
 128.185.208.42,12,4,2026-11-16T05:58:36.774657Z,2026-12-07T06:25:49.080833Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,True,,0,0,0
 129.121.142.45,12,4,2026-11-19T23:58:55.811310Z,2026-11-19T23:59:00.898800Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,False,False,False,129-121-142-45.unifiedlayer.com,0,0,0

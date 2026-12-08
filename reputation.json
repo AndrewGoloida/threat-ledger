@@ -1,9 +1,27 @@
 {
- "generated": "2026-12-08T22:15:06Z",
+ "generated": "2026-12-08T22:30:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3358,
+ "count": 3359,
  "records": [
+  {
+   "ip": "77.239.124.208",
+   "reputation_score": 52,
+   "honeypot_attempts": 22,
+   "first_seen": "2026-12-08T21:17:19.626067Z",
+   "last_seen": "2026-12-08T22:22:17.061702Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 22,
+   "command_count": 22,
+   "download_url_count": 0
+  },
   {
    "ip": "2.57.121.25",
    "reputation_score": 50,
@@ -55403,7 +55421,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
