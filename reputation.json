@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:45:06Z",
+ "generated": "2026-12-08T00:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3349,
@@ -2273,24 +2273,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "69.6.221.18",
-   "reputation_score": 36,
-   "honeypot_attempts": 6,
-   "first_seen": "2026-11-06T01:06:28.197866Z",
-   "last_seen": "2026-12-07T09:49:20.310382Z",
-   "asn": "AS31898 Oracle Corporation",
-   "as_name": "ORACLE-BMC-31898",
-   "country": "BR",
-   "org": "Oracle Corporation",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "vps-14793482.humanizar.org.br",
-   "creds_tried_count": 3,
-   "command_count": 2,
-   "download_url_count": 0
-  },
-  {
    "ip": "77.239.124.237",
    "reputation_score": 36,
    "honeypot_attempts": 16,
@@ -3134,24 +3116,6 @@
    "rdns": "167.93.74.97.host.secureserver.net",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "101.43.175.238",
-   "reputation_score": 34,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-09-15T05:30:43.920632Z",
-   "last_seen": "2026-12-07T06:12:01.579147Z",
-   "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited",
-   "as_name": "TENCENT-NET-AP",
-   "country": "CN",
-   "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 3,
    "download_url_count": 0
   },
   {
@@ -4518,7 +4482,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "theodorennelson.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -4950,7 +4914,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "vds168063.mgnhost.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -8333,7 +8297,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -11052,6 +11016,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "69.6.221.18",
+   "reputation_score": 26,
+   "honeypot_attempts": 6,
+   "first_seen": "2026-11-06T01:06:28.197866Z",
+   "last_seen": "2026-12-07T09:49:20.310382Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "BR",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "vps-14793482.humanizar.org.br",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -18666,7 +18648,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "50-6-193-166.unifiedlayer.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18738,7 +18720,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19283,6 +19265,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "101.43.175.238",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-09-15T05:30:43.920632Z",
+   "last_seen": "2026-12-07T06:12:01.579147Z",
+   "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited",
+   "as_name": "TENCENT-NET-AP",
+   "country": "CN",
+   "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "102.220.160.39",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -19476,7 +19476,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -20483,7 +20483,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21042,7 +21042,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21836,24 +21836,6 @@
    "rdns": "91.92.199.36.neterra.net",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "101.96.193.183",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-11-28T01:28:35.354289Z",
-   "last_seen": "2026-12-07T02:08:44.005499Z",
-   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
-   "as_name": "VOLCANO-ENGINE",
-   "country": "CN",
-   "org": "Beijing Volcano Engine Technology Co., Ltd.",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 2,
    "download_url_count": 0
   },
   {
@@ -28655,7 +28637,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44046,7 +44028,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -45287,7 +45269,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -45305,7 +45287,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -45342,7 +45324,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "faculdadeunica.static.gvt.net.br",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46314,7 +46296,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46674,7 +46656,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "syn-024-211-086-244.res.spectrum.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47034,7 +47016,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47376,7 +47358,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "broadband-37.204-22-234.ip.moscow.rt.ru",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47628,7 +47610,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47736,7 +47718,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "undefined.hostname.localhost",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49356,7 +49338,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49590,7 +49572,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "syn-072-225-141-225.res.spectrum.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49644,7 +49626,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 3,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49770,7 +49752,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "user233.77-105-207.netatonce.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50454,7 +50436,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50490,7 +50472,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "h-85-24-200-219.A158.priv.bahnhof.se",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50508,7 +50490,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "199-246-29-85.dyn.estpak.ee",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50760,7 +50742,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "89-160-34-69.cust.bredband2.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -50814,7 +50796,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "89-233-203-159.cust.bredband2.com",
-   "creds_tried_count": 3,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51192,7 +51174,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "95-165-84-70.dynamic.spd-mgts.ru",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51353,6 +51335,24 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "101.96.193.183",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-28T01:28:35.354289Z",
+   "last_seen": "2026-12-07T02:08:44.005499Z",
+   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
+   "as_name": "VOLCANO-ENGINE",
+   "country": "CN",
+   "org": "Beijing Volcano Engine Technology Co., Ltd.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
@@ -52686,7 +52686,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "111-70-49-181.emome-ip.hinet.net",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53154,7 +53154,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53424,7 +53424,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54216,7 +54216,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54576,7 +54576,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54594,7 +54594,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54738,7 +54738,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-north-static-166.70.160.122.airtelbroadband.in",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -54846,7 +54846,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-mp-static-245.197.168.122.airtelbroadband.in",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55116,7 +55116,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 3,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55259,7 +55259,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55296,7 +55296,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55350,7 +55350,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55368,7 +55368,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "136-50-162-34.googlefiber.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55566,7 +55566,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55835,7 +55835,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55871,7 +55871,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55979,7 +55979,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55997,7 +55997,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -56214,7 +56214,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "176-99-110-229.giga.net.ru",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56250,7 +56250,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56412,7 +56412,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56718,7 +56718,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56916,7 +56916,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-north-dynamic-2.211.66.182.airtelbroadband.in",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56934,7 +56934,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "nsg-static-16.107.76.182-airtel.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56988,7 +56988,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57312,7 +57312,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "181.87.roitl.ru",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57438,7 +57438,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "dynamic-ip-18680230116.cable.net.co",
-   "creds_tried_count": 3,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57528,7 +57528,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57672,7 +57672,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "ccabv.org.cta.gvt.net.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57708,7 +57708,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "187-92-28-238.customer.tdatabrasil.net.br",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58032,7 +58032,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "host-191-241-142-180.red.paralelo46.com.ar",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58230,7 +58230,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58356,7 +58356,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58446,7 +58446,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "201-15-149-254.pltce300.ipd.brasiltelecom.net.br",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58464,7 +58464,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58626,7 +58626,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58914,7 +58914,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "206-42-56-228-tmp.static.brisanet.net.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -59418,7 +59418,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "217-211-91-162-no2550.tbcn.telia.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -59508,7 +59508,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -59832,7 +59832,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -60264,7 +60264,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "223-197-145-33.static.imsbiz.com",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
