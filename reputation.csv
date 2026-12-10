@@ -706,7 +706,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 107.155.15.191,26,6,2026-07-30T21:49:43.069386Z,2026-08-12T10:12:51.818211Z,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,UCLOUD-HK-AS-AP,JP,UCLOUD,True,False,False,,0,0,0
 107.155.15.218,26,6,2026-09-28T20:17:52.830942Z,2026-10-04T20:12:39.176164Z,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,UCLOUD-HK-AS-AP,JP,UCLOUD,True,False,False,,0,0,0
 107.170.212.206,26,6,2026-08-29T11:36:27.676250Z,2026-09-23T14:58:25.739472Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,US,Digital Ocean,True,False,False,,0,0,0
-107.189.27.179,26,6,2026-07-18T03:36:49.222385Z,2026-08-24T17:41:37.655974Z,AS14956 RouterHosting LLC,ROUTERHOSTING,NL,FranTech Solutions,True,False,False,179.27.189.107.static.cloudzy.com,0,0,0
+107.189.27.179,26,6,2026-07-18T03:36:49.222385Z,2026-08-24T17:41:37.655974Z,AS14956 RouterHosting LLC,ROUTERHOSTING,NL,FranTech Solutions,True,False,False,,0,0,0
 108.174.145.192,26,6,2026-09-21T09:32:05.608658Z,2026-09-26T10:17:32.023908Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,BR,Oracle Corporation,True,False,False,108-174-145-192.unifiedlayer.com,0,0,0
 108.174.147.36,26,6,2026-08-09T03:41:02.418502Z,2026-08-15T16:44:45.869022Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,BR,Oracle Corporation,True,False,False,108-174-147-36.unifiedlayer.com,0,0,0
 108.174.156.122,26,6,2026-08-07T06:25:01.791623Z,2026-10-05T00:06:00.506317Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,CO,Oracle Corporation,True,False,False,108-174-156-122.unifiedlayer.com,0,0,0
@@ -764,7 +764,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 141.95.54.130,26,6,2026-09-10T08:26:07.669719Z,2026-10-23T08:22:02.683112Z,AS16276 OVH SAS,OVH,DE,OVH GmbH,True,False,False,vps-9c56d717.vps.ovh.net,0,0,0
 141.95.162.162,26,6,2026-10-02T14:56:04.099148Z,2026-10-07T07:04:51.190765Z,AS16276 OVH SAS,OVH,FR,OVH,True,False,False,vps-d1818739.vps.ovh.net,0,0,0
 141.95.242.9,26,6,2026-09-19T02:42:36.539614Z,2026-09-26T07:13:31.744235Z,AS16276 OVH SAS,OVH,FR,OVH,True,False,False,smtp.emoney-services.com,0,0,0
-144.172.108.80,26,6,2026-09-10T06:34:40.965935Z,2026-10-05T01:47:24.445278Z,AS14956 RouterHosting LLC,ROUTERHOSTING,US,FranTech Solutions,True,False,False,80.108.172.144.static.cloudzy.com,0,0,0
+144.172.108.80,26,6,2026-09-10T06:34:40.965935Z,2026-10-05T01:47:24.445278Z,AS14956 RouterHosting LLC,ROUTERHOSTING,US,FranTech Solutions,True,False,False,,0,0,0
 144.217.241.75,26,6,2026-10-30T04:57:35.965578Z,2026-10-31T06:23:47.305078Z,AS16276 OVH SAS,OVH,CA,"OVH Hosting, Inc.",True,False,False,vps-d4789e8c.vps.ovh.ca,0,0,0
 144.225.187.57,26,6,2026-07-21T10:44:37.046301Z,2026-08-01T17:46:39.609372Z,AS7488 CNServer LLC,CNSERVER-AP-AS,US,CNServer LLC,True,False,False,,0,0,0
 144.225.187.68,26,6,2026-08-14T01:05:01.061176Z,2026-08-14T02:59:31.920862Z,AS7488 CNServer LLC,CNSERVER-AP-AS,US,CNServer LLC,True,False,False,,0,0,0
@@ -900,7 +900,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 212.47.68.32,26,6,2026-07-21T03:45:09.775345Z,2026-08-29T22:03:12.121939Z,AS51167 Contabo GmbH,CONTABO,FR,Contabo GmbH,True,False,False,vmi3429600.contaboserver.net,0,0,0
 212.129.244.103,26,6,2026-10-19T20:41:31.876592Z,2026-11-30T03:14:38.687778Z,AS45090 Shenzhen Tencent Computer Systems Company Limited,TENCENT-NET-AP,CN,"Tencent Cloud Computing (Beijing) Co., Ltd",True,False,False,,0,0,0
 216.10.242.215,26,6,2026-07-23T23:24:15.302838Z,2026-08-14T04:17:34.763791Z,AS394695 PDR,PUBLIC-DOMAIN-REGISTRY,IN,P.D.R Solutions FZC,True,False,False,,0,0,0
-216.126.225.6,26,6,2026-09-29T20:19:44.857417Z,2026-10-08T19:52:15.306422Z,AS14956 RouterHosting LLC,ROUTERHOSTING,US,anyNode,True,False,False,6.225.126.216.static.cloudzy.com,0,0,0
+216.126.225.6,26,6,2026-09-29T20:19:44.857417Z,2026-10-08T19:52:15.306422Z,AS14956 RouterHosting LLC,ROUTERHOSTING,US,anyNode,True,False,False,,0,0,0
 217.154.234.6,26,6,2026-08-15T19:27:04.219647Z,2026-08-16T23:49:52.563354Z,AS8560 IONOS SE,IONOS-AS,DE,IONOS SE,True,False,False,ip217.154.234-6.pbiaas.com,0,0,0
 217.156.122.137,26,6,2026-10-16T08:02:06.401406Z,2026-10-27T21:11:39.928845Z,AS48753 AVA HOST SRL,AVAHOHST,MD,AlexHost SRL,True,False,False,748-jhfdgh-21l.toolsforlivingourbestlife.org,0,0,0
 220.247.224.226,26,6,2026-07-16T06:51:55.906574Z,2026-07-17T22:40:38.637011Z,AS9329 Sri Lanka Telecom Internet,SLTINT-AS-AP,LK,Sri Lanka Telecom Ltd,True,False,False,,0,0,0
@@ -1142,7 +1142,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 109.160.32.178,24,4,2026-10-13T23:46:53.530643Z,2026-10-30T22:48:48.074863Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 109.160.32.180,24,4,2026-10-04T15:02:49.154781Z,2026-10-14T17:38:08.871880Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 112.196.54.182,24,16,2026-07-13T18:05:32.238710Z,2026-07-27T18:07:02.142748Z,AS17917 Quadrant Televentures Limited,QTLTELECOM-AS-AP,IN,Hfcl Infotel LTD,False,False,False,,0,0,0
-113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,knfcwki.cn,0,0,0
+113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,ppuodsd.cn,0,0,0
 113.219.177.95,24,8,2026-07-11T03:22:13.126397Z,2026-07-28T14:24:35.016299Z,AS63838 Hengyang,CT-HuNan-Hengyang-IDC,CN,Chinanet HN,False,True,False,,0,0,0
 115.68.133.201,24,4,2026-08-22T00:56:08.081139Z,2026-08-30T14:30:00.550739Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
 115.68.208.117,24,4,2026-10-25T13:36:54.088084Z,2026-12-06T05:16:07.056996Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
@@ -1696,7 +1696,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 39.117.79.36,14,6,2026-07-15T10:50:39.814140Z,2026-08-04T10:57:56.634571Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 39.181.2.46,14,6,2026-07-13T19:34:49.691798Z,2026-07-15T08:26:04.055773Z,AS56041 China Mobile communications corporation,CMNET-Zhejiang-AP,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 41.93.28.12,14,6,2026-07-26T13:58:11.536393Z,2026-07-30T02:09:54.143080Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,tmsmocu.ternet.or.tz,0,0,0
-41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,membership.ternet.or.tz,0,0,0
+41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,portal.ternet.or.tz,0,0,0
 41.93.32.39,14,6,2026-07-22T19:42:15.092344Z,2026-10-01T07:22:54.821137Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Ternet Services,False,False,False,,0,0,0
 41.93.82.201,14,6,2026-10-01T09:51:35.689775Z,2026-10-09T16:49:25.360724Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Tanzania Education And Research Network,False,False,False,,0,0,0
 41.111.227.10,14,6,2026-08-27T22:23:05.988075Z,2026-09-23T13:56:24.162349Z,AS36947 Telecom Algeria,ALGTEL-AS,DZ,Algerie Telecom,False,False,False,,0,0,0
@@ -1810,7 +1810,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 81.23.173.32,14,6,2026-08-26T02:10:46.925276Z,2026-09-07T21:30:35.573929Z,AS8359 MTS PJSC,MTS,RU,MTS Saransk Fixed Broadband Network,False,False,True,81-23-173-32.zgtk.ru,0,0,0
 81.28.167.30,14,6,2026-10-10T17:43:01.664344Z,2026-11-03T13:53:47.308522Z,AS8439 JSC AIST,AIST,RU,JSC AIST,False,False,False,,0,0,0
 81.192.46.29,14,6,2026-10-10T08:54:31.818700Z,2026-10-20T17:14:14.923801Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-29-46-192-81.adsl.iam.net.ma,0,0,0
-81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-32-46-192-81.adsl.iam.net.ma,0,0,0
+81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,invtfm5.ma,0,0,0
 81.192.46.45,14,6,2026-09-25T06:49:32.206685Z,2026-10-30T09:43:09.703649Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-45-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.49,14,6,2026-07-21T08:44:52.358930Z,2026-10-12T20:56:28.134072Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-49-46-192-81.adsl.iam.net.ma,0,0,0
 81.193.216.17,14,6,2026-10-18T21:15:44.092185Z,2026-11-27T14:37:36.175588Z,AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,MEO-RESIDENCIAL,PT,PT Comunicacoes S.A.,False,False,False,bl4-216-17.dsl.telepac.pt,0,0,0
