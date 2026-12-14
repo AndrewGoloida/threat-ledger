@@ -1154,7 +1154,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 109.160.32.178,24,4,2026-10-13T23:46:53.530643Z,2026-10-30T22:48:48.074863Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 109.160.32.180,24,4,2026-10-04T15:02:49.154781Z,2026-10-14T17:38:08.871880Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 112.196.54.182,24,16,2026-07-13T18:05:32.238710Z,2026-07-27T18:07:02.142748Z,AS17917 Quadrant Televentures Limited,QTLTELECOM-AS-AP,IN,Hfcl Infotel LTD,False,False,False,,0,0,0
-113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,phifaxa.cn,0,0,0
+113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,ppuodsd.cn,0,0,0
 113.219.177.95,24,8,2026-07-11T03:22:13.126397Z,2026-07-28T14:24:35.016299Z,AS63838 Hengyang,CT-HuNan-Hengyang-IDC,CN,Chinanet HN,False,True,False,,0,0,0
 115.68.133.201,24,4,2026-08-22T00:56:08.081139Z,2026-08-30T14:30:00.550739Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
 115.68.208.117,24,4,2026-10-25T13:36:54.088084Z,2026-12-06T05:16:07.056996Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
@@ -1712,7 +1712,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 39.117.79.36,14,6,2026-07-15T10:50:39.814140Z,2026-08-04T10:57:56.634571Z,AS9318 SK Broadband Co Ltd,SKB-AS,KR,broadNnet,False,False,False,,0,0,0
 39.181.2.46,14,6,2026-07-13T19:34:49.691798Z,2026-07-15T08:26:04.055773Z,AS56041 China Mobile communications corporation,CMNET-Zhejiang-AP,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 41.93.28.12,14,6,2026-07-26T13:58:11.536393Z,2026-07-30T02:09:54.143080Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,tmsmocu.ternet.or.tz,0,0,0
-41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,portal.ternet.or.tz,0,0,0
+41.93.28.23,14,6,2026-08-04T10:29:39.560733Z,2026-08-17T00:11:49.194406Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Education Research services,False,False,False,membership.ternet.or.tz,0,0,0
 41.93.32.39,14,6,2026-07-22T19:42:15.092344Z,2026-10-01T07:22:54.821137Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Ternet Services,False,False,False,,0,0,0
 41.93.82.201,14,6,2026-10-01T09:51:35.689775Z,2026-10-09T16:49:25.360724Z,AS37182 Tanzania Education And Research Network,TERNET,TZ,Tanzania Education And Research Network,False,False,False,,0,0,0
 41.111.227.10,14,6,2026-08-27T22:23:05.988075Z,2026-09-23T13:56:24.162349Z,AS36947 Telecom Algeria,ALGTEL-AS,DZ,Algerie Telecom,False,False,False,,0,0,0
@@ -2258,7 +2258,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 189.190.168.131,14,6,2026-10-24T11:33:18.247911Z,2026-10-25T16:31:34.105705Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-131-168-190-189-dynamic.prod-infinitum.com.mx,0,0,0
 189.194.140.170,14,6,2026-10-11T13:29:51.695686Z,2026-10-13T00:59:31.986809Z,"AS13999 Mega Cable, S.A. de C.V.","Mega Cable, S.A. de C.V.",MX,"Mega Cable, S.A. de C.V",False,False,False,customer-PUE-140-170.megared.net.mx,0,0,0
 189.203.163.10,14,6,2026-09-07T13:20:08.352638Z,2026-09-22T05:50:44.358460Z,"AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",MX,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V",False,False,False,fixed-189-203-163-10.totalplay.net,0,0,0
-189.217.130.86,14,6,2026-10-08T03:23:55.445132Z,2026-11-29T10:24:18.894194Z,"AS28548 Cablevisión, S.A. de C.V.","Cablevision, S.A. de C.V.",MX,"Cablevisión, S.A. de C.V",False,False,False,customer-189-217-130-86.cablevision.net.mx,0,0,0
+189.217.130.86,14,6,2026-10-08T03:23:55.445132Z,2026-11-29T10:24:18.894194Z,"AS28548 Cablevisión, S.A. de C.V.","Cablevision, S.A. de C.V.",MX,"Cablevisión, S.A. de C.V",False,False,False,,0,0,0
 189.240.44.9,14,6,2026-08-30T19:42:48.099467Z,2026-10-06T17:38:03.449796Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Uninet S.A. de C.V,False,False,False,ide-9-44-240-189-static.uninet-ide.com.mx,0,0,0
 190.0.63.226,14,6,2026-07-17T07:07:53.073322Z,2026-10-27T15:21:53.192815Z,AS13489 UNE EPM TELECOMUNICACIONES S.A.,UNE EPM TELECOMUNICACIONES S.A.,CO,UNE EPM TELECOMUNICACIONES S.A,False,False,True,Static-BAFibra190-0-63-226.epm.net.co,0,0,0
 190.1.59.148,14,6,2026-11-25T06:03:09.769355Z,2026-11-26T10:15:29.320102Z,AS27833 BVNET S.A.,BVNET S.A.,AR,Bvnet S.A,False,False,False,190-1-59-148.bvconline.com.ar,0,0,0
