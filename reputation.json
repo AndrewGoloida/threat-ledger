@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T16:00:06Z",
+ "generated": "2026-12-16T16:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3402,
+ "count": 3403,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -22991,6 +22991,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "195.158.24.43",
+   "reputation_score": 22,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-21T01:38:32.443329Z",
+   "last_seen": "2026-12-16T16:12:17.241976Z",
+   "asn": "AS8193 \"Uzbektelekom\" Joint Stock Company",
+   "as_name": "BRM-AS",
+   "country": "UZ",
+   "org": "Uztelecom",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "mail.weareit.uz",
+   "creds_tried_count": 3,
+   "command_count": 2,
+   "download_url_count": 0
+  },
+  {
    "ip": "197.50.68.109",
    "reputation_score": 22,
    "honeypot_attempts": 14,
@@ -31013,7 +31031,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35297,7 +35315,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
