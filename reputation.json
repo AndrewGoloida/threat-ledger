@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T19:45:07Z",
+ "generated": "2026-12-18T20:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3420,
+ "count": 3421,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -3710,6 +3710,24 @@
    "rdns": "static.200.155.66.2.datacenter1.com.br",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "209.99.185.195",
+   "reputation_score": 34,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-02T06:43:55.169433Z",
+   "last_seen": "2026-12-18T19:59:14.493691Z",
+   "asn": "AS402253 SKN Subnet & Telecom Ltd",
+   "as_name": "SKN-NETWORK-1",
+   "country": "CH",
+   "org": "HostRoyale Technologies",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 17,
    "download_url_count": 0
   },
   {
@@ -30365,7 +30383,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -56339,7 +56357,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
