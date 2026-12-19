@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T22:45:07Z",
+ "generated": "2026-12-19T23:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3424,
+ "count": 3425,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -19787,6 +19787,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "94.125.103.130",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-17T23:28:37.344707Z",
+   "last_seen": "2026-12-19T22:58:45.037453Z",
+   "asn": "AS198550 NODE HOST LIMITED",
+   "as_name": "nodehost-as",
+   "country": "NL",
+   "org": "Intezio Worldwide Limited",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "94.136.191.1",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21095,7 +21113,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -26009,7 +26027,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -27053,7 +27071,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33263,7 +33281,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
