@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:00:07Z",
+ "generated": "2026-12-19T00:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3421,
@@ -2777,24 +2777,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "180.76.236.71",
-   "reputation_score": 35,
-   "honeypot_attempts": 5,
-   "first_seen": "2026-12-12T15:51:36.324574Z",
-   "last_seen": "2026-12-18T00:30:15.658265Z",
-   "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   "as_name": "Baidu",
-   "country": "CN",
-   "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 2,
-   "download_url_count": 0
-  },
-  {
    "ip": "20.193.141.133",
    "reputation_score": 34,
    "honeypot_attempts": 6,
@@ -3710,24 +3692,6 @@
    "rdns": "static.200.155.66.2.datacenter1.com.br",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "209.99.185.195",
-   "reputation_score": 34,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-11-02T06:43:55.169433Z",
-   "last_seen": "2026-12-18T19:59:14.493691Z",
-   "asn": "AS402253 SKN Subnet & Telecom Ltd",
-   "as_name": "SKN-NETWORK-1",
-   "country": "CH",
-   "org": "HostRoyale Technologies",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 17,
    "download_url_count": 0
   },
   {
@@ -16614,7 +16578,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -17933,6 +17897,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "180.76.236.71",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-12T15:51:36.324574Z",
+   "last_seen": "2026-12-18T00:30:15.658265Z",
+   "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "as_name": "Baidu",
+   "country": "CN",
+   "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "180.76.242.143",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -18936,7 +18918,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19332,7 +19314,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21095,7 +21077,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -22122,6 +22104,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "vmi436186.contaboserver.net",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "209.99.185.195",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-02T06:43:55.169433Z",
+   "last_seen": "2026-12-18T19:59:14.493691Z",
+   "asn": "AS402253 SKN Subnet & Telecom Ltd",
+   "as_name": "SKN-NETWORK-1",
+   "country": "CH",
+   "org": "HostRoyale Technologies",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33227,7 +33227,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46368,7 +46368,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
