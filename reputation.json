@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:00:06Z",
+ "generated": "2026-12-20T00:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3425,
@@ -6284,24 +6284,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "104.28.201.73",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-10-13T13:34:09.813613Z",
-   "last_seen": "2026-12-19T07:03:28.506610Z",
-   "asn": "AS13335 Cloudflare, Inc.",
-   "as_name": "CLOUDFLARENET",
-   "country": "US",
-   "org": "Cloudflare WARP",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 17,
    "download_url_count": 0
   },
   {
@@ -19800,7 +19782,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21113,7 +21095,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -22070,24 +22052,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "196.189.51.246",
-   "reputation_score": 24,
-   "honeypot_attempts": 6,
-   "first_seen": "2026-10-31T14:30:29.967528Z",
-   "last_seen": "2026-12-19T11:03:47.900543Z",
-   "asn": "AS24757 Ethio Telecom",
-   "as_name": "EthioNet-AS",
-   "country": "ET",
-   "org": "To  BRAS DHCP AD",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 2,
    "download_url_count": 0
   },
   {
@@ -24179,6 +24143,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "104.28.201.73",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-13T13:34:09.813613Z",
+   "last_seen": "2026-12-19T07:03:28.506610Z",
+   "asn": "AS13335 Cloudflare, Inc.",
+   "as_name": "CLOUDFLARENET",
+   "country": "US",
+   "org": "Cloudflare WARP",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "104.28.214.112",
    "reputation_score": 20,
    "honeypot_attempts": 4,
@@ -26027,7 +26009,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -27071,7 +27053,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -28997,7 +28979,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30437,7 +30419,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35513,7 +35495,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -41531,6 +41513,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "196.189.51.246",
+   "reputation_score": 14,
+   "honeypot_attempts": 6,
+   "first_seen": "2026-10-31T14:30:29.967528Z",
+   "last_seen": "2026-12-19T11:03:47.900543Z",
+   "asn": "AS24757 Ethio Telecom",
+   "as_name": "EthioNet-AS",
+   "country": "ET",
+   "org": "To  BRAS DHCP AD",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "196.219.93.108",
    "reputation_score": 14,
    "honeypot_attempts": 6,
@@ -45395,7 +45395,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -54593,7 +54593,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -54611,7 +54611,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -54629,7 +54629,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -55674,7 +55674,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56429,7 +56429,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
