@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T17:00:07Z",
+ "generated": "2026-12-20T17:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3434,
+ "count": 3436,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -21185,7 +21185,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32723,7 +32723,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33389,7 +33389,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35621,7 +35621,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46553,6 +46553,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "183.91.186.36",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-07-29T06:51:55.316581Z",
+   "last_seen": "2026-12-20T17:08:01.799648Z",
+   "asn": "AS131127 GLOBAL TECHNOLOGY - TELECOMMUNICATIONS CORPORATION",
+   "as_name": "GTEL-VN",
+   "country": "VN",
+   "org": "Global Technology - Telecommunications Corporation",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "185.28.61.19",
    "reputation_score": 13,
    "honeypot_attempts": 5,
@@ -46657,6 +46675,24 @@
    "is_mobile": false,
    "rdns": "dsl-187-230-113-226-dyn.prod-infinitum.com.mx",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "187.251.242.91",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-16T20:04:14.235871Z",
+   "last_seen": "2026-12-20T17:12:14.004406Z",
+   "asn": "AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",
+   "as_name": "TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",
+   "country": "MX",
+   "org": "TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "fixed-187-251-242-91.totalplay.net",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56591,7 +56627,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
