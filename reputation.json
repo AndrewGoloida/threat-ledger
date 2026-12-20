@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T05:45:07Z",
+ "generated": "2026-12-20T06:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3428,
+ "count": 3430,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -17105,6 +17105,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "98.70.48.241",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-09-18T15:34:19.126448Z",
+   "last_seen": "2026-12-20T05:48:48.761697Z",
+   "asn": "AS8075 Microsoft Corporation",
+   "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK",
+   "country": "IN",
+   "org": "Microsoft Azure Cloud (centralindia)",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "101.36.116.204",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -21673,6 +21691,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "165.154.245.65",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-18T01:49:21.177243Z",
+   "last_seen": "2026-12-20T05:54:43.327424Z",
+   "asn": "AS142002 Scloud Pte Ltd",
+   "as_name": "SCLOUDPTELTD-AS",
+   "country": "HK",
+   "org": "Scloud Pte Ltd",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -30437,7 +30473,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32615,7 +32651,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35513,7 +35549,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
