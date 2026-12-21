@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T18:45:07Z",
+ "generated": "2026-12-21T19:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3444,
+ "count": 3445,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -16655,6 +16655,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "37.221.92.63",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-17T11:45:16.925460Z",
+   "last_seen": "2026-12-21T18:57:09.744581Z",
+   "asn": "AS49581 Ferdinand Zink trading as Tube-Hosting",
+   "as_name": "TUBE-HOSTING",
+   "country": "DE",
+   "org": "Tube VPS",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "tube-server.com",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "43.134.49.202",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -26117,7 +26135,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-adsl.viettel.vn",
+   "rdns": "dynamic-ip-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -29501,7 +29519,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30527,7 +30545,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32705,7 +32723,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35603,7 +35621,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -56753,7 +56771,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57455,7 +57473,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57491,7 +57509,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dynamic-ip-adsl.viettel.vn",
+   "rdns": "dynamic-adsl.viettel.vn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
