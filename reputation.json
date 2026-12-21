@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T23:45:07Z",
+ "generated": "2026-12-21T00:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3437,
+ "count": 3440,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -3906,7 +3906,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -3924,7 +3924,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "vps-3d2e1516.vps.ovh.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -6590,24 +6590,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "199.102.104.70",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-18T19:43:32.926598Z",
-   "last_seen": "2026-12-20T14:19:14.805125Z",
-   "asn": "AS46562 Performive LLC",
-   "as_name": "PERFORMIVE",
-   "country": "US",
-   "org": "ZeroLag Communications",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 23,
    "download_url_count": 0
   },
   {
@@ -17154,7 +17136,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -17910,7 +17892,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21762,7 +21744,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -22628,24 +22610,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "81.10.31.125",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-10-13T18:32:23.367724Z",
-   "last_seen": "2026-12-20T14:23:58.709060Z",
-   "asn": "AS8452 TE-AS",
-   "as_name": "TE-AS",
-   "country": "EG",
-   "org": "TE Data",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 17,
    "download_url_count": 0
   },
   {
@@ -24894,6 +24858,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "197-248-160-105.safaricombusiness.co.ke",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "199.102.104.70",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-18T19:43:32.926598Z",
+   "last_seen": "2026-12-20T14:19:14.805125Z",
+   "asn": "AS46562 Performive LLC",
+   "as_name": "PERFORMIVE",
+   "country": "US",
+   "org": "ZeroLag Communications",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31337,7 +31319,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32723,7 +32705,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35621,7 +35603,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44771,6 +44753,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "85.185.201.10",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-10-13T21:05:16.147264Z",
+   "last_seen": "2026-12-20T23:51:23.905159Z",
+   "asn": "AS58224 Iran Telecommunication Company PJS",
+   "as_name": "TCI",
+   "country": "IR",
+   "org": "Telecommunication Company of Ardebil",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "87.156.191.157",
    "reputation_score": 13,
    "honeypot_attempts": 5,
@@ -46463,6 +46463,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "181.129.41.162",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-07-27T16:14:20.130246Z",
+   "last_seen": "2026-12-20T23:48:00.715683Z",
+   "asn": "AS13489 UNE EPM TELECOMUNICACIONES S.A.",
+   "as_name": "UNE EPM TELECOMUNICACIONES S.A.",
+   "country": "CO",
+   "org": "EPM Telecomunicaciones S.A. E.S.P",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "adsl-181-129-41-162.une.net.co",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "182.76.36.62",
    "reputation_score": 13,
    "honeypot_attempts": 5,
@@ -46566,7 +46584,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46692,7 +46710,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "fixed-187-251-242-91.totalplay.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47034,7 +47052,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51179,6 +51197,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "81.10.31.125",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-13T18:32:23.367724Z",
+   "last_seen": "2026-12-20T14:23:58.709060Z",
+   "asn": "AS8452 TE-AS",
+   "as_name": "TE-AS",
+   "country": "EG",
+   "org": "TE Data",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "81.13.62.77",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -52614,7 +52650,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "cpe-101-182-71-135.vb13.vic.asp.telstra.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53280,7 +53316,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55499,6 +55535,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "118.196.68.35",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-08-28T00:15:39.909167Z",
+   "last_seen": "2026-12-20T23:50:48.552716Z",
+   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
+   "as_name": "VOLCANO-ENGINE",
+   "country": "CN",
+   "org": "China Internet Network Information Center",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "119.18.55.118",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -56645,7 +56699,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
