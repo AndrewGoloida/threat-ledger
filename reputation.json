@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T19:30:06Z",
+ "generated": "2026-12-23T19:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3467,
+ "count": 3469,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -16853,6 +16853,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "45.255.125.243",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-10T16:09:15.775035Z",
+   "last_seen": "2026-12-23T19:43:18.870352Z",
+   "asn": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+   "as_name": "UCLOUD-HK-AS-AP",
+   "country": "KZ",
+   "org": "Shenzhen yingda communication technology co",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "50.6.193.167",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -21275,7 +21293,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31481,7 +31499,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32867,7 +32885,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33533,7 +33551,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -52543,6 +52561,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "94.21.177.203",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-18T03:05:17.177740Z",
+   "last_seen": "2026-12-23T19:40:45.478272Z",
+   "asn": "AS20845 2Connect Telecommunications Infrastructure & Network Services Ltd.",
+   "as_name": "DIGICABLE",
+   "country": "HU",
+   "org": "HDSNET",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "94-21-177-203.static.digikabel.hu",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
