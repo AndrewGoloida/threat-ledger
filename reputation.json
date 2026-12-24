@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:30:06Z",
+ "generated": "2026-12-24T13:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3488,
@@ -2039,6 +2039,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "193.47.62.147",
+   "reputation_score": 39,
+   "honeypot_attempts": 13,
+   "first_seen": "2026-12-24T13:11:12.355921Z",
+   "last_seen": "2026-12-24T13:37:30.253382Z",
+   "asn": "AS216014 BestDC Limited",
+   "as_name": "BestDC-Limited",
+   "country": "AD",
+   "org": "BestDC Limited",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 13,
+   "command_count": 12,
+   "download_url_count": 0
+  },
+  {
    "ip": "195.178.110.218",
    "reputation_score": 39,
    "honeypot_attempts": 11,
@@ -2810,24 +2828,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "193.47.62.147",
-   "reputation_score": 35,
-   "honeypot_attempts": 9,
-   "first_seen": "2026-12-24T13:11:12.355921Z",
-   "last_seen": "2026-12-24T13:29:22.992993Z",
-   "asn": "AS216014 BestDC Limited",
-   "as_name": "BestDC-Limited",
-   "country": "AD",
-   "org": "BestDC Limited",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 10,
-   "command_count": 9,
    "download_url_count": 0
   },
   {
@@ -21383,7 +21383,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30815,7 +30815,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31607,7 +31607,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33659,7 +33659,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35891,7 +35891,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46475,7 +46475,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57419,7 +57419,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
