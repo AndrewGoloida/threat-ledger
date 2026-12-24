@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:45:07Z",
+ "generated": "2026-12-24T00:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3470,
@@ -542,24 +542,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "77.239.124.149",
-   "reputation_score": 49,
-   "honeypot_attempts": 19,
-   "first_seen": "2026-12-23T03:35:56.055167Z",
-   "last_seen": "2026-12-23T04:40:49.003466Z",
-   "asn": "AS198364 BANATSYNC SRL",
-   "as_name": "BANATSYNC-SRL",
-   "country": "FR",
-   "org": "RocketCloud",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 19,
-   "command_count": 18,
    "download_url_count": 0
   },
   {
@@ -1985,6 +1967,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "77.239.124.149",
+   "reputation_score": 39,
+   "honeypot_attempts": 19,
+   "first_seen": "2026-12-23T03:35:56.055167Z",
+   "last_seen": "2026-12-23T04:40:49.003466Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "91.92.47.96",
    "reputation_score": 39,
    "honeypot_attempts": 11,
@@ -3188,24 +3188,6 @@
    "rdns": "34.227.167.72.host.secureserver.net",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "77.239.124.217",
-   "reputation_score": 34,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-19T07:00:35.240060Z",
-   "last_seen": "2026-12-23T03:08:34.877532Z",
-   "asn": "AS198364 BANATSYNC SRL",
-   "as_name": "BANATSYNC-SRL",
-   "country": "FR",
-   "org": "RocketCloud",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 2,
    "download_url_count": 0
   },
   {
@@ -16866,7 +16848,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18018,7 +18000,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "vps-1266584.internal-atautomation.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19679,6 +19661,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "77.239.124.217",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-19T07:00:35.240060Z",
+   "last_seen": "2026-12-23T03:08:34.877532Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "78.135.111.5",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21293,7 +21293,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21816,7 +21816,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "vmi3844022.contaboserver.net",
-   "creds_tried_count": 4,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -23099,24 +23099,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "118.196.119.108",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-10-22T14:29:22.895100Z",
-   "last_seen": "2026-12-23T00:24:23.556549Z",
-   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
-   "as_name": "VOLCANO-ENGINE",
-   "country": "CN",
-   "org": "Beijing Volcano Engine Technology Co., Ltd.",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 24,
-   "download_url_count": 0
-  },
-  {
    "ip": "119.96.158.238",
    "reputation_score": 22,
    "honeypot_attempts": 6,
@@ -23312,24 +23294,6 @@
    "rdns": "static-mum-182.60.128.241.mtnl.net.in",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "183.83.196.230",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-03T04:03:22.853315Z",
-   "last_seen": "2026-12-23T14:07:48.141038Z",
-   "asn": "AS24309 Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA",
-   "as_name": "CABLELITE-AS-AP",
-   "country": "IN",
-   "org": "Beam Telecom Pvt Ltd",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "broadband.actcorp.in",
-   "creds_tried_count": 2,
-   "command_count": 9,
    "download_url_count": 0
   },
   {
@@ -30707,7 +30671,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31499,7 +31463,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -32885,7 +32849,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33551,7 +33515,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46368,7 +46332,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "v133-88-99-250.xbtz.static.cnode.jp",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46584,7 +46548,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "76.247.53.177.in-addr.arpa.verointernet.com.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46692,7 +46656,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -48798,7 +48762,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "intranet.stjolorient.fr",
-   "creds_tried_count": 4,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -52578,7 +52542,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "94-21-177-203.static.digikabel.hu",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53730,7 +53694,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56003,6 +55967,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "118.196.119.108",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-10-22T14:29:22.895100Z",
+   "last_seen": "2026-12-23T00:24:23.556549Z",
+   "asn": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
+   "as_name": "VOLCANO-ENGINE",
+   "country": "CN",
+   "org": "Beijing Volcano Engine Technology Co., Ltd.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "119.18.55.118",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -57204,7 +57186,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "129-121-78-222.unifiedlayer.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57960,7 +57942,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -59166,6 +59148,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "183.83.196.230",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-03T04:03:22.853315Z",
+   "last_seen": "2026-12-23T14:07:48.141038Z",
+   "asn": "AS24309 Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA",
+   "as_name": "CABLELITE-AS-AP",
+   "country": "IN",
+   "org": "Beam Telecom Pvt Ltd",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "broadband.actcorp.in",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
