@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T10:45:07Z",
+ "generated": "2026-12-24T11:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3481,
+ "count": 3483,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -6374,6 +6374,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "111.42.183.124",
+   "reputation_score": 30,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-09-03T09:20:21.395797Z",
+   "last_seen": "2026-12-24T10:46:02.632786Z",
+   "asn": "AS132525 HeiLongJiang Mobile Communication Company Limited",
+   "as_name": "CMNET-HEILONGJIANG-CN",
+   "country": "CN",
+   "org": "China Mobile Communications Group Co., Ltd",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": true,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 1,
    "download_url_count": 0
   },
   {
@@ -19391,6 +19409,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "50.6.207.74",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-13T14:59:43.616627Z",
+   "last_seen": "2026-12-24T10:45:53.812971Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "US",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "50-6-207-74.unifiedlayer.com",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "50.6.207.102",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21311,7 +21347,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -30743,7 +30779,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35819,7 +35855,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57311,7 +57347,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
