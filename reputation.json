@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T14:15:07Z",
+ "generated": "2026-12-25T14:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3494,
+ "count": 3495,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -19427,6 +19427,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "50.6.204.227",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-24T00:13:43.336012Z",
+   "last_seen": "2026-12-25T14:24:50.734160Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "US",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "50-6-204-227.unifiedlayer.com",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "50.6.206.232",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21383,7 +21401,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33029,7 +33047,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46511,7 +46529,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "195.106.94.125.broad.sz.gd.dynamic.163data.com.cn",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -57509,7 +57527,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
