@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T14:45:07Z",
+ "generated": "2026-12-25T15:00:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3495,
+ "count": 3496,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -16907,6 +16907,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "50.6.197.187",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-01T17:12:50.365554Z",
+   "last_seen": "2026-12-25T14:50:53.257977Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "US",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "50-6-197-187.unifiedlayer.com",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "50.6.205.37",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -21401,7 +21419,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31661,7 +31679,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "portal.ternet.or.tz",
+   "rdns": "membership.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33047,7 +33065,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
