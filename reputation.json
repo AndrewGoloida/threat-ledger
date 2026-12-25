@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:30:06Z",
+ "generated": "2026-12-25T00:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3489,
@@ -2036,24 +2036,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "193.47.62.147",
-   "reputation_score": 39,
-   "honeypot_attempts": 13,
-   "first_seen": "2026-12-24T13:11:12.355921Z",
-   "last_seen": "2026-12-24T13:37:30.253382Z",
-   "asn": "AS216014 BestDC Limited",
-   "as_name": "BestDC-Limited",
-   "country": "AD",
-   "org": "BestDC Limited",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 13,
-   "command_count": 12,
    "download_url_count": 0
   },
   {
@@ -6395,24 +6377,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "111.42.183.124",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-09-03T09:20:21.395797Z",
-   "last_seen": "2026-12-24T10:46:02.632786Z",
-   "asn": "AS132525 HeiLongJiang Mobile Communication Company Limited",
-   "as_name": "CMNET-HEILONGJIANG-CN",
-   "country": "CN",
-   "org": "China Mobile Communications Group Co., Ltd",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": true,
-   "rdns": "",
-   "creds_tried_count": 1,
-   "command_count": 1,
-   "download_url_count": 0
-  },
-  {
    "ip": "112.169.39.169",
    "reputation_score": 30,
    "honeypot_attempts": 24,
@@ -6626,24 +6590,6 @@
    "rdns": "cloud.verilink.com.tr",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "192.42.116.62",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-07-16T11:41:09.915709Z",
-   "last_seen": "2026-12-24T18:29:37.618801Z",
-   "asn": "AS215125 Church of Cyberology",
-   "as_name": "Cyberology-AS",
-   "country": "NL",
-   "org": "TOR Exit and More",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 8,
    "download_url_count": 0
   },
   {
@@ -6946,6 +6892,24 @@
    "org": "Chinanet SC",
    "is_hosting": true,
    "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "193.47.62.147",
+   "reputation_score": 29,
+   "honeypot_attempts": 13,
+   "first_seen": "2026-12-24T13:11:12.355921Z",
+   "last_seen": "2026-12-24T13:37:30.253382Z",
+   "asn": "AS216014 BestDC Limited",
+   "as_name": "BestDC-Limited",
+   "country": "AD",
+   "org": "BestDC Limited",
+   "is_hosting": false,
+   "is_proxy": true,
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
@@ -17100,7 +17064,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "vps-14617019.meusite.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -17172,7 +17136,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19476,7 +19440,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "50-6-207-74.unifiedlayer.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21401,7 +21365,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21978,7 +21942,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21996,7 +21960,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -22952,24 +22916,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "103.26.136.20",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-11-01T23:49:32.970973Z",
-   "last_seen": "2026-12-24T01:14:51.977569Z",
-   "asn": "AS58946 GRAMEEN COMMUNICATIONS",
-   "as_name": "GRAMEEN1-AS-AP",
-   "country": "BD",
-   "org": "Grameen Communications",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "mail.gshakti.org",
-   "creds_tried_count": 1,
-   "command_count": 3,
    "download_url_count": 0
   },
   {
@@ -24575,6 +24521,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "111.42.183.124",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-09-03T09:20:21.395797Z",
+   "last_seen": "2026-12-24T10:46:02.632786Z",
+   "asn": "AS132525 HeiLongJiang Mobile Communication Company Limited",
+   "as_name": "CMNET-HEILONGJIANG-CN",
+   "country": "CN",
+   "org": "China Mobile Communications Group Co., Ltd",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": true,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "112.86.146.178",
    "reputation_score": 20,
    "honeypot_attempts": 4,
@@ -25002,6 +24966,24 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "146-37-60-190.ufinet.com.co",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "192.42.116.62",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-07-16T11:41:09.915709Z",
+   "last_seen": "2026-12-24T18:29:37.618801Z",
+   "asn": "AS215125 Church of Cyberology",
+   "as_name": "Cyberology-AS",
+   "country": "NL",
+   "org": "TOR Exit and More",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31625,7 +31607,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33011,7 +32993,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33677,7 +33659,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -35909,7 +35891,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44244,7 +44226,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -44712,7 +44694,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -45288,7 +45270,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46422,7 +46404,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "static.122-199-225-53.nexg.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -48132,7 +48114,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53244,7 +53226,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -53388,6 +53370,24 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "103.26.136.20",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-01T23:49:32.970973Z",
+   "last_seen": "2026-12-24T01:14:51.977569Z",
+   "asn": "AS58946 GRAMEEN COMMUNICATIONS",
+   "as_name": "GRAMEEN1-AS-AP",
+   "country": "BD",
+   "org": "Grameen Communications",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "mail.gshakti.org",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -53712,7 +53712,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -55242,7 +55242,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "adsl.viettel.vn",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -57437,7 +57437,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -60228,7 +60228,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "189-89-8-55.jupiterprovedor.com.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -62478,7 +62478,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
