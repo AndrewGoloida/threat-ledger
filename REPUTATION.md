@@ -1,11 +1,11 @@
 # SSH Honeypot IP Reputation
 
-**3502 IPs** that made repeated unauthenticated SSH login attempts against a public
+**3503 IPs** that made repeated unauthenticated SSH login attempts against a public
 honeypot. Each earned its place by *behaviour*, not by appearing on a downloaded list, and
 carries passive enrichment (ASN/geo/rDNS) plus first-party activity counts (credentials
 attempted, commands run). These IPs are never scanned back.
 
-Generated 2026-12-26T18:00:07Z · 1206 from hosting/datacenter ranges · 2 progressed to running commands.
+Generated 2026-12-26T18:15:07Z · 1207 from hosting/datacenter ranges · 3 progressed to running commands.
 
 Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation.csv) · [`reputation.json`](reputation.json)
 
@@ -22,14 +22,14 @@ Files: [`ssh-blocklist.txt`](ssh-blocklist.txt) · [`reputation.csv`](reputation
 | BR | 146 |
 | HK | 143 |
 | RU | 128 |
-| FR | 102 |
+| FR | 103 |
 
 ## Top source networks (ASN)
 
 | Network | IPs |
 |---------|-----|
 | MICROSOFT-CORP-MSN-AS-BLOCK | 170 |
-| BANATSYNC-SRL | 161 |
+| BANATSYNC-SRL | 162 |
 | CHINANET-BACKBONE | 127 |
 | KIXS-AS-KR | 108 |
 | ORACLE-BMC-31898 | 97 |
