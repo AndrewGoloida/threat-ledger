@@ -147,7 +147,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 34.146.217.105,35,7,2026-07-08T08:10:38.489850Z,2026-07-25T12:23:45.024540Z,AS396982 Google LLC,GOOGLE-CLOUD-PLATFORM,JP,Google Cloud (asia-northeast1),True,True,False,105.217.146.34.bc.googleusercontent.com,0,0,0
 45.153.34.15,35,15,2026-07-06T23:53:48.243736Z,2026-07-07T00:55:39.300900Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 45.153.34.71,35,7,2026-06-28T23:12:17.665841Z,2026-07-02T17:02:44.634665Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,True,False,,0,0,0
-74.208.177.56,35,7,2026-07-08T22:50:38.833133Z,2026-07-29T18:31:49.416059Z,AS8560 IONOS SE,IONOS-AS,US,IONOS Inc,True,True,False,,0,0,0
 77.239.124.212,35,15,2026-12-03T17:43:10.373114Z,2026-12-03T18:45:53.198511Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 77.239.124.249,35,7,2026-08-05T05:19:27.654138Z,2026-08-05T06:20:20.747630Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,True,False,,0,0,0
 91.92.42.178,35,7,2026-08-09T00:49:25.047559Z,2026-08-11T13:44:30.344405Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,True,False,,0,0,0
@@ -174,9 +173,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 51.75.253.68,34,6,2026-08-15T22:01:05.836416Z,2026-09-21T00:30:11.913529Z,AS16276 OVH SAS,OVH,FR,OVH,True,True,False,vps-94085b09.vps.ovh.net,0,0,0
 51.77.158.34,34,6,2026-08-23T16:02:46.383859Z,2026-09-15T23:08:35.429853Z,AS16276 OVH SAS,OVH,FR,OVH,True,True,False,vps-9639119e.vps.ovh.net,0,0,0
 51.254.130.161,34,6,2026-08-04T14:29:29.261681Z,2026-10-21T12:53:34.578696Z,AS16276 OVH SAS,OVH,FR,OVH,True,True,False,vps-9de28f50.vps.ovh.net,0,0,0
-68.233.116.124,34,6,2026-07-17T02:56:27.617214Z,2026-07-27T23:41:50.357770Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,Oracle Cloud Infrastructure (ap-hyderabad-1),True,True,False,,0,0,0
-69.73.187.130,34,6,2026-08-07T23:52:53.943873Z,2026-09-21T08:10:52.519260Z,AS11042 NETWORK TRANSIT HOLDINGS LLC,NTHL,US,Network Transit Holdings LLC,True,True,False,host.urhoster.com,0,0,0
-72.167.227.34,34,6,2026-10-10T08:53:13.185040Z,2026-10-18T03:15:56.870170Z,"AS398101 GoDaddy.com, LLC",GO-DADDY-COM-LLC,US,"GoDaddy.com, LLC",True,True,False,34.227.167.72.host.secureserver.net,0,0,0
 77.239.124.218,34,14,2026-12-12T12:07:55.466752Z,2026-12-12T13:10:40.612502Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 77.239.124.240,34,14,2026-08-16T12:57:48.670060Z,2026-08-16T14:00:46.995915Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 91.92.47.6,34,6,2026-07-11T19:57:37.237761Z,2026-07-11T19:58:08.451874Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,True,False,,0,0,0
@@ -221,7 +217,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 45.198.224.48,33,5,2026-10-20T21:49:51.815999Z,2026-10-27T06:04:33.188172Z,AS215925 VPSVAULT.HOST LTD,VPSVAULTHOST,CA,Vpsvault.host LTD,True,True,False,,0,0,0
 52.187.9.8,33,5,2026-11-08T06:03:52.385832Z,2026-12-20T08:55:10.843389Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,SG,Microsoft Azure Cloud (southeastasia),True,True,False,,0,0,0
 54.38.190.246,33,5,2026-10-19T12:40:57.126739Z,2026-12-20T04:35:15.845863Z,AS16276 OVH SAS,OVH,FR,OVH,True,True,False,vps-3d2e1516.vps.ovh.net,0,0,0
-70.34.202.108,33,5,2026-10-17T01:50:33.554454Z,2026-10-17T02:31:25.106664Z,"AS20473 The Constant Company, LLC",AS-VULTR,SE,Vultr,True,True,False,70.34.202.108.vultrusercontent.com,0,0,0
 77.239.124.143,33,13,2026-12-08T07:34:44.481375Z,2026-12-08T08:35:50.969727Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 77.239.124.239,33,13,2026-08-02T20:44:25.836558Z,2026-08-02T21:45:29.792795Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 80.94.95.109,33,5,2026-10-14T12:27:39.067664Z,2026-10-14T18:49:52.550621Z,AS204428 SS-Net,SS-Net,HU,Unmanaged LTD,True,True,False,,0,0,0
@@ -271,7 +266,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 45.156.87.178,32,4,2026-08-09T00:48:54.733370Z,2026-08-13T11:47:18.504620Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,True,False,,0,0,0
 45.198.224.26,32,4,2026-07-28T23:26:28.200754Z,2026-08-28T01:40:16.824672Z,AS215925 VPSVAULT.HOST LTD,VPSVAULTHOST,CA,Vpsvault.host LTD,True,True,False,,0,0,0
 49.247.214.126,32,4,2026-12-01T21:10:57.186320Z,2026-12-01T21:11:32.905219Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,True,False,,0,0,0
-64.226.126.224,32,12,2026-06-29T05:55:03.436603Z,2026-07-22T08:17:52.427969Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,DE,"DigitalOcean, LLC",True,False,False,,0,0,0
 74.225.156.91,32,4,2026-12-14T18:06:23.708750Z,2026-12-16T14:27:40.527627Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,IN,Microsoft Azure Cloud (centralindia),True,True,False,,0,0,0
 77.90.185.20,32,16,2026-07-11T02:55:14.029221Z,2026-07-28T21:26:07.798903Z,AS213388 IIC RAIL LIMITED,IIC-AS,DE,Limited Network LTD,False,True,False,,0,0,0
 77.239.124.241,32,12,2026-08-15T12:07:32.483131Z,2026-08-15T13:10:28.898497Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
@@ -435,9 +429,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 45.207.209.16,27,7,2026-10-15T08:17:41.755155Z,2026-11-18T20:00:16.596347Z,AS401701 cognetcloud INC,COGNETCLOUD-2,HK,Vapeline Technology,True,False,False,,0,0,0
 52.224.109.126,27,7,2026-10-21T16:53:43.347356Z,2026-11-06T03:32:01.243387Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 64.225.32.51,27,7,2026-10-18T00:07:48.635170Z,2026-10-18T00:23:31.691203Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,US,"DigitalOcean, LLC",True,False,False,,0,0,0
-65.181.127.40,27,7,2026-09-29T18:57:54.006814Z,2026-11-17T12:01:16.103006Z,AS36454 WHG Hosting Services Ltd,WHG-DAL,US,WHG Hosting Services Ltd,True,False,False,US01.DXXXX.com,0,0,0
-66.116.224.33,27,7,2026-07-28T15:34:21.649142Z,2026-11-19T06:42:50.950826Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,P.D.R Solutions FZC,True,False,False,server.girhoney.com,0,0,0
-69.6.234.27,27,7,2026-10-01T12:32:01.406587Z,2026-11-04T21:49:25.848478Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,CO,Oracle Corporation,True,False,False,69-6-234-27.unifiedlayer.com,0,0,0
 78.155.201.248,27,7,2026-11-01T19:02:04.558127Z,2026-11-04T05:09:21.508850Z,AS50340 JSC Selectel,SELECTEL-MSK,RU,Selectel Ltd.,True,False,False,,0,0,0
 89.163.213.250,27,7,2026-10-20T01:08:48.807479Z,2026-11-16T20:08:17.032322Z,AS24961 WIIT AG,MYLOC-AS,DE,myLoc managed IT AG,True,False,False,vps2667890.fastwebserver.de,0,0,0
 94.26.106.253,27,7,2026-08-09T00:49:51.849068Z,2026-08-11T13:49:55.995457Z,AS197170 TechTies Inc.,TECHTIES-AS,DE,TechTies Inc,True,False,False,,0,0,0
@@ -482,7 +473,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 172.190.51.254,27,7,2026-08-03T07:46:59.889786Z,2026-11-21T03:09:49.867437Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 178.62.113.179,27,7,2026-09-01T22:43:18.312286Z,2026-09-01T22:59:32.104998Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,Digital Ocean,True,False,False,,0,0,0
 180.76.104.208,27,7,2026-07-07T22:10:29.273382Z,2026-07-28T06:48:14.154835Z,"AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",Baidu,CN,"Beijing Baidu Netcom Science and Technology Co., Ltd.",True,False,False,,0,0,0
-180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,,0,0,0
+180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,node-1byh.pool-180-180.dynamic.nt-isp.net,0,0,0
 206.189.26.120,27,7,2026-10-16T22:19:46.010575Z,2026-10-16T22:35:41.018532Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,"DigitalOcean, LLC",True,False,False,,0,0,0
 206.189.134.210,27,7,2026-07-19T20:43:38.776730Z,2026-07-19T21:01:54.602552Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,IN,"DigitalOcean, LLC",True,False,False,,0,0,0
 2.26.7.133,26,6,2026-07-30T02:09:19.446201Z,2026-08-06T07:38:11.809188Z,AS215439 PLAY2GO INTERNATIONAL LIMITED,PLAY2GO-NET,SE,Play2go Customers Network,True,False,False,,0,0,0
@@ -625,18 +616,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 62.11.129.215,26,6,2026-09-06T23:18:51.032491Z,2026-09-23T23:53:38.969766Z,AS8070 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Tiscali Italia S.P.A,True,False,False,,0,0,0
 62.171.156.170,26,6,2026-11-25T08:12:34.720716Z,2026-11-25T20:12:08.620904Z,AS51167 Contabo GmbH,CONTABO,DE,Belmont CE (VC) Junior School,True,False,False,vmi3870280.contaboserver.net,0,0,0
 64.202.191.109,26,6,2026-09-06T23:14:39.921954Z,2026-10-23T20:55:09.257335Z,"AS398101 GoDaddy.com, LLC",GO-DADDY-COM-LLC,US,"GoDaddy.com, LLC",True,False,False,ip-64-202-191-109.ip.secureserver.net,0,0,0
-64.225.72.42,26,6,2026-09-23T18:46:34.025139Z,2026-09-28T23:32:55.519376Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,NL,"DigitalOcean, LLC",True,False,False,,0,0,0
-64.226.110.44,26,6,2026-08-23T14:13:33.106117Z,2026-09-01T05:10:24.188566Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,DE,"DigitalOcean, LLC",True,False,False,,0,0,0
-66.116.225.38,26,6,2026-10-26T18:25:27.008016Z,2026-10-28T13:27:10.117513Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,P.D.R Solutions FZC,True,False,False,server.eventstan.com,0,0,0
-66.116.225.71,26,6,2026-09-08T21:14:40.139388Z,2026-11-26T07:09:54.110916Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,P.D.R Solutions FZC,True,False,False,sepianotes.com,0,0,0
-66.116.237.85,26,6,2026-09-18T22:32:33.093358Z,2026-09-23T16:12:25.801149Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,True,False,False,server.uthara.co.mz,0,0,0
-66.116.252.157,26,6,2026-10-24T14:34:49.491306Z,2026-10-30T05:47:57.324931Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,P.D.R Solutions FZC,True,False,False,kanavistechnologies.com,0,0,0
-68.154.1.212,26,6,2026-07-13T19:51:13.900042Z,2026-07-15T09:36:37.045148Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus2),True,False,False,,0,0,0
-68.183.92.206,26,6,2026-07-25T16:35:47.247815Z,2026-09-28T05:23:53.956267Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,IN,"DigitalOcean, LLC",True,False,False,,0,0,0
-68.210.120.110,26,6,2026-10-01T07:16:22.153648Z,2026-11-25T23:06:59.723478Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,AT,Microsoft Azure Cloud (austriaeast),True,False,False,,0,0,0
-69.6.221.18,26,6,2026-11-06T01:06:28.197866Z,2026-12-07T09:49:20.310382Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,BR,Oracle Corporation,True,False,False,vps-14793482.humanizar.org.br,0,0,0
-69.6.222.101,26,6,2026-07-25T12:44:39.489297Z,2026-08-03T03:44:36.313937Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,BR,Oracle Corporation,True,False,False,69-6-222-101.unifiedlayer.com,0,0,0
-69.49.246.176,26,6,2026-09-22T12:15:02.684895Z,2026-09-24T05:11:40.918539Z,"AS19871 Network Solutions, LLC",NETWORK-SOLUTIONS-HOSTING,US,"Newfold Digital, Inc.",True,False,False,69-49-246-176.unifiedlayer.com,0,0,0
 74.225.253.2,26,6,2026-07-13T15:53:57.891088Z,2026-07-15T15:28:12.633083Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,IN,Microsoft Azure Cloud (centralindia),True,False,False,,0,0,0
 77.239.124.226,26,6,2026-12-17T01:39:28.645866Z,2026-12-17T02:40:03.825199Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 79.108.220.136,26,6,2026-10-22T09:37:32.146692Z,2026-10-30T08:19:54.171987Z,AS140766 FPT Telecom Company,FPTCLOUD-AS-VN,VN,FPT Smart Cloud Company Limited,True,False,False,,0,0,0
@@ -949,7 +928,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 52.168.141.47,25,5,2026-11-09T21:28:44.910295Z,2026-11-09T21:28:50.009604Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 60.166.31.198,25,9,2026-07-09T02:16:21.130887Z,2026-07-29T01:31:13.518402Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet AH,False,True,False,,0,0,0
 64.89.161.90,25,5,2026-07-06T02:37:35.822750Z,2026-08-09T00:49:49.440481Z,"AS403005 Blatant Technologies, LLC",BLATANTHOST,SC,Netiface America,True,False,False,,0,0,0
-69.6.215.53,25,5,2026-10-29T23:47:27.467590Z,2026-12-24T01:53:50.546321Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,BR,Oracle Corporation,True,False,False,vps-14617019.meusite.com,0,0,0
 77.239.124.161,25,5,2026-11-22T11:34:45.546899Z,2026-11-22T13:07:35.263982Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 78.135.111.47,25,5,2026-09-17T04:42:36.691593Z,2026-10-24T22:10:59.595057Z,AS47585 Yigit Hosting Bilisim E-Ticaret Gida Sanayi Ticaret Limited Sirketi,YIGITHOSTING,TR,Yigit Hosting Bilisim E-ticaret Gida San. Tic. Ltd. STI,True,False,False,undefined.hostname.localhost,0,0,0
 78.135.111.65,25,5,2026-09-22T20:53:41.251491Z,2026-09-25T12:28:39.081446Z,AS47585 Yigit Hosting Bilisim E-Ticaret Gida Sanayi Ticaret Limited Sirketi,YIGITHOSTING,TR,Yigit Hosting Bilisim E-ticaret Gida San. Tic. Ltd. STI,True,False,False,undefined.hostname.localhost,0,0,0
@@ -1098,10 +1076,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 57.131.50.86,24,4,2026-11-30T16:31:38.376442Z,2026-11-30T17:50:08.941964Z,AS16276 OVH SAS,OVH,IT,OVH Srl,True,False,False,vps-578f2b35.vps.ovh.net,0,0,0
 59.153.151.173,24,4,2026-11-10T00:37:54.651132Z,2026-11-10T00:38:04.364381Z,AS55720 Gigabit Hosting Sdn Bhd,GIGABIT-MY,MY,Data Center Network Limited,True,False,False,,0,0,0
 60.217.227.87,24,16,2026-07-13T17:28:09.230218Z,2026-07-15T14:18:21.085642Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Shandong Province Network,False,False,False,,0,0,0
-65.109.217.133,24,4,2026-11-13T08:42:19.760910Z,2026-11-13T08:42:28.322026Z,AS24940 Hetzner Online GmbH,HETZNER-AS,FI,Hetzner Online GmbH,True,False,False,static.133.217.109.65.clients.your-server.de,0,0,0
-66.116.253.148,24,4,2026-11-25T16:40:44.520604Z,2026-12-03T03:20:29.179924Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,IN,Oracle Corporation,True,False,False,mylittlesole.info,0,0,0
-67.215.249.166,24,4,2026-11-04T07:30:53.210143Z,2026-11-04T07:30:58.618767Z,AS36352 HostPapa,AS-COLOCROSSING,US,RackNerd LLC,True,False,False,lkywhjfvouws.nexusmods.com,0,0,0
-69.160.41.163,24,4,2026-11-05T15:36:52.855278Z,2026-11-05T15:37:01.551399Z,AS20454 SECURED SERVERS LLC,SSASN2,US,YEZDOLLC,True,False,False,,0,0,0
 77.239.124.160,24,4,2026-11-03T23:23:40.688725Z,2026-11-03T23:41:24.105209Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 77.239.124.217,24,4,2026-12-19T07:00:35.240060Z,2026-12-23T03:08:34.877532Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,FR,RocketCloud,True,False,False,,0,0,0
 78.135.111.5,24,4,2026-11-13T22:23:05.921323Z,2026-11-13T22:23:15.211155Z,AS47585 Yigit Hosting Bilisim E-Ticaret Gida Sanayi Ticaret Limited Sirketi,YIGITHOSTING,TR,Yigit Hosting Bilisim E-ticaret Gida San. Tic. Ltd. STI,True,False,False,undefined.hostname.localhost,0,0,0
@@ -1193,7 +1167,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 109.160.32.178,24,4,2026-10-13T23:46:53.530643Z,2026-10-30T22:48:48.074863Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 109.160.32.180,24,4,2026-10-04T15:02:49.154781Z,2026-10-14T17:38:08.871880Z,AS198364 BANATSYNC SRL,BANATSYNC-SRL,NL,GBTCloud,True,False,False,,0,0,0
 112.196.54.182,24,16,2026-07-13T18:05:32.238710Z,2026-07-27T18:07:02.142748Z,AS17917 Quadrant Televentures Limited,QTLTELECOM-AS-AP,IN,Hfcl Infotel LTD,False,False,False,,0,0,0
-113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,ppuodsd.cn,0,0,0
+113.31.103.129,24,4,2026-07-18T13:18:30.101274Z,2026-10-23T22:31:36.494541Z,AS17621 China Unicom Shanghai network,CNCGROUP-SH,CN,Shanghai UCloud Information Technology Company Limited,True,False,False,knfcwki.cn,0,0,0
 113.219.177.95,24,8,2026-07-11T03:22:13.126397Z,2026-07-28T14:24:35.016299Z,AS63838 Hengyang,CT-HuNan-Hengyang-IDC,CN,Chinanet HN,False,True,False,,0,0,0
 115.68.133.201,24,4,2026-08-22T00:56:08.081139Z,2026-08-30T14:30:00.550739Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
 115.68.208.117,24,4,2026-10-25T13:36:54.088084Z,2026-12-06T05:16:07.056996Z,AS38700 SMILESERV,SMILESERV-AS-KR,KR,SMILESERV,True,False,False,,0,0,0
@@ -1281,7 +1255,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 41.204.63.118,22,6,2026-08-05T13:00:53.354872Z,2026-10-12T03:18:30.310682Z,AS29614 Ghana Telecommunications Company Limited,GHANATEL-AS,GH,Ghanatel,False,True,False,,0,0,0
 58.17.128.7,22,6,2026-07-18T10:31:44.994170Z,2026-07-29T19:03:50.332275Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Chongqing Province Network,False,True,False,,0,0,0
 59.36.75.227,22,6,2026-09-19T10:43:05.916829Z,2026-11-26T23:43:12.401529Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet GD,False,True,False,,0,0,0
-67.60.36.204,22,4,2026-12-27T05:35:09.464675Z,2026-12-27T17:03:50.088691Z,"AS11492 CABLE ONE, INC.",CABLEONE,US,Sparklight,False,False,False,67-60-36-204.cpe.sparklight.net,18,2,0
+67.60.36.204,22,4,2026-12-27T05:35:09.464675Z,2026-12-27T17:03:50.088691Z,,,,,False,False,False,67-60-36-204.cpe.sparklight.net,18,2,0
 91.92.199.36,22,6,2026-07-15T10:50:22.366026Z,2026-08-05T05:24:02.265043Z,AS34224 Neterra Ltd.,NETERRA-AS,BG,Elektron Invest Ltd.,False,True,False,91.92.199.36.neterra.net,0,0,0
 101.227.203.162,22,6,2026-10-16T06:08:25.353758Z,2026-10-17T14:48:10.818609Z,AS4811 China Telecom (Group),CHINANET-SHANGHAI-MAN,CN,Chinanet SH,False,True,False,,0,0,0
 102.140.97.134,22,6,2026-08-04T07:24:41.721622Z,2026-09-21T08:12:01.071158Z,AS30988 IS InternetSolutions Limited,ISInternetSolutions,NG,Internet,False,True,False,,0,0,0
@@ -1363,6 +1337,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 58.221.60.25,20,4,2026-07-16T16:12:27.183166Z,2026-08-02T13:56:32.647311Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet JS,False,True,True,,0,0,0
 60.172.54.36,20,4,2026-07-17T07:14:39.992435Z,2026-07-26T02:06:22.567359Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet AH,False,True,False,,0,0,0
 64.53.7.231,20,12,2026-07-09T22:20:38.112434Z,2026-07-29T16:43:20.749193Z,"AS16863 Home Telephone Company, Inc.",HOMESC,US,Spirit Communications,False,False,False,,0,0,0
+64.226.126.224,20,12,2026-06-29T05:55:03.436603Z,2026-07-22T08:17:52.427969Z,,,,,False,False,False,,0,0,0
 77.90.185.17,20,4,2026-09-05T01:54:49.611333Z,2026-09-05T10:20:10.919942Z,AS213388 IIC RAIL LIMITED,IIC-AS,DE,Limited Network LTD,False,True,False,,0,0,0
 78.30.250.62,20,4,2026-11-12T21:28:32.711350Z,2026-11-24T01:35:18.467208Z,AS35816 Lancom Ltd.,SEVSTAR,UA,Lancom Ltd,False,True,False,undefined.sevstar.net,0,0,0
 80.67.167.81,20,4,2026-09-23T21:35:16.425801Z,2026-10-09T19:23:54.202718Z,AS2027 MilkyWan Association,MilkyWan,FR,MilkyWan,False,True,False,80-67-167-81.cust.milkywan.net,0,0,0
@@ -1439,8 +1414,8 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 36.108.171.228,18,10,2026-07-14T02:37:40.699005Z,2026-07-15T14:41:38.781690Z,AS137695 CHINATELECOM Xinjiang Wulumuqi MAN network,CHINATELECOM-XINJIANG-WULUMUQI-MAN,CN,Chinanet ZJ,False,False,False,,0,0,0
 41.224.62.206,18,10,2026-07-07T22:15:48.552462Z,2026-07-27T15:39:51.545523Z,AS37492 Orange Tunisie,ORANGE-TN,TN,ATI - Agence Tunisienne Internet,False,False,False,,0,0,0
 45.200.49.211,18,10,2026-07-14T01:01:16.964711Z,2026-07-15T13:10:34.954361Z,AS54801 Zillion Network Inc.,ZILLION-NETWORK,US,Zillion Network Inc,False,False,False,,0,0,0
-65.20.202.4,18,10,2026-07-08T06:26:15.485918Z,2026-07-25T05:20:40.381428Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-66.172.253.137,18,10,2026-07-13T15:51:22.145659Z,2026-07-15T05:41:10.076421Z,AS32867 Long Lines Broadband,LLINES-NET,US,Long Lines Internet,False,False,False,DUNE-FTTH-DHCP.longlines.com,0,0,0
+65.20.202.4,18,10,2026-07-08T06:26:15.485918Z,2026-07-25T05:20:40.381428Z,,,,,False,False,False,,0,0,0
+66.172.253.137,18,10,2026-07-13T15:51:22.145659Z,2026-07-15T05:41:10.076421Z,,,,,False,False,False,DUNE-FTTH-DHCP.longlines.com,0,0,0
 79.136.8.69,18,10,2026-07-09T23:43:29.592357Z,2026-07-29T14:24:19.678835Z,AS8473 Bahnhof AB,BAHNHOF,SE,Bahnhof AB,False,False,False,h-79-136-8-69.A463.priv.bahnhof.se,0,0,0
 87.225.108.138,18,10,2026-07-12T19:04:30.129439Z,2026-07-27T02:12:04.921977Z,AS12389 PJSC Rostelecom,ROSTELECOM-AS,RU,Rostelecom networks,False,False,False,,0,0,0
 93.241.232.14,18,10,2026-07-12T09:33:42.815713Z,2026-07-25T11:34:35.993682Z,AS3320 Deutsche Telekom AG,DTAG,DE,Deutsche Telekom AG,False,False,False,p5df1e80e.dip0.t-ipconnect.de,0,0,0
@@ -1470,11 +1445,11 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 36.137.38.119,17,9,2026-07-08T01:41:25.409439Z,2026-07-30T02:20:29.122216Z,"AS9808 China Mobile Communications Group Co., Ltd.",CHINAMOBILE-CN,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 61.184.128.210,17,9,2026-07-08T22:47:59.046707Z,2026-07-22T04:24:58.635772Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet HB,False,False,False,,0,0,0
 62.201.228.210,17,9,2026-07-12T01:08:26.437493Z,2026-07-25T05:26:34.689920Z,AS44217 IQ Networks for Data and Internet Services Ltd,IQNETWORKS,IQ,NETWORKS-BAGHDAD5,False,False,False,,0,0,0
-65.20.149.239,17,9,2026-07-08T00:48:47.238796Z,2026-07-28T09:28:30.794608Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.179.251,17,9,2026-07-09T16:23:02.001446Z,2026-07-30T03:17:17.003078Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.217.64,17,9,2026-07-11T01:38:52.446438Z,2026-07-29T01:30:58.386125Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.233.110,17,9,2026-07-10T06:27:46.278475Z,2026-07-27T01:47:15.995960Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-68.7.114.69,17,9,2026-07-10T07:04:01.213119Z,2026-07-30T02:38:32.696584Z,"AS22773 Cox Communications, LLC",ASN-CXA-ALL-CCI-22773-RDC,US,Cox Communications Inc,False,False,False,ip68-7-114-69.sd.sd.cox.net,0,0,0
+65.20.149.239,17,9,2026-07-08T00:48:47.238796Z,2026-07-28T09:28:30.794608Z,,,,,False,False,False,,0,0,0
+65.20.179.251,17,9,2026-07-09T16:23:02.001446Z,2026-07-30T03:17:17.003078Z,,,,,False,False,False,,0,0,0
+65.20.217.64,17,9,2026-07-11T01:38:52.446438Z,2026-07-29T01:30:58.386125Z,,,,,False,False,False,,0,0,0
+65.20.233.110,17,9,2026-07-10T06:27:46.278475Z,2026-07-27T01:47:15.995960Z,,,,,False,False,False,,0,0,0
+68.7.114.69,17,9,2026-07-10T07:04:01.213119Z,2026-07-30T02:38:32.696584Z,,,,,False,False,False,ip68-7-114-69.sd.sd.cox.net,0,0,0
 76.133.97.153,17,9,2026-07-08T16:26:42.522073Z,2026-07-23T01:23:38.655146Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, LLC",False,False,False,,0,0,0
 81.22.51.64,17,9,2026-07-08T19:52:09.002928Z,2026-07-29T21:27:25.540828Z,"AS39264 ""Region Svyaz Konsalt"" LLC",METROMAX-AS,RU,Sakha-Belcom Ltd.,False,False,False,n51-h64.smr-rsk.metromax.ru,0,0,0
 101.13.1.58,17,9,2026-07-09T09:32:50.997594Z,2026-07-29T07:18:00.250657Z,"AS24158 Taiwan Mobile Co., Ltd.",taiwanmobile-as,TW,TAIWANMOBILE,False,False,True,,0,0,0
@@ -1518,10 +1493,10 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 61.37.150.6,16,8,2026-07-11T06:19:39.506957Z,2026-07-29T03:47:18.260468Z,AS3786 LG DACOM Corporation,LGDACOM,KR,Boranet,False,False,False,,0,0,0
 61.174.209.6,16,8,2026-07-14T02:15:41.757570Z,2026-07-26T22:32:51.610618Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Shaoxing Shizheng Sheji LTD,False,False,False,,0,0,0
 62.201.212.54,16,8,2026-07-08T21:59:51.209303Z,2026-07-27T17:17:31.818299Z,AS44217 IQ Networks for Data and Internet Services Ltd,IQNETWORKS,IQ,NETWORKS-SULY1,False,False,False,,0,0,0
-65.20.133.56,16,8,2026-07-10T09:27:30.677275Z,2026-07-28T11:32:38.837046Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.191.231,16,8,2026-07-08T23:39:47.166150Z,2026-07-26T13:38:51.112953Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-71.27.86.44,16,8,2026-07-30T04:39:29.342277Z,2026-11-08T22:30:51.387160Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, LLC",False,False,False,,0,0,0
-71.229.1.186,16,8,2026-07-11T07:24:47.220338Z,2026-07-26T19:21:29.186553Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, Inc.",False,False,False,c-71-229-1-186.hsd1.al.comcast.net,0,0,0
+65.20.133.56,16,8,2026-07-10T09:27:30.677275Z,2026-07-28T11:32:38.837046Z,,,,,False,False,False,,0,0,0
+65.20.191.231,16,8,2026-07-08T23:39:47.166150Z,2026-07-26T13:38:51.112953Z,,,,,False,False,False,,0,0,0
+71.27.86.44,16,8,2026-07-30T04:39:29.342277Z,2026-11-08T22:30:51.387160Z,,,,,False,False,False,,0,0,0
+71.229.1.186,16,8,2026-07-11T07:24:47.220338Z,2026-07-26T19:21:29.186553Z,,,,,False,False,False,c-71-229-1-186.hsd1.al.comcast.net,0,0,0
 76.83.23.100,16,8,2026-07-13T23:56:46.112327Z,2026-07-27T12:48:49.183675Z,AS20001 Charter Communications Inc,TWC-20001-PACWEST,US,Spectrum,False,False,False,syn-076-083-023-100.biz.spectrum.com,0,0,0
 82.65.32.163,16,8,2026-07-14T00:26:21.633356Z,2026-07-14T16:28:12.781767Z,AS12322 Free SAS,PROXAD,FR,ProXad network / Free SA,False,False,False,82-65-32-163.subs.proxad.net,0,0,0
 83.226.181.38,16,8,2026-07-07T22:39:09.324420Z,2026-07-27T00:34:41.851377Z,AS8434 Telenor Sverige AB,TELENOR-SE,SE,Bredbandsbolaget,False,False,False,c-83-226-181-38.bbcust.telenor.se,0,0,0
@@ -1537,7 +1512,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 111.70.32.5,16,8,2026-07-10T18:00:58.775487Z,2026-07-26T19:43:49.620150Z,AS17421 Mobile Business Group,EMOME-NET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,111-70-32-5.emome-ip.hinet.net,0,0,0
 112.161.26.125,16,8,2026-07-08T05:08:21.636862Z,2026-07-26T13:36:01.030188Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Korea Telecom,False,False,False,,0,0,0
 116.72.9.151,16,8,2026-07-08T22:25:33.089995Z,2026-07-29T17:21:59.643937Z,AS17488 Hathway IP Over Cable Internet,HATHWAY-NET-AP,IN,Hathway Cable and Datacom Limited,False,False,False,9.72.116.151.hathway.com,0,0,0
-116.99.168.21,16,8,2026-08-01T19:32:20.386738Z,2026-08-01T19:37:19.302437Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+116.99.168.21,16,8,2026-08-01T19:32:20.386738Z,2026-08-01T19:37:19.302437Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 116.110.11.168,16,8,2026-07-20T12:32:16.549276Z,2026-07-20T12:40:46.510965Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,,0,0,0
 116.128.227.6,16,8,2026-07-14T02:42:52.291300Z,2026-07-14T10:55:08.277166Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,China United Network Communications Corporation Limited,False,False,False,,0,0,0
 117.253.142.149,16,8,2026-07-14T00:42:24.151619Z,2026-07-14T06:02:13.289801Z,AS9829 National Internet Backbone,BSNL-NIB,IN,Wimax Project,False,False,False,,0,0,0
@@ -1617,13 +1592,17 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 61.220.235.10,15,7,2026-08-07T11:26:49.683290Z,2026-11-05T21:26:17.336149Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,61-220-235-10.hinet-ip.hinet.net,0,0,0
 62.122.195.14,15,7,2026-07-18T05:24:31.456514Z,2026-07-27T06:40:20.771617Z,AS49106 Opticom Group AO,OPTICOM-AS,RU,Opticom,False,False,False,62-122-195-14.broadband.opticom.net,0,0,0
 62.193.91.121,15,7,2026-10-29T07:17:08.135518Z,2026-11-18T06:39:21.994107Z,AS36992 ETISALAT MISR,ETISALAT-MISR,EG,Nile Online,False,False,False,,0,0,0
-65.20.131.63,15,7,2026-07-16T19:02:11.885880Z,2026-07-25T12:38:06.726715Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.134.97,15,7,2026-07-08T07:21:40.143994Z,2026-07-25T08:42:08.373190Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.138.46,15,7,2026-07-12T10:06:37.458716Z,2026-07-29T00:29:56.116395Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.141.202,15,7,2026-07-08T11:41:04.264083Z,2026-07-28T16:02:57.023966Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.163.103,15,7,2026-07-17T18:58:37.119571Z,2026-07-29T20:52:26.148920Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.198.159,15,7,2026-07-08T02:08:13.799758Z,2026-07-25T01:23:04.490527Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-70.89.116.5,15,7,2026-07-12T09:17:38.908769Z,2026-07-28T12:44:22.076046Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, LLC",False,False,False,70-89-116.5-BusName-WA.hfc.comcastbusiness.net,0,0,0
+65.20.131.63,15,7,2026-07-16T19:02:11.885880Z,2026-07-25T12:38:06.726715Z,,,,,False,False,False,,0,0,0
+65.20.134.97,15,7,2026-07-08T07:21:40.143994Z,2026-07-25T08:42:08.373190Z,,,,,False,False,False,,0,0,0
+65.20.138.46,15,7,2026-07-12T10:06:37.458716Z,2026-07-29T00:29:56.116395Z,,,,,False,False,False,,0,0,0
+65.20.141.202,15,7,2026-07-08T11:41:04.264083Z,2026-07-28T16:02:57.023966Z,,,,,False,False,False,,0,0,0
+65.20.163.103,15,7,2026-07-17T18:58:37.119571Z,2026-07-29T20:52:26.148920Z,,,,,False,False,False,,0,0,0
+65.20.198.159,15,7,2026-07-08T02:08:13.799758Z,2026-07-25T01:23:04.490527Z,,,,,False,False,False,,0,0,0
+65.181.127.40,15,7,2026-09-29T18:57:54.006814Z,2026-11-17T12:01:16.103006Z,,,,,False,False,False,US01.DXXXX.com,0,0,0
+66.116.224.33,15,7,2026-07-28T15:34:21.649142Z,2026-11-19T06:42:50.950826Z,,,,,False,False,False,server.girhoney.com,0,0,0
+69.6.234.27,15,7,2026-10-01T12:32:01.406587Z,2026-11-04T21:49:25.848478Z,,,,,False,False,False,69-6-234-27.unifiedlayer.com,0,0,0
+70.89.116.5,15,7,2026-07-12T09:17:38.908769Z,2026-07-28T12:44:22.076046Z,,,,,False,False,False,70-89-116.5-BusName-WA.hfc.comcastbusiness.net,0,0,0
+74.208.177.56,15,7,2026-07-08T22:50:38.833133Z,2026-07-29T18:31:49.416059Z,,,,,False,False,False,,0,0,0
 76.132.238.43,15,7,2026-07-14T02:39:47.728956Z,2026-07-29T19:06:45.970029Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, LLC",False,False,False,c-76-132-238-43.hsd1.ca.comcast.net,0,0,0
 78.197.6.173,15,7,2026-07-11T05:17:07.072576Z,2026-07-27T09:56:10.751753Z,AS12322 Free SAS,PROXAD,FR,Free,False,False,False,78-197-6-173.subs.proxad.net,0,0,0
 83.239.84.130,15,7,2026-07-09T10:03:28.244921Z,2026-07-27T08:18:11.221295Z,AS25490 OJSC Southern Telecommunications Company,STC-AS,RU,OJSC Rostelecom Macroregional Branch South,False,False,False,,0,0,0
@@ -1667,7 +1646,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 163.7.6.41,15,7,2026-10-28T05:16:26.347293Z,2026-11-05T13:35:27.833339Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus Pte. Ltd,False,False,False,,0,0,0
 169.211.232.182,15,7,2026-07-10T08:18:17.777468Z,2026-07-24T16:20:05.323908Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 171.8.42.112,15,7,2026-07-12T04:32:07.886696Z,2026-07-25T21:45:40.050520Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet HA,False,False,False,8.171.broad.ha.dynamic.163data.com.cn,0,0,0
-171.231.199.155,15,7,2026-07-15T09:08:00.409140Z,2026-07-15T09:13:42.670282Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
+171.231.199.155,15,7,2026-07-15T09:08:00.409140Z,2026-07-15T09:13:42.670282Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.237.176.209,15,7,2026-08-07T11:41:39.819441Z,2026-11-08T12:41:40.962038Z,AS38731 Vietel - CHT Compamy Ltd,VTDC-AS-VN,VN,Viettel Corporation,False,False,False,,0,0,0
 171.254.93.44,15,7,2026-09-10T22:52:46.860040Z,2026-11-17T11:32:55.914959Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 176.10.203.54,15,7,2026-07-10T15:46:53.393631Z,2026-07-23T18:02:59.333609Z,AS8473 Bahnhof AB,BAHNHOF,SE,General Private NET A463,False,False,False,h-176-10-203-54.A463.priv.bahnhof.se,0,0,0
@@ -1845,31 +1824,46 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 61.76.136.25,14,6,2026-10-07T20:17:07.913580Z,2026-10-24T08:13:04.451545Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 61.129.41.146,14,6,2026-07-22T16:31:54.144187Z,2026-09-29T04:19:58.144206Z,AS4812 China Telecom (Group),CHINANET-SH-AP,CN,China Telecom (Group),False,False,False,,0,0,0
 61.155.106.101,14,6,2026-08-25T21:50:57.224934Z,2026-11-10T19:15:19.119457Z,"AS137702 Nanjing, Jiangsu Province, P.R.China.",CHINATELECOM-JIANGSU-NANJING-IDC,CN,Chinanet JS,False,False,False,,0,0,0
-61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,dns.lmresort.com.tw,0,0,0
+61.219.156.91,14,6,2026-09-27T02:14:10.709889Z,2026-11-30T12:23:42.865702Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,mail.lmresort.com.tw,0,0,0
 61.222.211.114,14,6,2026-09-02T14:03:14.841649Z,2026-10-18T09:16:33.862204Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,61-222-211-114.hinet-ip.hinet.net,0,0,0
 62.16.41.154,14,6,2026-09-19T11:08:45.136603Z,2026-10-06T15:22:26.767520Z,AS15640 MTS PJSC,FPIC-AS,RU,CCL Home34,False,False,True,homeuser41-154.ccl.perm.ru,0,0,0
 64.72.74.162,14,6,2026-07-09T12:07:06.038274Z,2026-07-28T02:57:42.413623Z,AS46887 Zayo Bandwidth,ZAYO-CCF-AS46887,US,Zayo Bandwidth,False,False,False,host-64-72-74-162.lightower.net,0,0,0
-65.20.138.3,14,6,2026-07-13T11:28:07.480577Z,2026-07-27T11:57:38.392699Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.146.109,14,6,2026-07-10T09:07:51.471424Z,2026-07-23T11:04:06.722728Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.153.146,14,6,2026-07-12T16:55:55.940314Z,2026-07-27T16:11:29.697455Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.204.88,14,6,2026-07-13T08:14:19.752674Z,2026-07-25T18:34:14.645011Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.211.96,14,6,2026-07-12T09:09:36.993259Z,2026-07-27T17:25:11.559528Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.237.191,14,6,2026-07-10T19:30:05.573139Z,2026-07-29T20:51:34.082799Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.181.71.117,14,6,2026-07-27T16:10:25.987667Z,2026-08-07T22:42:34.714256Z,AS4760 HKT Limited,HKTIMS-AP,HK,PCCW IMS Ltd (PCCW Business Internet Access),False,False,False,65-181-71-117.static.imsbiz.com,0,0,0
-65.254.92.190,14,6,2026-09-07T03:24:17.520587Z,2026-10-04T17:36:19.078475Z,AS38719 Dreamscape Networks Limited,DREAMSCAPE-AS-AP,AU,Endurance International Group,False,False,False,65-254-92-190.syd02.dsuser.network,0,0,0
-65.254.93.170,14,6,2026-08-17T03:22:31.655852Z,2026-11-02T11:27:53.342657Z,AS38719 Dreamscape Networks Limited,DREAMSCAPE-AS-AP,AU,P.D.R Solutions FZC,False,False,False,65-254-93-170.syd02.dsuser.network,0,0,0
-67.52.95.38,14,6,2026-07-20T05:30:34.782797Z,2026-07-23T17:37:08.719119Z,AS20001 Charter Communications Inc,TWC-20001-PACWEST,US,Hilton Grand Vacations Club,False,False,False,syn-067-052-095-038.biz.spectrum.com,0,0,0
-69.5.20.205,14,6,2026-09-20T21:09:00.722545Z,2026-10-02T02:36:44.043783Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus,False,False,False,,0,0,0
-70.54.182.130,14,6,2026-07-22T22:58:24.538755Z,2026-09-27T13:23:20.817268Z,AS577 Bell Canada,BACOM,CA,Sympatico HSE,False,False,False,ipagstaticip-0e05dd42-0a3b-c881-e51c-fdd5f9e43762.sdsl.bell.ca,0,0,0
-70.91.135.181,14,6,2026-07-09T21:56:31.093621Z,2026-07-27T22:07:24.962486Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Business Communications, LLC",False,False,False,70-91-135-181-ma-ne.hfc.comcastbusiness.net,0,0,0
-70.120.203.193,14,6,2026-09-02T06:44:53.780383Z,2026-10-06T11:25:08.567393Z,AS11427 Charter Communications Inc,TWC-11427-TEXAS,US,Road Runner,False,False,False,syn-070-120-203-193.res.spectrum.com,0,0,0
-72.17.34.38,14,6,2026-08-12T23:41:33.646565Z,2026-09-07T21:19:48.756032Z,"AS33363 Charter Communications, Inc",BHN-33363,US,Hilton Grand Vacations Seaworld,False,False,False,syn-072-017-034-038.biz.spectrum.com,0,0,0
-72.240.125.133,14,6,2026-08-23T17:14:35.822389Z,2026-10-16T20:29:35.969347Z,"AS13490 Buckeye Cablevision, Inc.",BUCKEYECABLEVISION,US,"Buckeye Cablevision, Inc.",False,False,False,cm-72-240-125-133.buckeyecom.net,0,0,0
-72.253.251.3,14,6,2026-07-27T16:46:36.740810Z,2026-08-04T12:15:02.144043Z,"AS36149 Hawaiian Telcom Services Company, Inc.",HAWAIIAN-TELCOM,US,Hawaiian Telcom,False,False,False,,0,0,0
-72.253.251.7,14,6,2026-07-27T14:05:44.319679Z,2026-09-13T01:31:45.098833Z,"AS36149 Hawaiian Telcom Services Company, Inc.",HAWAIIAN-TELCOM,US,Hawaiian Telcom,False,False,False,,0,0,0
-74.94.234.151,14,6,2026-10-01T23:43:52.243942Z,2026-10-24T12:05:00.197788Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,Corp PRK Rochester HIL,False,False,False,74-94-234-151-Michigan.hfc.comcastbusiness.net,0,0,0
-74.118.81.174,14,6,2026-10-12T19:39:52.367823Z,2026-10-16T22:39:16.411080Z,AS45178 ROSHAN,ROSHAN-AF,AF,Main Street,False,False,False,,0,0,0
-74.162.106.25,14,6,2026-09-22T08:53:08.266887Z,2026-10-29T06:25:38.417193Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,AE,Microsoft Azure Cloud (uaenorth),False,False,False,,0,0,0
+64.225.72.42,14,6,2026-09-23T18:46:34.025139Z,2026-09-28T23:32:55.519376Z,,,,,False,False,False,,0,0,0
+64.226.110.44,14,6,2026-08-23T14:13:33.106117Z,2026-09-01T05:10:24.188566Z,,,,,False,False,False,,0,0,0
+65.20.138.3,14,6,2026-07-13T11:28:07.480577Z,2026-07-27T11:57:38.392699Z,,,,,False,False,False,,0,0,0
+65.20.146.109,14,6,2026-07-10T09:07:51.471424Z,2026-07-23T11:04:06.722728Z,,,,,False,False,False,,0,0,0
+65.20.153.146,14,6,2026-07-12T16:55:55.940314Z,2026-07-27T16:11:29.697455Z,,,,,False,False,False,,0,0,0
+65.20.204.88,14,6,2026-07-13T08:14:19.752674Z,2026-07-25T18:34:14.645011Z,,,,,False,False,False,,0,0,0
+65.20.211.96,14,6,2026-07-12T09:09:36.993259Z,2026-07-27T17:25:11.559528Z,,,,,False,False,False,,0,0,0
+65.20.237.191,14,6,2026-07-10T19:30:05.573139Z,2026-07-29T20:51:34.082799Z,,,,,False,False,False,,0,0,0
+65.181.71.117,14,6,2026-07-27T16:10:25.987667Z,2026-08-07T22:42:34.714256Z,,,,,False,False,False,65-181-71-117.static.imsbiz.com,0,0,0
+65.254.92.190,14,6,2026-09-07T03:24:17.520587Z,2026-10-04T17:36:19.078475Z,,,,,False,False,False,65-254-92-190.syd02.dsuser.network,0,0,0
+65.254.93.170,14,6,2026-08-17T03:22:31.655852Z,2026-11-02T11:27:53.342657Z,,,,,False,False,False,65-254-93-170.syd02.dsuser.network,0,0,0
+66.116.225.38,14,6,2026-10-26T18:25:27.008016Z,2026-10-28T13:27:10.117513Z,,,,,False,False,False,server.eventstan.com,0,0,0
+66.116.225.71,14,6,2026-09-08T21:14:40.139388Z,2026-11-26T07:09:54.110916Z,,,,,False,False,False,sepianotes.com,0,0,0
+66.116.237.85,14,6,2026-09-18T22:32:33.093358Z,2026-09-23T16:12:25.801149Z,,,,,False,False,False,server.uthara.co.mz,0,0,0
+66.116.252.157,14,6,2026-10-24T14:34:49.491306Z,2026-10-30T05:47:57.324931Z,,,,,False,False,False,kanavistechnologies.com,0,0,0
+67.52.95.38,14,6,2026-07-20T05:30:34.782797Z,2026-07-23T17:37:08.719119Z,,,,,False,False,False,syn-067-052-095-038.biz.spectrum.com,0,0,0
+68.154.1.212,14,6,2026-07-13T19:51:13.900042Z,2026-07-15T09:36:37.045148Z,,,,,False,False,False,,0,0,0
+68.183.92.206,14,6,2026-07-25T16:35:47.247815Z,2026-09-28T05:23:53.956267Z,,,,,False,False,False,,0,0,0
+68.210.120.110,14,6,2026-10-01T07:16:22.153648Z,2026-11-25T23:06:59.723478Z,,,,,False,False,False,,0,0,0
+68.233.116.124,14,6,2026-07-17T02:56:27.617214Z,2026-07-27T23:41:50.357770Z,,,,,False,False,False,,0,0,0
+69.5.20.205,14,6,2026-09-20T21:09:00.722545Z,2026-10-02T02:36:44.043783Z,,,,,False,False,False,,0,0,0
+69.6.221.18,14,6,2026-11-06T01:06:28.197866Z,2026-12-07T09:49:20.310382Z,,,,,False,False,False,vps-14793482.humanizar.org.br,0,0,0
+69.6.222.101,14,6,2026-07-25T12:44:39.489297Z,2026-08-03T03:44:36.313937Z,,,,,False,False,False,69-6-222-101.unifiedlayer.com,0,0,0
+69.49.246.176,14,6,2026-09-22T12:15:02.684895Z,2026-09-24T05:11:40.918539Z,,,,,False,False,False,69-49-246-176.unifiedlayer.com,0,0,0
+69.73.187.130,14,6,2026-08-07T23:52:53.943873Z,2026-09-21T08:10:52.519260Z,,,,,False,False,False,host.urhoster.com,0,0,0
+70.54.182.130,14,6,2026-07-22T22:58:24.538755Z,2026-09-27T13:23:20.817268Z,,,,,False,False,False,ipagstaticip-0e05dd42-0a3b-c881-e51c-fdd5f9e43762.sdsl.bell.ca,0,0,0
+70.91.135.181,14,6,2026-07-09T21:56:31.093621Z,2026-07-27T22:07:24.962486Z,,,,,False,False,False,70-91-135-181-ma-ne.hfc.comcastbusiness.net,0,0,0
+70.120.203.193,14,6,2026-09-02T06:44:53.780383Z,2026-10-06T11:25:08.567393Z,,,,,False,False,False,syn-070-120-203-193.res.spectrum.com,0,0,0
+72.17.34.38,14,6,2026-08-12T23:41:33.646565Z,2026-09-07T21:19:48.756032Z,,,,,False,False,False,syn-072-017-034-038.biz.spectrum.com,0,0,0
+72.167.227.34,14,6,2026-10-10T08:53:13.185040Z,2026-10-18T03:15:56.870170Z,,,,,False,False,False,34.227.167.72.host.secureserver.net,0,0,0
+72.240.125.133,14,6,2026-08-23T17:14:35.822389Z,2026-10-16T20:29:35.969347Z,,,,,False,False,False,cm-72-240-125-133.buckeyecom.net,0,0,0
+72.253.251.3,14,6,2026-07-27T16:46:36.740810Z,2026-08-04T12:15:02.144043Z,,,,,False,False,False,,0,0,0
+72.253.251.7,14,6,2026-07-27T14:05:44.319679Z,2026-09-13T01:31:45.098833Z,,,,,False,False,False,,0,0,0
+74.94.234.151,14,6,2026-10-01T23:43:52.243942Z,2026-10-24T12:05:00.197788Z,,,,,False,False,False,74-94-234-151-Michigan.hfc.comcastbusiness.net,0,0,0
+74.118.81.174,14,6,2026-10-12T19:39:52.367823Z,2026-10-16T22:39:16.411080Z,,,,,False,False,False,,0,0,0
+74.162.106.25,14,6,2026-09-22T08:53:08.266887Z,2026-10-29T06:25:38.417193Z,,,,,False,False,False,,0,0,0
 77.87.40.114,14,6,2026-10-01T12:32:41.530784Z,2026-10-12T10:08:40.209394Z,AS44668 Znet,ZNET,UA,ISP ZNet,False,False,False,77-87-40-114.znet.kiev.ua,0,0,0
 78.44.192.210,14,6,2026-08-05T14:16:41.089963Z,2026-09-24T21:07:26.996524Z,AS16019 Vodafone Czech Republic a.s.,VODAFONE-CZ-AS,CZ,UPC Broadband,False,False,False,static-78-44-192-210.bb.vodafone.cz,0,0,0
 78.66.44.246,14,6,2026-07-10T03:28:47.220276Z,2026-07-29T09:35:04.115454Z,AS3301 Telia Company AB,TELIANET-SWEDEN,SE,Telia Company AB,False,False,False,78-66-44-246-no2550.tbcn.telia.com,0,0,0
@@ -1882,7 +1876,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 81.23.173.32,14,6,2026-08-26T02:10:46.925276Z,2026-09-07T21:30:35.573929Z,AS8359 MTS PJSC,MTS,RU,MTS Saransk Fixed Broadband Network,False,False,True,81-23-173-32.zgtk.ru,0,0,0
 81.28.167.30,14,6,2026-10-10T17:43:01.664344Z,2026-11-03T13:53:47.308522Z,AS8439 JSC AIST,AIST,RU,JSC AIST,False,False,False,,0,0,0
 81.192.46.29,14,6,2026-10-10T08:54:31.818700Z,2026-10-20T17:14:14.923801Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-29-46-192-81.adsl.iam.net.ma,0,0,0
-81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,invtfm5.ma,0,0,0
+81.192.46.32,14,6,2026-09-13T03:00:48.129928Z,2026-09-17T08:50:41.303567Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-32-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.45,14,6,2026-09-25T06:49:32.206685Z,2026-10-30T09:43:09.703649Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-45-46-192-81.adsl.iam.net.ma,0,0,0
 81.192.46.49,14,6,2026-07-21T08:44:52.358930Z,2026-10-12T20:56:28.134072Z,AS6713 Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,IAM-AS,MA,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,False,False,False,adsl-49-46-192-81.adsl.iam.net.ma,0,0,0
 81.193.216.17,14,6,2026-10-18T21:15:44.092185Z,2026-11-27T14:37:36.175588Z,AS3243 MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,MEO-RESIDENCIAL,PT,PT Comunicacoes S.A.,False,False,False,bl4-216-17.dsl.telepac.pt,0,0,0
@@ -2255,7 +2249,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 181.212.174.166,14,6,2026-07-16T13:47:30.993066Z,2026-07-29T13:17:40.079351Z,AS16629 CTC. CORP S.A. (TELEFONICA EMPRESAS),CTC. CORP S.A. (TELEFONICA EMPRESAS),CL,Telefonica Empresas Chile SA,False,False,False,181-212-174-166.baf.movistar.cl,0,0,0
 181.228.80.171,14,6,2026-08-14T19:40:51.372396Z,2026-10-04T11:14:45.020518Z,AS7303 Telecom Argentina S.A.,Telecom Argentina S.A.,AR,Telecom Argentina S.A,False,False,False,171-80-228-181.cab.prima.com.ar,0,0,0
 181.234.163.98,14,6,2026-10-01T10:26:38.123316Z,2026-10-01T16:07:23.588244Z,AS3816 COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,CO,Colombia Telecomunicaciones S.a. ESP BIC,False,False,False,,0,0,0
-182.53.52.68,14,6,2026-07-09T15:31:54.339776Z,2026-07-22T14:43:33.870081Z,AS23969 TOT Public Company Limited,TOT-NET,TH,TOT Public Company Limited,False,False,False,,0,0,0
+182.53.52.68,14,6,2026-07-09T15:31:54.339776Z,2026-07-22T14:43:33.870081Z,AS23969 TOT Public Company Limited,TOT-NET,TH,TOT Public Company Limited,False,False,False,node-abo.pool-182-53.dynamic.nt-isp.net,0,0,0
 182.70.255.242,14,6,2026-08-24T12:04:33.671169Z,2026-09-25T16:51:57.916571Z,"AS24560 Bharti Airtel Ltd., Telemedia Services",AIRTELBROADBAND-AS-AP,IN,Bharti Airtel Ltd,False,False,False,abts-mp-dynamic-242.255.70.182.airtelbroadband.in,0,0,0
 182.76.115.214,14,6,2026-08-16T02:39:20.606576Z,2026-09-30T01:33:22.528945Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Nbcc LTD,False,False,True,nsg-static-214.115.76.182-airtel.com,0,0,0
 182.79.218.164,14,6,2026-07-13T09:34:08.691273Z,2026-07-29T18:33:23.903626Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel,False,False,True,,0,0,0
@@ -2502,13 +2496,15 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 62.192.226.83,13,5,2026-07-14T15:20:25.767235Z,2026-07-25T07:29:40.050123Z,AS12389 PJSC Rostelecom,ROSTELECOM-AS,RU,Arkhangelsk Television Company,False,False,False,,0,0,0
 62.201.253.23,13,5,2026-07-11T18:59:09.844701Z,2026-07-29T02:55:41.759129Z,AS44217 IQ Networks for Data and Internet Services Ltd,IQNETWORKS,IQ,Networks Ftth,False,False,False,,0,0,0
 64.92.91.63,13,5,2026-11-05T14:24:19.803442Z,2026-11-05T14:24:22.790631Z,"AS25645 Momentum Telecom, Inc.",MOMENTUM-ACCESS,US,"Momentum Telecom, Inc.",False,False,False,,0,0,0
-65.20.158.10,13,5,2026-07-12T08:36:36.347798Z,2026-07-26T11:56:22.582946Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.204.41,13,5,2026-07-20T21:42:14.932254Z,2026-07-27T18:30:19.862753Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.205.197,13,5,2026-07-11T00:02:31.845846Z,2026-07-22T19:55:22.613773Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.237.94,13,5,2026-08-27T18:32:49.935388Z,2026-11-23T16:51:48.865248Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.251.41,13,5,2026-07-12T11:48:55.870316Z,2026-07-22T02:56:13.566243Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-66.45.144.201,13,5,2026-07-14T10:13:06.235456Z,2026-07-26T17:20:39.928347Z,AS11232 Midcontinent Communications,MIDCO-NET,US,Midcontinent Communications,False,False,False,66-45-144-201-dynamic.midco.net,0,0,0
-71.12.241.225,13,5,2026-07-09T00:38:24.015095Z,2026-07-13T01:40:40.505847Z,AS20115 Charter Communications LLC,CHARTER-20115,US,Spectrum,False,False,False,syn-071-012-241-225.res.spectrum.com,0,0,0
+65.20.158.10,13,5,2026-07-12T08:36:36.347798Z,2026-07-26T11:56:22.582946Z,,,,,False,False,False,,0,0,0
+65.20.204.41,13,5,2026-07-20T21:42:14.932254Z,2026-07-27T18:30:19.862753Z,,,,,False,False,False,,0,0,0
+65.20.205.197,13,5,2026-07-11T00:02:31.845846Z,2026-07-22T19:55:22.613773Z,,,,,False,False,False,,0,0,0
+65.20.237.94,13,5,2026-08-27T18:32:49.935388Z,2026-11-23T16:51:48.865248Z,,,,,False,False,False,,0,0,0
+65.20.251.41,13,5,2026-07-12T11:48:55.870316Z,2026-07-22T02:56:13.566243Z,,,,,False,False,False,,0,0,0
+66.45.144.201,13,5,2026-07-14T10:13:06.235456Z,2026-07-26T17:20:39.928347Z,,,,,False,False,False,66-45-144-201-dynamic.midco.net,0,0,0
+69.6.215.53,13,5,2026-10-29T23:47:27.467590Z,2026-12-24T01:53:50.546321Z,,,,,False,False,False,vps-14617019.meusite.com,0,0,0
+70.34.202.108,13,5,2026-10-17T01:50:33.554454Z,2026-10-17T02:31:25.106664Z,,,,,False,False,False,70.34.202.108.vultrusercontent.com,0,0,0
+71.12.241.225,13,5,2026-07-09T00:38:24.015095Z,2026-07-13T01:40:40.505847Z,,,,,False,False,False,syn-071-012-241-225.res.spectrum.com,0,0,0
 78.89.154.59,13,5,2026-11-05T22:23:29.124757Z,2026-11-17T22:50:55.534583Z,AS29357 NATIONAL MOBILE TELECOMMUNICATIONS COMPANY K.S.C.P.,WATANIYATELECOM-AS,KW,WTC Mobile IP,False,False,True,,0,0,0
 78.186.54.65,13,5,2026-07-13T08:11:27.540776Z,2026-07-26T06:39:44.200677Z,AS9121 Turk Telekomunikasyon Anonim Sirketi,TTNet,TR,TurkTelecom,False,False,False,78.186.54.65.static.ttnet.com.tr,0,0,0
 78.187.9.111,13,5,2026-07-08T21:59:39.961616Z,2026-07-23T00:31:21.650343Z,AS47331 TTNet A.S.,TTNET,TR,TurkTelecom,False,False,False,78.187.9.111.dynamic.ttnet.com.tr,0,0,0
@@ -2607,7 +2603,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 168.167.228.123,13,5,2026-11-26T17:25:58.255404Z,2026-12-25T07:37:33.424974Z,AS14988 Botswana Telecommunications Corporation,BTC-GATE1,BW,Botswana Telecommunications Corporation,False,False,False,,0,0,0
 170.245.120.109,13,5,2026-11-19T03:47:06.008395Z,2026-11-19T03:47:13.980435Z,AS263980 G3 Telecom,G3 Telecom,BR,G3 Telecom,False,False,False,109-120-245-170-in-addr-arpa.g3telecompi.com.br,0,0,0
 171.80.15.232,13,5,2026-07-14T16:44:55.846627Z,2026-07-27T12:16:12.597159Z,AS151185 China Telecom,CT-XIANGYANG-IDC2,CN,Chinanet HB,False,False,False,,0,0,0
-171.231.185.92,13,5,2026-08-08T05:52:25.694314Z,2026-08-08T05:56:19.153626Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.185.92,13,5,2026-08-08T05:52:25.694314Z,2026-08-08T05:56:19.153626Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.231.199.113,13,5,2026-07-18T08:27:22.776460Z,2026-07-18T08:30:05.572769Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 176.53.159.197,13,5,2026-07-01T18:02:26.344303Z,2026-07-12T08:16:28.570840Z,AS154383 ZORNTECH WEB SOLUTIONS,ZWS-AS-AP,TR,BearShield Technologies S.R.O,False,False,False,,0,0,0
 177.43.105.11,13,5,2026-11-23T17:53:35.008564Z,2026-12-07T00:40:00.231486Z,AS18881 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,BR,Global Village Telecom,False,False,False,faculdadeunica.static.gvt.net.br,0,0,0
@@ -2845,33 +2841,37 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 63.65.203.83,12,4,2026-08-22T06:12:17.088671Z,2026-11-12T16:06:14.334579Z,AS701 Verizon Business,UUNET,US,Verizon Business,False,False,False,,0,0,0
 64.92.3.141,12,4,2026-09-24T18:12:29.330404Z,2026-09-24T18:12:30.978656Z,AS6300 Fidium,FIDIUM-TEXAS,US,"Consolidated Communications, Inc.",False,False,False,dsl-dhcp-katytxxchrc-64-92-3-141.consolidated.net,0,0,0
 64.207.225.55,12,4,2026-11-14T03:41:39.713664Z,2026-12-03T16:58:11.403983Z,"AS22773 Cox Communications, LLC",ASN-CXA-ALL-CCI-22773-RDC,US,Page Plus,False,False,False,wsip-64-207-225-55.tu.ok.cox.net,0,0,0
-65.20.131.212,12,4,2026-08-22T00:47:25.938233Z,2026-08-29T18:18:40.566860Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.143.19,12,4,2026-08-24T03:51:37.118315Z,2026-08-31T06:32:19.103056Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.143.45,12,4,2026-07-11T02:18:33.356972Z,2026-07-22T01:48:54.305544Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.143.114,12,4,2026-08-23T09:21:51.791639Z,2026-08-30T21:03:04.610743Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.161.126,12,4,2026-07-08T00:24:14.968380Z,2026-08-13T19:40:57.916848Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.174.49,12,4,2026-07-10T16:10:06.883007Z,2026-08-01T05:37:04.081228Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.175.6,12,4,2026-08-14T21:49:57.649570Z,2026-08-19T23:02:59.359415Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.187.47,12,4,2026-07-09T04:29:09.516615Z,2026-07-25T17:10:24.122320Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.189.52,12,4,2026-08-23T01:27:07.524657Z,2026-12-07T07:09:26.891966Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.237.119,12,4,2026-08-02T20:37:06.462204Z,2026-08-07T20:20:21.943189Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.250.180,12,4,2026-07-15T19:45:36.503273Z,2026-07-23T06:30:29.289401Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.20.251.170,12,4,2026-07-31T18:32:12.134781Z,2026-08-03T13:53:28.996849Z,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,HulumTele,IQ,Earthlink Telecommunications Equipment Trading & Services DMCC,False,False,False,,0,0,0
-65.181.79.60,12,4,2026-07-23T13:23:52.530378Z,2026-08-19T09:13:25.026994Z,AS4760 HKT Limited,HKTIMS-AP,HK,PCCW IMS Ltd (PCCW Business Internet Access),False,False,False,65-181-79-060.static.imsbiz.com,0,0,0
-66.175.138.122,12,4,2026-08-23T11:31:57.928261Z,2026-08-27T13:00:00.011915Z,AS11272 C Spire Fiber,TELEPAK-NETWORKS-INC,US,C Spire Fiber,False,False,False,tni-ftc-122.telapex.com,0,0,0
-67.85.146.216,12,4,2026-07-17T11:03:21.908483Z,2026-08-07T14:59:11.040670Z,AS6128 Cablevision Systems Corp.,CABLE-NET-1,US,Optimum Online (Cablevision Systems),False,False,False,ool-435592d8.dyn.optonline.net,0,0,0
-69.5.7.218,12,4,2026-10-07T13:21:47.910325Z,2026-10-07T13:23:11.160494Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus,False,False,False,,0,0,0
-69.5.21.13,12,4,2026-08-14T16:56:25.556256Z,2026-09-20T00:19:38.935095Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus,False,False,False,,0,0,0
-69.5.21.196,12,4,2026-10-06T22:45:59.063429Z,2026-12-12T00:23:00.856879Z,AS150436 Byteplus Pte. Ltd.,BYTEPLUS-AS-AP,ID,Byteplus,False,False,False,,0,0,0
-69.126.144.30,12,4,2026-07-14T03:23:25.147924Z,2026-07-26T07:29:01.014564Z,AS6128 Cablevision Systems Corp.,CABLE-NET-1,US,Optimum Online (Cablevision Systems),False,False,False,ool-457e901e.dyn.optonline.net,0,0,0
-69.181.53.193,12,4,2026-11-25T19:14:58.657045Z,2026-12-03T04:04:08.387800Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications Holdings, Inc",False,False,False,c-69-181-53-193.hsd1.ca.comcast.net,0,0,0
-71.202.84.186,12,4,2026-11-12T23:00:54.535735Z,2026-11-17T16:38:38.741247Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, IP Services",False,False,False,c-71-202-84-186.hsd1.ca.comcast.net,0,0,0
-71.236.99.31,12,4,2026-08-22T16:33:58.801341Z,2026-10-07T06:50:03.175834Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, Inc.",False,False,False,,0,0,0
-72.225.141.225,12,4,2026-11-13T12:03:52.701397Z,2026-12-07T00:23:04.203845Z,AS12271 Charter Communications Inc,TWC-12271-NYC,US,Spectrum,False,False,False,syn-072-225-141-225.res.spectrum.com,0,0,0
-73.183.115.109,12,4,2026-08-28T09:32:38.987634Z,2026-10-05T06:03:12.376489Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast IP Services, L.L.C.",False,False,False,c-73-183-115-109.hsd1.pa.comcast.net,0,0,0
-74.162.64.94,12,4,2026-07-14T17:19:30.318568Z,2026-07-15T01:50:21.742137Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,AE,Microsoft Azure Cloud (uaenorth),False,False,False,,0,0,0
-74.196.184.15,12,4,2026-11-24T00:40:01.813651Z,2026-12-07T06:38:19.507385Z,AS19108 Optimum,SUDDENLINK-COMMUNICATIONS,US,Optimum,False,False,False,,0,0,0
-74.209.100.246,12,4,2026-11-23T21:59:53.286039Z,2026-11-24T02:40:05.691618Z,AS12208 TruVista Communications,TRUVISTA,US,TruVista Communications,False,False,False,74-209-100-246.truvista.net,0,0,0
+65.20.131.212,12,4,2026-08-22T00:47:25.938233Z,2026-08-29T18:18:40.566860Z,,,,,False,False,False,,0,0,0
+65.20.143.19,12,4,2026-08-24T03:51:37.118315Z,2026-08-31T06:32:19.103056Z,,,,,False,False,False,,0,0,0
+65.20.143.45,12,4,2026-07-11T02:18:33.356972Z,2026-07-22T01:48:54.305544Z,,,,,False,False,False,,0,0,0
+65.20.143.114,12,4,2026-08-23T09:21:51.791639Z,2026-08-30T21:03:04.610743Z,,,,,False,False,False,,0,0,0
+65.20.161.126,12,4,2026-07-08T00:24:14.968380Z,2026-08-13T19:40:57.916848Z,,,,,False,False,False,,0,0,0
+65.20.174.49,12,4,2026-07-10T16:10:06.883007Z,2026-08-01T05:37:04.081228Z,,,,,False,False,False,,0,0,0
+65.20.175.6,12,4,2026-08-14T21:49:57.649570Z,2026-08-19T23:02:59.359415Z,,,,,False,False,False,,0,0,0
+65.20.187.47,12,4,2026-07-09T04:29:09.516615Z,2026-07-25T17:10:24.122320Z,,,,,False,False,False,,0,0,0
+65.20.189.52,12,4,2026-08-23T01:27:07.524657Z,2026-12-07T07:09:26.891966Z,,,,,False,False,False,,0,0,0
+65.20.237.119,12,4,2026-08-02T20:37:06.462204Z,2026-08-07T20:20:21.943189Z,,,,,False,False,False,,0,0,0
+65.20.250.180,12,4,2026-07-15T19:45:36.503273Z,2026-07-23T06:30:29.289401Z,,,,,False,False,False,,0,0,0
+65.20.251.170,12,4,2026-07-31T18:32:12.134781Z,2026-08-03T13:53:28.996849Z,,,,,False,False,False,,0,0,0
+65.109.217.133,12,4,2026-11-13T08:42:19.760910Z,2026-11-13T08:42:28.322026Z,,,,,False,False,False,static.133.217.109.65.clients.your-server.de,0,0,0
+65.181.79.60,12,4,2026-07-23T13:23:52.530378Z,2026-08-19T09:13:25.026994Z,,,,,False,False,False,65-181-79-060.static.imsbiz.com,0,0,0
+66.116.253.148,12,4,2026-11-25T16:40:44.520604Z,2026-12-03T03:20:29.179924Z,,,,,False,False,False,mylittlesole.info,0,0,0
+66.175.138.122,12,4,2026-08-23T11:31:57.928261Z,2026-08-27T13:00:00.011915Z,,,,,False,False,False,tni-ftc-122.telapex.com,0,0,0
+67.85.146.216,12,4,2026-07-17T11:03:21.908483Z,2026-08-07T14:59:11.040670Z,,,,,False,False,False,ool-435592d8.dyn.optonline.net,0,0,0
+67.215.249.166,12,4,2026-11-04T07:30:53.210143Z,2026-11-04T07:30:58.618767Z,,,,,False,False,False,lkywhjfvouws.nexusmods.com,0,0,0
+69.5.7.218,12,4,2026-10-07T13:21:47.910325Z,2026-10-07T13:23:11.160494Z,,,,,False,False,False,,0,0,0
+69.5.21.13,12,4,2026-08-14T16:56:25.556256Z,2026-09-20T00:19:38.935095Z,,,,,False,False,False,,0,0,0
+69.5.21.196,12,4,2026-10-06T22:45:59.063429Z,2026-12-12T00:23:00.856879Z,,,,,False,False,False,,0,0,0
+69.126.144.30,12,4,2026-07-14T03:23:25.147924Z,2026-07-26T07:29:01.014564Z,,,,,False,False,False,ool-457e901e.dyn.optonline.net,0,0,0
+69.160.41.163,12,4,2026-11-05T15:36:52.855278Z,2026-11-05T15:37:01.551399Z,,,,,False,False,False,,0,0,0
+69.181.53.193,12,4,2026-11-25T19:14:58.657045Z,2026-12-03T04:04:08.387800Z,,,,,False,False,False,c-69-181-53-193.hsd1.ca.comcast.net,0,0,0
+71.202.84.186,12,4,2026-11-12T23:00:54.535735Z,2026-11-17T16:38:38.741247Z,,,,,False,False,False,c-71-202-84-186.hsd1.ca.comcast.net,0,0,0
+71.236.99.31,12,4,2026-08-22T16:33:58.801341Z,2026-10-07T06:50:03.175834Z,,,,,False,False,False,,0,0,0
+72.225.141.225,12,4,2026-11-13T12:03:52.701397Z,2026-12-07T00:23:04.203845Z,,,,,False,False,False,syn-072-225-141-225.res.spectrum.com,0,0,0
+73.183.115.109,12,4,2026-08-28T09:32:38.987634Z,2026-10-05T06:03:12.376489Z,,,,,False,False,False,c-73-183-115-109.hsd1.pa.comcast.net,0,0,0
+74.162.64.94,12,4,2026-07-14T17:19:30.318568Z,2026-07-15T01:50:21.742137Z,,,,,False,False,False,,0,0,0
+74.196.184.15,12,4,2026-11-24T00:40:01.813651Z,2026-12-07T06:38:19.507385Z,,,,,False,False,False,,0,0,0
+74.209.100.246,12,4,2026-11-23T21:59:53.286039Z,2026-11-24T02:40:05.691618Z,,,,,False,False,False,74-209-100-246.truvista.net,0,0,0
 74.244.222.105,12,4,2026-11-18T12:36:16.538442Z,2026-11-19T00:01:29.794720Z,AS14593 Space Exploration Technologies Corporation,SPACEX-STARLINK,BR,SpaceX Starlink,False,False,False,customer.frtabra1.isp.starlink.com,0,0,0
 75.80.65.214,12,4,2026-07-12T17:20:56.660059Z,2026-08-18T21:32:26.852434Z,AS20001 Charter Communications Inc,TWC-20001-PACWEST,US,"Road Runner, VoIP Residential",False,False,False,syn-075-080-065-214.biz.spectrum.com,0,0,0
 76.127.61.251,12,4,2026-11-19T10:58:51.194364Z,2026-11-19T10:58:57.031032Z,"AS7922 Comcast Cable Communications, LLC",COMCAST-7922,US,"Comcast Cable Communications, Inc.",False,False,False,c-76-127-61-251.hsd1.nm.comcast.net,0,0,0
@@ -3104,7 +3104,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 116.99.169.12,12,4,2026-12-06T02:41:51.508734Z,2026-12-06T02:42:03.604590Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 116.99.172.41,12,4,2026-08-13T23:53:35.251535Z,2026-08-13T23:54:18.285627Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 116.99.174.201,12,4,2026-11-07T09:52:02.739529Z,2026-11-07T09:52:21.559094Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-116.99.174.232,12,4,2026-07-17T14:22:53.474192Z,2026-07-17T14:23:24.750473Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+116.99.174.232,12,4,2026-07-17T14:22:53.474192Z,2026-07-17T14:23:24.750473Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 116.110.2.63,12,4,2026-07-21T06:32:17.762739Z,2026-07-21T06:34:51.891513Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,,0,0,0
 116.110.6.148,12,4,2026-07-08T03:28:19.660712Z,2026-07-08T03:31:51.796750Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,,0,0,0
 116.110.7.93,12,4,2026-07-20T12:32:30.729991Z,2026-07-20T12:32:41.936188Z,AS24086 Viettel Corporation,VIETTEL-AS-VN,VN,VIETTEL,False,False,False,,0,0,0
@@ -3242,16 +3242,16 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 171.6.121.65,12,4,2026-11-05T13:57:34.746707Z,2026-11-05T13:57:44.690226Z,AS45758 Advanced Wireless Network Company Limited,AWN-CO-LTD-AS-AP,TH,Jasmine International Public Company Limited,False,False,False,mx-ll-171.6.121-65.dynamic.3bb.co.th,0,0,0
 171.76.110.135,12,4,2026-12-15T12:15:20.932019Z,2026-12-15T12:15:59.012689Z,"AS24560 Bharti Airtel Ltd., Telemedia Services",AIRTELBROADBAND-AS-AP,IN,Bharti Airtel Limited,False,False,False,abts-kk-dynamic-135.110.76.171.airtelbroadband.in,0,0,0
 171.231.178.234,12,4,2026-10-09T08:53:09.742293Z,2026-10-09T08:53:42.363510Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.231.179.179,12,4,2026-09-30T16:34:58.139618Z,2026-09-30T16:35:13.944301Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-171.231.181.120,12,4,2026-10-15T16:06:31.648647Z,2026-10-15T16:06:41.495851Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.179.179,12,4,2026-09-30T16:34:58.139618Z,2026-09-30T16:35:13.944301Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
+171.231.181.120,12,4,2026-10-15T16:06:31.648647Z,2026-10-15T16:06:41.495851Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.231.187.139,12,4,2026-12-21T13:08:58.908550Z,2026-12-21T13:09:07.035776Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.189.154,12,4,2026-08-16T05:59:54.767553Z,2026-08-16T06:03:05.436605Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.194.18,12,4,2026-12-02T18:18:28.868695Z,2026-12-02T18:18:52.165914Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-171.231.194.170,12,4,2026-10-09T17:52:48.832638Z,2026-10-09T17:53:10.982047Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.231.194.170,12,4,2026-10-09T17:52:48.832638Z,2026-10-09T17:53:10.982047Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.231.195.14,12,4,2026-11-12T07:38:09.226743Z,2026-11-12T07:38:30.002193Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.195.149,12,4,2026-10-28T04:18:40.503877Z,2026-10-28T04:18:49.838570Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.243.149.187,12,4,2026-11-07T01:04:44.442439Z,2026-11-07T01:05:00.682276Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
-171.243.149.238,12,4,2026-09-30T07:02:12.017370Z,2026-09-30T07:02:33.376102Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
+171.243.149.238,12,4,2026-09-30T07:02:12.017370Z,2026-09-30T07:02:33.376102Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
 171.243.150.47,12,4,2026-10-25T06:49:54.132722Z,2026-10-25T06:50:07.822250Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.244.57.110,12,4,2026-12-22T19:48:51.786582Z,2026-12-23T12:45:43.545307Z,AS38731 Vietel - CHT Compamy Ltd,VTDC-AS-VN,VN,Viettel Corporation,False,False,False,,0,0,0
 172.56.105.143,12,4,2026-11-27T23:19:59.105738Z,2026-12-03T00:07:36.539722Z,"AS21928 T-Mobile USA, Inc.",T-MOBILE-AS21928,US,"T-Mobile USA, Inc.",False,False,True,,0,0,0
@@ -3306,7 +3306,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 181.212.174.164,12,4,2026-07-13T09:34:00.732172Z,2026-08-05T14:19:53.206150Z,AS16629 CTC. CORP S.A. (TELEFONICA EMPRESAS),CTC. CORP S.A. (TELEFONICA EMPRESAS),CL,Telefonica Empresas Chile SA,False,False,False,181-212-174-164.baf.movistar.cl,0,0,0
 181.234.5.58,12,4,2026-11-29T21:46:25.743705Z,2026-11-29T21:46:59.403726Z,AS3816 COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,CO,Colombia Telecomunicaciones S.a. ESP BIC,False,False,False,,0,0,0
 182.31.212.167,12,4,2026-08-27T13:09:07.306437Z,2026-11-17T16:15:17.154676Z,AS9694 Seokyung Cable Television Co.. Ltd.,SEOKYUNG-CATV-AS-KR,KR,Seokyung Cable Television Co.. Ltd,False,False,False,,0,0,0
-182.52.72.164,12,4,2026-08-18T06:22:47.412841Z,2026-08-24T07:06:19.783534Z,AS23969 TOT Public Company Limited,TOT-NET,TH,TOT Public Company Limited,False,False,False,,0,0,0
+182.52.72.164,12,4,2026-08-18T06:22:47.412841Z,2026-08-24T07:06:19.783534Z,AS23969 TOT Public Company Limited,TOT-NET,TH,TOT Public Company Limited,False,False,False,node-eck.pool-182-52.dynamic.nt-isp.net,0,0,0
 182.66.211.2,12,4,2026-11-23T17:22:50.957948Z,2026-12-07T00:12:33.870595Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,False,abts-north-dynamic-2.211.66.182.airtelbroadband.in,0,0,0
 182.73.176.186,12,4,2026-11-24T18:27:47.209382Z,2026-12-14T13:12:50.887736Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Ltd,False,False,True,,0,0,0
 182.76.107.16,12,4,2026-11-23T20:38:56.335033Z,2026-12-07T05:03:00.382459Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Ltd,False,False,True,nsg-static-16.107.76.182-airtel.com,0,0,0
