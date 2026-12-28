@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T21:00:07Z",
+ "generated": "2026-12-28T21:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3526,
+ "count": 3527,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -8729,7 +8729,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21635,7 +21635,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31985,7 +31985,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34037,7 +34037,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -49523,6 +49523,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "37.235.23.132",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-24T12:44:17.448773Z",
+   "last_seen": "2026-12-28T21:09:28.235420Z",
+   "asn": "AS206065 Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS",
+   "as_name": "FDI",
+   "country": "IR",
+   "org": "Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "37.255.211.238",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -57995,7 +58013,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
