@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:45:06Z",
+ "generated": "2026-12-28T00:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3518,
@@ -6629,24 +6629,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "192.42.116.107",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-07-14T20:59:56.028794Z",
-   "last_seen": "2026-12-27T21:18:53.268083Z",
-   "asn": "AS215125 Church of Cyberology",
-   "as_name": "Cyberology-AS",
-   "country": "NL",
-   "org": "TOR Exit and More",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 8,
-   "download_url_count": 0
-  },
-  {
    "ip": "196.188.93.169",
    "reputation_score": 30,
    "honeypot_attempts": 22,
@@ -8729,7 +8711,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -16992,7 +16974,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "50-6-200-124.unifiedlayer.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18000,7 +17982,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18180,7 +18162,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19044,7 +19026,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "happynider.online",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19620,7 +19602,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "50-6-205-197.unifiedlayer.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21581,7 +21563,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -23153,24 +23135,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "67.60.36.204",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-27T05:35:09.464675Z",
-   "last_seen": "2026-12-27T17:03:50.088691Z",
-   "asn": "AS11492 CABLE ONE, INC.",
-   "as_name": "CABLEONE",
-   "country": "US",
-   "org": "Sparklight",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "67-60-36-204.cpe.sparklight.net",
-   "creds_tried_count": 2,
-   "command_count": 18,
-   "download_url_count": 0
-  },
-  {
    "ip": "91.92.199.36",
    "reputation_score": 22,
    "honeypot_attempts": 6,
@@ -23222,24 +23186,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "103.26.136.3",
-   "reputation_score": 22,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-24T09:00:39.881305Z",
-   "last_seen": "2026-12-27T06:13:46.334143Z",
-   "asn": "AS58946 GRAMEEN COMMUNICATIONS",
-   "as_name": "GRAMEEN1-AS-AP",
-   "country": "BD",
-   "org": "Grameen Communications",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 9,
    "download_url_count": 0
   },
   {
@@ -25074,7 +25020,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "server37463.maxko-hosting.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -25408,6 +25354,24 @@
    "honeypot_attempts": 4,
    "first_seen": "2026-08-05T21:03:04.578999Z",
    "last_seen": "2026-08-22T19:42:24.148986Z",
+   "asn": "AS215125 Church of Cyberology",
+   "as_name": "Cyberology-AS",
+   "country": "NL",
+   "org": "TOR Exit and More",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "192.42.116.107",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-07-14T20:59:56.028794Z",
+   "last_seen": "2026-12-27T21:18:53.268083Z",
    "asn": "AS215125 Church of Cyberology",
    "as_name": "Cyberology-AS",
    "country": "NL",
@@ -31949,7 +31913,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "membership.ternet.or.tz",
+   "rdns": "portal.ternet.or.tz",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33335,7 +33299,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34001,7 +33965,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -46134,7 +46098,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47880,7 +47844,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -51593,6 +51557,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "67.60.36.204",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-27T05:35:09.464675Z",
+   "last_seen": "2026-12-27T17:03:50.088691Z",
+   "asn": "AS11492 CABLE ONE, INC.",
+   "as_name": "CABLEONE",
+   "country": "US",
+   "org": "Sparklight",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "67-60-36-204.cpe.sparklight.net",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "67.85.146.216",
    "reputation_score": 12,
    "honeypot_attempts": 4,
@@ -53798,6 +53780,24 @@
    "as_name": "WINROCK-NG",
    "country": "NG",
    "org": "Winrock Nigeria Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "103.26.136.3",
+   "reputation_score": 12,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-24T09:00:39.881305Z",
+   "last_seen": "2026-12-27T06:13:46.334143Z",
+   "asn": "AS58946 GRAMEEN COMMUNICATIONS",
+   "as_name": "GRAMEEN1-AS-AP",
+   "country": "BD",
+   "org": "Grameen Communications",
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
@@ -57869,7 +57869,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -58284,7 +58284,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
