@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:00:07Z",
+ "generated": "2026-12-29T00:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3528,
@@ -6626,24 +6626,6 @@
    "rdns": "cloud.verilink.com.tr",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "192.42.116.48",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-12-25T08:36:53.380192Z",
-   "last_seen": "2026-12-28T04:38:25.187588Z",
-   "asn": "AS215125 Church of Cyberology",
-   "as_name": "Cyberology-AS",
-   "country": "NL",
-   "org": "TOR Exit and More",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 8,
    "download_url_count": 0
   },
   {
@@ -17100,7 +17082,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "vps-1a86c392.vps.ovh.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18020,24 +18002,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "125.16.27.190",
-   "reputation_score": 25,
-   "honeypot_attempts": 7,
-   "first_seen": "2026-07-26T16:18:39.097829Z",
-   "last_seen": "2026-12-28T19:04:19.077708Z",
-   "asn": "AS9498 BHARTI Airtel Ltd.",
-   "as_name": "BBIL-AP",
-   "country": "IN",
-   "org": "Bharti Airtel Limited",
-   "is_hosting": false,
-   "is_proxy": false,
-   "is_mobile": true,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 4,
    "download_url_count": 0
   },
   {
@@ -19296,7 +19260,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -25331,6 +25295,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "192.42.116.48",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-25T08:36:53.380192Z",
+   "last_seen": "2026-12-28T04:38:25.187588Z",
+   "asn": "AS215125 Church of Cyberology",
+   "as_name": "Cyberology-AS",
+   "country": "NL",
+   "org": "TOR Exit and More",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "192.42.116.62",
    "reputation_score": 20,
    "honeypot_attempts": 4,
@@ -29987,6 +29969,24 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "125.16.27.190",
+   "reputation_score": 15,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-07-26T16:18:39.097829Z",
+   "last_seen": "2026-12-28T19:04:19.077708Z",
+   "asn": "AS9498 BHARTI Airtel Ltd.",
+   "as_name": "BBIL-AP",
+   "country": "IN",
+   "org": "Bharti Airtel Limited",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": true,
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
@@ -36269,7 +36269,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -45288,7 +45288,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "65-254-93-90.syd02.dsuser.network",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -45342,7 +45342,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "syn-076-081-071-226.biz.spectrum.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -46188,7 +46188,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "114-34-130-221.hinet-ip.hinet.net",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47736,7 +47736,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "191-210-70-23.user.vivozap.com.br",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -49554,7 +49554,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58031,7 +58031,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -61146,7 +61146,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
