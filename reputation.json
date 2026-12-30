@@ -1,27 +1,9 @@
 {
- "generated": "2026-12-30T00:15:07Z",
+ "generated": "2026-12-30T00:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3537,
  "records": [
-  {
-   "ip": "77.239.124.153",
-   "reputation_score": 52,
-   "honeypot_attempts": 30,
-   "first_seen": "2026-12-29T22:24:00.510857Z",
-   "last_seen": "2026-12-29T23:26:58.083407Z",
-   "asn": "AS198364 BANATSYNC SRL",
-   "as_name": "BANATSYNC-SRL",
-   "country": "FR",
-   "org": "RocketCloud",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 30,
-   "command_count": 30,
-   "download_url_count": 0
-  },
   {
    "ip": "2.57.121.25",
    "reputation_score": 50,
@@ -928,6 +910,24 @@
    "honeypot_attempts": 26,
    "first_seen": "2026-10-28T01:08:58.224871Z",
    "last_seen": "2026-10-28T02:12:04.908851Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "77.239.124.153",
+   "reputation_score": 42,
+   "honeypot_attempts": 30,
+   "first_seen": "2026-12-29T22:24:00.510857Z",
+   "last_seen": "2026-12-29T23:26:58.083407Z",
    "asn": "AS198364 BANATSYNC SRL",
    "as_name": "BANATSYNC-SRL",
    "country": "FR",
@@ -6647,24 +6647,6 @@
    "download_url_count": 0
   },
   {
-   "ip": "192.42.116.43",
-   "reputation_score": 30,
-   "honeypot_attempts": 4,
-   "first_seen": "2026-09-22T21:28:29.345310Z",
-   "last_seen": "2026-12-29T12:07:55.536146Z",
-   "asn": "AS215125 Church of Cyberology",
-   "as_name": "Cyberology-AS",
-   "country": "NL",
-   "org": "TOR Exit and More",
-   "is_hosting": false,
-   "is_proxy": true,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 8,
-   "download_url_count": 0
-  },
-  {
    "ip": "196.188.93.169",
    "reputation_score": 30,
    "honeypot_attempts": 22,
@@ -8747,7 +8729,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -18162,7 +18144,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18270,7 +18252,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18378,7 +18360,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "prod-mail-ppoint1.akamai.com",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19350,7 +19332,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -19494,7 +19476,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -20826,7 +20808,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21743,7 +21725,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -25434,6 +25416,24 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "146-37-60-190.ufinet.com.co",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "192.42.116.43",
+   "reputation_score": 20,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-09-22T21:28:29.345310Z",
+   "last_seen": "2026-12-29T12:07:55.536146Z",
+   "asn": "AS215125 Church of Cyberology",
+   "as_name": "Cyberology-AS",
+   "country": "NL",
+   "org": "TOR Exit and More",
+   "is_hosting": false,
+   "is_proxy": true,
+   "is_mobile": false,
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31337,7 +31337,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33515,7 +33515,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34181,7 +34181,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36413,7 +36413,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44784,7 +44784,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
