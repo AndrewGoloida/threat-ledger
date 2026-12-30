@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T06:15:07Z",
+ "generated": "2026-12-30T06:30:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3537,
+ "count": 3538,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -19643,6 +19643,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "45.194.92.21",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-30T05:20:48.058788Z",
+   "last_seen": "2026-12-30T06:27:01.736816Z",
+   "asn": "AS215925 VPSVAULT.HOST LTD",
+   "as_name": "VPSVAULTHOST",
+   "country": "CA",
+   "org": "East Coast Host",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 4,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "45.225.135.30",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21725,7 +21743,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33515,7 +33533,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "dns.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34181,7 +34199,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36413,7 +36431,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
