@@ -319,7 +319,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 178.128.183.16,32,4,2026-08-15T03:29:37.477686Z,2026-10-21T23:14:01.575559Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,US,Digitalocean,True,True,False,,0,0,0
 179.43.153.10,32,4,2026-10-13T01:29:31.912644Z,2026-10-13T01:33:53.014055Z,AS51852 Private Layer INC,PLI-AS,CH,Private Layer Inc,True,True,False,hostedby.privatelayer.com,0,0,0
 185.220.101.102,32,4,2026-06-29T06:18:45.859165Z,2026-07-01T02:39:29.721705Z,AS60729 Stiftung Erneuerbare Freiheit,TORSERVERS-NET,DE,Digitalcourage e.V,True,True,False,tor-exit-102.digitalcourage.de,0,0,0
-192.42.116.14,32,4,2026-07-09T19:48:02.341378Z,2026-12-30T21:27:33.892276Z,AS215125 Church of Cyberology,Cyberology-AS,NL,TOR Exit and More,True,True,False,this-is-a-tor-exit-node-hviv114.hviv.nl,0,2,0
+192.42.116.14,32,4,2026-07-09T19:48:02.341378Z,2026-12-30T21:27:33.892276Z,AS215125 Church of Cyberology,Cyberology-AS,NL,TOR Exit and More,True,True,False,this-is-a-tor-exit-node-hviv114.hviv.nl,0,0,0
 192.42.116.15,32,4,2026-06-28T22:26:45.951977Z,2026-09-20T21:38:28.752743Z,AS215125 Church of Cyberology,Cyberology-AS,NL,TOR Exit and More,True,True,False,this-is-a-tor-exit-node-hviv115.hviv.nl,0,0,0
 192.42.116.16,32,4,2026-06-30T20:47:49.024375Z,2026-07-16T20:33:44.883857Z,AS215125 Church of Cyberology,Cyberology-AS,NL,TOR Exit and More,True,True,False,tor-exit.hartvoorinternetvrijheid.nl,0,0,0
 192.42.116.19,32,4,2026-07-22T20:16:25.760020Z,2026-07-31T18:48:32.495195Z,AS215125 Church of Cyberology,Cyberology-AS,NL,TOR Exit and More,True,True,False,this-is-a-tor-exit-node-hviv119.hviv.nl,0,0,0
@@ -484,7 +484,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 172.190.51.254,27,7,2026-08-03T07:46:59.889786Z,2026-11-21T03:09:49.867437Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,US,Microsoft Azure Cloud (eastus),True,False,False,,0,0,0
 178.62.113.179,27,7,2026-09-01T22:43:18.312286Z,2026-09-01T22:59:32.104998Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,Digital Ocean,True,False,False,,0,0,0
 180.76.104.208,27,7,2026-07-07T22:10:29.273382Z,2026-07-28T06:48:14.154835Z,"AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",Baidu,CN,"Beijing Baidu Netcom Science and Technology Co., Ltd.",True,False,False,,0,0,0
-180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,,0,0,0
+180.180.242.201,27,7,2026-10-23T23:43:06.190935Z,2026-11-17T22:56:25.401528Z,AS134166 Internet Data Center Service,TOT-IDC-AS-AP,TH,TOT Public Company Limited,True,False,False,node-1byh.pool-180-180.dynamic.nt-isp.net,0,0,0
 206.189.26.120,27,7,2026-10-16T22:19:46.010575Z,2026-10-16T22:35:41.018532Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,GB,"DigitalOcean, LLC",True,False,False,,0,0,0
 206.189.134.210,27,7,2026-07-19T20:43:38.776730Z,2026-07-19T21:01:54.602552Z,"AS14061 DigitalOcean, LLC",DIGITALOCEAN-ASN,IN,"DigitalOcean, LLC",True,False,False,,0,0,0
 2.26.7.133,26,6,2026-07-30T02:09:19.446201Z,2026-08-06T07:38:11.809188Z,AS215439 PLAY2GO INTERNATIONAL LIMITED,PLAY2GO-NET,SE,Play2go Customers Network,True,False,False,,0,0,0
@@ -1091,9 +1091,9 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 45.153.34.151,24,4,2026-06-28T08:06:14.090620Z,2026-07-03T18:55:05.598156Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 45.153.34.235,24,4,2026-07-09T05:16:38.518739Z,2026-08-04T03:09:44.279227Z,AS197170 TechTies Inc.,TECHTIES-AS,NL,TechTies Inc,True,False,False,,0,0,0
 45.178.227.0,24,16,2026-07-09T19:54:51.464534Z,2026-07-27T17:41:47.278591Z,AS269054 GIGA REDE INTERNET LTDA,GIGA REDE INTERNET LTDA,BR,Giga Rede Internet Ltda,False,False,False,,0,0,0
-45.194.92.21,24,4,2026-12-30T05:20:48.058788Z,2026-12-30T06:27:01.736816Z,AS215925 VPSVAULT.HOST LTD,VPSVAULTHOST,CA,East Coast Host,True,False,False,,0,4,0
+45.194.92.21,24,4,2026-12-30T05:20:48.058788Z,2026-12-30T06:27:01.736816Z,AS215925 VPSVAULT.HOST LTD,VPSVAULTHOST,CA,East Coast Host,True,False,False,,0,0,0
 45.225.135.30,24,4,2026-06-28T09:41:05.886927Z,2026-07-02T08:30:01.052545Z,AS64107 RACK SPHERE HOSTING S.A.,RACK SPHERE HOSTING S.A.,NL,Rack Sphere Hosting S.A,True,False,False,,0,0,0
-46.8.224.240,24,4,2026-12-18T16:26:17.048226Z,2026-12-30T11:30:57.451180Z,AS56971 AS56971 Cloud,AS56971,FR,CGI GLOBAL LIMITED,True,False,False,,0,2,0
+46.8.224.240,24,4,2026-12-18T16:26:17.048226Z,2026-12-30T11:30:57.451180Z,AS56971 AS56971 Cloud,AS56971,FR,CGI GLOBAL LIMITED,True,False,False,,0,0,0
 50.6.193.166,24,4,2026-11-02T11:24:41.047748Z,2026-12-07T13:36:16.875521Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,True,False,False,50-6-193-166.unifiedlayer.com,0,0,0
 50.6.195.83,24,4,2026-10-27T06:38:15.701653Z,2026-12-12T22:29:11.722542Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,True,False,False,50-6-195-83.unifiedlayer.com,0,0,0
 50.6.204.157,24,4,2026-11-28T06:52:32.388283Z,2026-12-03T03:21:02.469899Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,True,False,False,50-6-204-157.unifiedlayer.com,0,0,0
@@ -1136,7 +1136,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 94.125.103.130,24,4,2026-12-17T23:28:37.344707Z,2026-12-19T22:58:45.037453Z,AS198550 NODE HOST LIMITED,nodehost-as,NL,Intezio Worldwide Limited,True,False,False,,0,0,0
 94.136.191.1,24,4,2026-07-14T01:31:55.533881Z,2026-07-14T04:32:15.630665Z,AS141995 Contabo Asia Private Limited,CAPL-AS-AP,IN,Contabo GmbH,True,False,False,vmi3717330.contaboserver.net,0,0,0
 94.154.43.234,24,4,2026-09-14T14:37:27.287117Z,2026-09-14T21:28:43.921434Z,AS219502 Storm Industries LLC,STORMCLOUD-AS,NL,FOP Danik Vyacheslav Evgenievich,True,False,False,incline.brightleafrv.com,0,0,0
-94.184.17.126,24,4,2026-12-29T17:49:37.244738Z,2026-12-30T14:59:41.690413Z,AS205536 Tejarat Electronic Nojhan Pardazesh LLC,TENP,IR,Tejarat electronic nojhan pardazesh,True,False,False,,0,2,0
+94.184.17.126,24,4,2026-12-29T17:49:37.244738Z,2026-12-30T14:59:41.690413Z,AS205536 Tejarat Electronic Nojhan Pardazesh LLC,TENP,IR,Tejarat electronic nojhan pardazesh,True,False,False,,0,0,0
 98.70.38.67,24,4,2026-07-13T23:21:10.608498Z,2026-07-14T07:57:01.082245Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,IN,Microsoft Azure Cloud (centralindia),True,False,False,,0,0,0
 98.70.45.38,24,4,2026-07-14T03:48:27.366026Z,2026-07-15T16:19:57.822560Z,AS8075 Microsoft Corporation,MICROSOFT-CORP-MSN-AS-BLOCK,IN,Microsoft Azure Cloud (centralindia),True,False,False,,0,0,0
 101.43.175.238,24,4,2026-09-15T05:30:43.920632Z,2026-12-07T06:12:01.579147Z,AS45090 Shenzhen Tencent Computer Systems Company Limited,TENCENT-NET-AP,CN,"Tencent Cloud Computing (Beijing) Co., Ltd",True,False,False,,0,0,0
@@ -1294,7 +1294,6 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 124.239.169.52,23,7,2026-07-16T13:30:55.157118Z,2026-07-30T03:27:59.813728Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet HE,False,True,False,,0,0,0
 154.90.70.254,23,7,2026-07-06T16:42:49.882535Z,2026-07-12T03:03:30.768316Z,AS47764 LLC VK,VK-AS,RU,Indigo Technology Pte. Ltd.,False,True,False,,0,0,0
 179.181.133.153,23,15,2026-07-09T00:05:17.392829Z,2026-07-28T08:41:32.367110Z,AS18881 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,BR,Global Village Telecom,False,False,False,,0,0,0
-14.103.50.32,22,4,2026-12-04T03:33:52.739073Z,2026-12-30T06:36:01.089396Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,"Beijing Bitone United Networks Technology Service Co., Ltd.",False,False,False,,1,1,0
 41.204.63.118,22,6,2026-08-05T13:00:53.354872Z,2026-10-12T03:18:30.310682Z,AS29614 Ghana Telecommunications Company Limited,GHANATEL-AS,GH,Ghanatel,False,True,False,,0,0,0
 58.17.128.7,22,6,2026-07-18T10:31:44.994170Z,2026-07-29T19:03:50.332275Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Chongqing Province Network,False,True,False,,0,0,0
 59.36.75.227,22,6,2026-09-19T10:43:05.916829Z,2026-11-26T23:43:12.401529Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet GD,False,True,False,,0,0,0
@@ -1403,7 +1402,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 125.72.150.250,20,4,2026-07-12T18:38:16.062111Z,2026-07-26T13:39:06.501178Z,AS140061 Qinghai Telecom,CHINANET-Qinghai-AS-AP,CN,Chinanet QH,False,True,False,,0,0,0
 125.91.33.72,20,4,2026-09-29T09:32:14.130985Z,2026-12-12T05:56:53.135651Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,China Telecom,False,True,False,,0,0,0
 150.40.102.57,20,4,2026-12-24T12:23:16.124176Z,2026-12-27T20:50:56.142859Z,AS211619 MAXKO d.o.o.,MAXKO,DE,MAXKO d.o.o,False,True,False,server37463.maxko-hosting.net,0,0,0
-150.138.115.76,20,4,2026-09-23T11:35:00.126456Z,2026-12-30T19:07:33.983292Z,AS58541 CHINATELECOM SHANDONG QINGDAO IDC,CHINATELECOM-SHANDONG-QINGDAO-IDC,CN,Chinanet SD,False,True,False,,0,2,0
+150.138.115.76,20,4,2026-09-23T11:35:00.126456Z,2026-12-30T19:07:33.983292Z,AS58541 CHINATELECOM SHANDONG QINGDAO IDC,CHINATELECOM-SHANDONG-QINGDAO-IDC,CN,Chinanet SD,False,True,False,,0,0,0
 158.51.96.38,20,4,2026-08-22T16:29:31.201887Z,2026-10-20T04:37:54.820605Z,AS397270 NetInformatik Inc.,NETINF-TRANSIT-AS,US,NetInformatik Inc,False,True,False,unknown.ip-xfer.net,0,0,0
 164.70.84.149,20,4,2026-07-13T22:51:43.103336Z,2026-07-15T00:35:43.318242Z,"AS2514 NTT PC Communications, Inc.","NTT PC Communications, Inc.",JP,"NTTPC Communications, Inc",False,True,False,164-70-84-149.indigo.static.arena.ne.jp,0,0,0
 176.120.22.61,20,4,2026-11-08T12:02:56.148985Z,2026-11-09T01:43:20.953057Z,AS198953 Proton66 OOO,proton66,RU,Proton66 OOO,False,True,False,,0,0,0
@@ -1570,7 +1569,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 139.5.19.235,16,8,2026-07-13T18:23:02.958377Z,2026-07-14T16:22:16.118990Z,AS133676 Precious netcom pvt ltd,PNPL-AS,IN,Precious netcom pvt ltd,False,False,False,,0,0,0
 141.11.21.65,16,8,2026-07-14T20:28:10.918061Z,2026-07-15T13:43:59.735972Z,AS16276 OVH SAS,OVH,NL,OVH SAS,False,False,False,,0,0,0
 150.140.180.231,16,8,2026-07-13T19:04:39.190357Z,2026-07-14T06:03:34.689204Z,AS5408 National Infrastructures for Research and Technology S.A.,GR-NET,GR,University of Patras,False,False,False,,0,0,0
-171.231.195.215,16,8,2026-07-09T13:32:25.107266Z,2026-07-09T13:38:03.577141Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
+171.231.195.215,16,8,2026-07-09T13:32:25.107266Z,2026-07-09T13:38:03.577141Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 175.139.244.181,16,8,2026-07-14T18:18:18.920982Z,2026-07-27T10:42:30.886373Z,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,TTSSB-MY,MY,Adsl Streamyx,False,False,False,,0,0,0
 177.45.72.14,16,8,2026-11-02T02:12:47.399153Z,2026-11-06T07:54:13.610278Z,AS19182 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,BR,TELEF�NICA BRASIL S.A,False,False,False,177-45-72-14.user.ajato.com.br,0,0,0
 178.178.194.151,16,8,2026-07-10T09:52:55.888706Z,2026-07-29T09:14:37.328197Z,AS25159 PJSC MegaFon,SONICDUO-AS,RU,MegaFon,False,False,True,,0,0,0
@@ -2027,7 +2026,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 103.213.238.91,14,6,2026-09-04T23:40:27.290679Z,2026-09-21T18:44:04.207495Z,AS135310 Inspire Broadband,INSPIREBROADBAND-AS-AP,BD,Inspire Broadband,False,False,False,103-213-238-91.inspirebroadband.net,0,0,0
 103.216.145.2,14,6,2026-08-24T14:42:32.334549Z,2026-10-16T20:32:23.166504Z,AS135175 Facts Online Pvt Ltd,FACTS-AS-IN,IN,Facts Online Pvt Ltd,False,False,False,triocorporation.in,0,0,0
 103.234.243.190,14,6,2026-07-14T05:01:26.601348Z,2026-07-15T07:35:57.200182Z,AS55352 Microscan Internet Limited,FIVENET-IN,IN,FiveNetwork Solutions India Pvt Ltd,False,False,False,190.243.234.103.mipl.com,0,0,0
-103.241.43.193,14,6,2026-09-27T11:13:16.189044Z,2026-10-02T00:37:16.089322Z,AS135983 Tino Group Joint Stock Company,TINO-AS-VN,VN,MMO Viet NAM Software Company Limited,False,False,False,infoczof-4961-41965.tino,0,0,0
+103.241.43.193,14,6,2026-09-27T11:13:16.189044Z,2026-10-02T00:37:16.089322Z,AS135983 Tino Group Joint Stock Company,TINO-AS-VN,VN,MMO Viet NAM Software Company Limited,False,False,False,hoangmin1-35045-40151.tino,0,0,0
 103.248.120.6,14,6,2026-09-29T02:06:37.018333Z,2026-10-26T12:49:46.805719Z,AS133676 Precious netcom pvt ltd,PNPL-AS,IN,Shivansh Infotech pvt Ltd,False,False,False,,0,0,0
 103.251.143.14,14,6,2026-07-08T16:24:40.057809Z,2026-07-28T00:58:16.358658Z,AS134375 Fusionnet Web Services Limited,FWSPL-AS-AP,IN,FusionNet,False,False,False,,0,0,0
 106.37.72.234,14,6,2026-10-04T17:21:55.982976Z,2026-10-27T06:40:59.881504Z,"AS23724 IDC, China Telecommunications Corporation",CHINANET-IDC-BJ-AP,CN,Chinanet BJ,False,False,False,,0,0,0
@@ -2577,7 +2576,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 112.27.129.78,13,5,2026-07-14T14:04:23.981436Z,2026-07-23T09:55:53.076328Z,"AS9808 China Mobile Communications Group Co., Ltd.",CHINAMOBILE-CN,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 112.28.73.142,13,5,2026-07-15T01:00:34.794025Z,2026-07-27T12:05:21.516990Z,"AS9808 China Mobile Communications Group Co., Ltd.",CHINAMOBILE-CN,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
 112.30.68.155,13,5,2026-08-21T20:04:05.001309Z,2026-09-13T09:22:26.473806Z,"AS9808 China Mobile Communications Group Co., Ltd.",CHINAMOBILE-CN,CN,"China Mobile Communications Group Co., Ltd",False,False,True,,0,0,0
-113.161.149.20,13,5,2026-11-26T17:34:15.881005Z,2026-12-30T10:01:51.554063Z,AS45899 VNPT Corp,VNPT-AS-VN,VN,Vietnam Posts and Telecommunications Group,False,False,False,static.vnpt.vn,0,2,0
+113.161.149.20,13,5,2026-11-26T17:34:15.881005Z,2026-12-30T10:01:51.554063Z,AS45899 VNPT Corp,VNPT-AS-VN,VN,Vietnam Posts and Telecommunications Group,False,False,False,static.vnpt.vn,0,0,0
 113.177.27.200,13,5,2026-10-27T12:27:18.599294Z,2026-11-28T18:50:10.346392Z,AS45899 VNPT Corp,VNPT-AS-VN,VN,VNPT,False,False,False,static.vnpt.vn,0,0,0
 113.200.216.246,13,5,2026-07-12T08:53:16.538263Z,2026-07-29T23:43:19.992267Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Shannxi Province Network,False,False,False,,0,0,0
 114.34.130.221,13,5,2026-11-25T17:02:21.937739Z,2026-12-28T22:22:22.140025Z,AS3462 Data Communication Business Group,HINET,TW,Chunghwa Telecom Co. Ltd.,False,False,False,114-34-130-221.hinet-ip.hinet.net,0,0,0
@@ -2621,7 +2620,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 123.52.202.92,13,5,2026-07-07T23:04:50.181856Z,2026-07-19T13:44:09.389220Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet,False,False,False,,0,0,0
 124.88.174.143,13,5,2026-07-12T08:37:39.064226Z,2026-07-29T13:09:10.203763Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,CNC Group CHINA169 Xinjiang Province Network,False,False,False,,0,0,0
 124.133.10.66,13,5,2026-07-16T03:18:03.881661Z,2026-07-30T01:12:46.893173Z,AS4837 CHINA UNICOM China169 Backbone,CHINA169-Backbone,CN,Jnsjnb,False,False,False,,0,0,0
-125.94.106.195,13,5,2026-10-31T06:15:42.207076Z,2026-10-31T17:21:48.081879Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet GD,False,False,False,,0,0,0
+125.94.106.195,13,5,2026-10-31T06:15:42.207076Z,2026-10-31T17:21:48.081879Z,AS4134 CHINANET BACKBONE,CHINANET-BACKBONE,CN,Chinanet GD,False,False,False,195.106.94.125.broad.sz.gd.dynamic.163data.com.cn,0,0,0
 125.130.102.172,13,5,2026-11-15T02:16:12.446725Z,2026-11-24T00:42:09.592726Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Korea Telecom,False,False,False,,0,0,0
 128.185.12.179,13,5,2026-07-09T21:08:08.333369Z,2026-07-22T17:52:22.482677Z,AS9498 BHARTI Airtel Ltd.,BBIL-AP,IN,Bharti Airtel Limited,False,False,True,,0,0,0
 129.121.141.205,13,5,2026-11-12T13:29:09.049578Z,2026-11-12T13:29:15.999551Z,AS31898 Oracle Corporation,ORACLE-BMC-31898,US,Oracle Corporation,False,False,False,129-121-141-205.unifiedlayer.com,0,0,0
@@ -2635,7 +2634,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 170.245.120.109,13,5,2026-11-19T03:47:06.008395Z,2026-11-19T03:47:13.980435Z,AS263980 G3 Telecom,G3 Telecom,BR,G3 Telecom,False,False,False,109-120-245-170-in-addr-arpa.g3telecompi.com.br,0,0,0
 171.80.15.232,13,5,2026-07-14T16:44:55.846627Z,2026-07-27T12:16:12.597159Z,AS151185 China Telecom,CT-XIANGYANG-IDC2,CN,Chinanet HB,False,False,False,,0,0,0
 171.231.185.92,13,5,2026-08-08T05:52:25.694314Z,2026-08-08T05:56:19.153626Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-171.231.199.113,13,5,2026-07-18T08:27:22.776460Z,2026-07-18T08:30:05.572769Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
+171.231.199.113,13,5,2026-07-18T08:27:22.776460Z,2026-07-18T08:30:05.572769Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 176.53.159.197,13,5,2026-07-01T18:02:26.344303Z,2026-07-12T08:16:28.570840Z,AS154383 ZORNTECH WEB SOLUTIONS,ZWS-AS-AP,TR,BearShield Technologies S.R.O,False,False,False,,0,0,0
 177.43.105.11,13,5,2026-11-23T17:53:35.008564Z,2026-12-07T00:40:00.231486Z,AS18881 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,BR,Global Village Telecom,False,False,False,faculdadeunica.static.gvt.net.br,0,0,0
 177.53.247.76,13,5,2026-11-25T07:39:44.849808Z,2026-12-23T08:26:57.225478Z,AS262481 VERO S.A,VERO S.A,BR,Vero S.A,False,False,False,76.247.53.177.in-addr.arpa.verointernet.com.br,0,0,0
@@ -2710,6 +2709,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 14.48.112.8,12,4,2026-07-18T20:40:39.468541Z,2026-11-17T16:49:10.796788Z,AS4766 Korea Telecom,KIXS-AS-KR,KR,Kornet,False,False,False,,0,0,0
 14.97.77.182,12,4,2026-07-12T14:13:57.563702Z,2026-07-21T22:19:57.805625Z,AS45820 Tata Teleservices ISP AS,TTSL-MEISISP,IN,Tata Teleservices LTD Cdma,False,False,False,,0,0,0
 14.99.116.90,12,4,2026-11-06T21:03:51.842301Z,2026-11-06T21:04:08.374472Z,AS45820 Tata Teleservices ISP AS,TTSL-MEISISP,IN,Tata Teleservices LTD Cdma,False,False,False,,0,0,0
+14.103.50.32,12,4,2026-12-04T03:33:52.739073Z,2026-12-30T06:36:01.089396Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,"Beijing Bitone United Networks Technology Service Co., Ltd.",False,False,False,,0,0,0
 14.103.90.3,12,4,2026-09-19T09:00:42.198605Z,2026-12-06T21:33:27.522560Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,"Beijing Bitone United Networks Technology Service Co., Ltd.",False,False,False,,0,0,0
 14.103.103.211,12,4,2026-09-11T03:00:43.008290Z,2026-10-10T11:06:10.892636Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,"Beijing Bitone United Networks Technology Service Co., Ltd.",False,False,False,,0,0,0
 14.103.107.214,12,4,2026-08-12T19:03:31.266843Z,2026-09-23T20:54:17.856579Z,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",VOLCANO-ENGINE,CN,"Beijing Bitone United Networks Technology Service Co., Ltd.",False,False,False,,0,0,0
@@ -3279,7 +3279,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 171.231.189.154,12,4,2026-08-16T05:59:54.767553Z,2026-08-16T06:03:05.436605Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.194.18,12,4,2026-12-02T18:18:28.868695Z,2026-12-02T18:18:52.165914Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.194.170,12,4,2026-10-09T17:52:48.832638Z,2026-10-09T17:53:10.982047Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
-171.231.195.14,12,4,2026-11-12T07:38:09.226743Z,2026-11-12T07:38:30.002193Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-adsl.viettel.vn,0,0,0
+171.231.195.14,12,4,2026-11-12T07:38:09.226743Z,2026-11-12T07:38:30.002193Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.231.195.149,12,4,2026-10-28T04:18:40.503877Z,2026-10-28T04:18:49.838570Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.243.149.187,12,4,2026-11-07T01:04:44.442439Z,2026-11-07T01:05:00.682276Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
 171.243.149.238,12,4,2026-09-30T07:02:12.017370Z,2026-09-30T07:02:33.376102Z,AS7552 Viettel Group,VIETEL-AS-AP,VN,VIETEL,False,False,False,dynamic-ip-adsl.viettel.vn,0,0,0
@@ -3396,7 +3396,7 @@ ip,reputation_score,honeypot_attempts,first_seen,last_seen,asn,as_name,country,o
 188.168.86.6,12,4,2026-07-11T01:53:41.948303Z,2026-07-16T06:05:06.486955Z,"AS15774 Limited Liability Company ""TTK-Svyaz""",TTK-RTL,RU,ChitaRoute-migrate,False,False,False,,0,0,0
 188.187.56.170,12,4,2026-11-02T11:25:37.419819Z,2026-12-16T22:13:48.374155Z,"AS51570 JSC ""ER-Telecom Holding""",SPB-AS,RU,"JSC ""ER-Telecom Holding"" Saint-Petersburg Branch",False,False,False,188x187x56x170.dynamic.spb.ertelecom.ru,0,0,0
 189.89.8.55,12,4,2026-12-21T17:30:35.384620Z,2026-12-24T12:00:19.693860Z,AS28182 JUPITER PROVEDOR DE INTERNET LTDA,JUPITER PROVEDOR DE INTERNET LTDA,BR,Jupiter Provedor De Internet Ltda,False,False,False,189-89-8-55.jupiterprovedor.com.br,0,0,0
-189.151.34.190,12,4,2026-12-21T18:04:35.108534Z,2026-12-30T21:03:22.221235Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-190-34-151-189-dynamic.prod-infinitum.com.mx,0,2,0
+189.151.34.190,12,4,2026-12-21T18:04:35.108534Z,2026-12-30T21:03:22.221235Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-190-34-151-189-dynamic.prod-infinitum.com.mx,0,0,0
 189.167.227.139,12,4,2026-12-08T04:54:03.893981Z,2026-12-08T04:54:07.200394Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-139-227-167-189-dynamic.prod-infinitum.com.mx,0,0,0
 189.178.29.123,12,4,2026-12-03T15:01:49.526678Z,2026-12-05T21:32:57.192361Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-123-29-178-189-dynamic.prod-infinitum.com.mx,0,0,0
 189.178.50.127,12,4,2026-11-19T15:27:32.340732Z,2026-11-19T15:27:38.982851Z,AS8151 Uninet S.A. de C.V.,UNINET,MX,Gestión de direccionamiento UniNet,False,False,False,dsl-127-50-178-189-dynamic.prod-infinitum.com.mx,0,0,0
