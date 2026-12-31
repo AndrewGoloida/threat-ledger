@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T12:45:07Z",
+ "generated": "2026-12-31T13:00:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3550,
+ "count": 3551,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -20327,6 +20327,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "85.155.14.245",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-11-15T15:22:21.096204Z",
+   "last_seen": "2026-12-31T12:54:29.050817Z",
+   "asn": "AS199457 SolidCore Hosting LTD",
+   "as_name": "SolidCore",
+   "country": "NL",
+   "org": "SolidCore Hosting LTD",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 1,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "85.215.230.198",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21851,7 +21869,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31499,7 +31517,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33677,7 +33695,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36575,7 +36593,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
