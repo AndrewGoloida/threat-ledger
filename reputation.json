@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T19:15:07Z",
+ "generated": "2026-12-31T19:30:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3552,
+ "count": 3553,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -17987,6 +17987,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "111.231.60.55",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-09-20T15:30:00.112761Z",
+   "last_seen": "2026-12-31T19:23:40.545303Z",
+   "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited",
+   "as_name": "TENCENT-NET-AP",
+   "country": "CN",
+   "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "117.34.85.168",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -21869,7 +21887,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31517,7 +31535,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33695,7 +33713,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34361,7 +34379,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
