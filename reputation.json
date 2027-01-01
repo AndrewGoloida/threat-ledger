@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T10:30:07Z",
+ "generated": "2027-01-01T10:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3554,
+ "count": 3555,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -6697,6 +6697,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "50.6.204.156",
+   "reputation_score": 29,
+   "honeypot_attempts": 9,
+   "first_seen": "2026-12-08T05:33:40.040345Z",
+   "last_seen": "2027-01-01T10:41:32.948584Z",
+   "asn": "AS31898 Oracle Corporation",
+   "as_name": "ORACLE-BMC-31898",
+   "country": "US",
+   "org": "Oracle Corporation",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "50-6-204-156.unifiedlayer.com",
+   "creds_tried_count": 7,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -31535,7 +31553,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -58463,7 +58481,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
