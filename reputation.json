@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T17:00:07Z",
+ "generated": "2027-01-01T17:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3556,
+ "count": 3557,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -17555,6 +17555,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "103.103.245.7",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-10-24T02:01:12.074898Z",
+   "last_seen": "2027-01-01T17:00:32.348472Z",
+   "asn": "AS40065 CNSERVERS LLC",
+   "as_name": "CNSERVERS",
+   "country": "HK",
+   "org": "Shatin",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "103.159.2.113",
    "reputation_score": 25,
    "honeypot_attempts": 9,
@@ -21905,7 +21923,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "ppuodsd.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34397,7 +34415,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
