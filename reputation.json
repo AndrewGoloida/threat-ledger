@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T21:15:07Z",
+ "generated": "2027-01-01T21:30:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3559,
+ "count": 3560,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -31589,7 +31589,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33767,7 +33767,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34433,7 +34433,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44731,6 +44731,24 @@
    "is_mobile": false,
    "rdns": "",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "5.202.196.191",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-11-29T03:21:18.859623Z",
+   "last_seen": "2027-01-01T21:24:46.078195Z",
+   "asn": "AS49100 Pishgaman Toseeh Ertebatat Company (Private Joint Stock)",
+   "as_name": "IR-THR-PTE",
+   "country": "IR",
+   "org": "PTS-Network",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58535,7 +58553,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
