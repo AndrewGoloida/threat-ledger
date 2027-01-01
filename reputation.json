@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:30:07Z",
+ "generated": "2027-01-01T00:45:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
  "count": 3553,
@@ -2702,24 +2702,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "77.239.124.158",
-   "reputation_score": 35,
-   "honeypot_attempts": 5,
-   "first_seen": "2026-12-20T04:11:09.451228Z",
-   "last_seen": "2026-12-31T00:59:35.736916Z",
-   "asn": "AS198364 BANATSYNC SRL",
-   "as_name": "BANATSYNC-SRL",
-   "country": "FR",
-   "org": "RocketCloud",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 3,
-   "command_count": 3,
    "download_url_count": 0
   },
   {
@@ -17213,6 +17195,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "77.239.124.158",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-12-20T04:11:09.451228Z",
+   "last_seen": "2026-12-31T00:59:35.736916Z",
+   "asn": "AS198364 BANATSYNC SRL",
+   "as_name": "BANATSYNC-SRL",
+   "country": "FR",
+   "org": "RocketCloud",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "77.239.124.161",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -18000,7 +18000,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18216,7 +18216,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -20358,7 +20358,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -20970,7 +20970,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 1,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -21887,7 +21887,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "phifaxa.cn",
+   "rdns": "knfcwki.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -22932,7 +22932,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "donkontur.ru",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -33713,7 +33713,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "mail.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34379,7 +34379,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
+   "rdns": "invtfm5.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36611,7 +36611,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -47808,7 +47808,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "abts-mp-dynamic-196.254.70.182.airtelbroadband.in",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58734,7 +58734,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "2-164-169-152.fibertel.com.ar",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
