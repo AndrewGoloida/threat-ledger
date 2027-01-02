@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T09:30:08Z",
+ "generated": "2027-01-02T09:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3573,
+ "count": 3574,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -8783,7 +8783,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -19841,6 +19841,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "45.194.92.73",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-26T19:13:28.612943Z",
+   "last_seen": "2027-01-02T09:44:17.216605Z",
+   "asn": "AS215925 VPSVAULT.HOST LTD",
+   "as_name": "VPSVAULTHOST",
+   "country": "CA",
+   "org": "East Coast Host",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "45.225.135.30",
    "reputation_score": 24,
    "honeypot_attempts": 4,
@@ -21995,7 +22013,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33839,7 +33857,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -41219,7 +41237,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-abo.pool-182-53.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -60569,7 +60587,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-eck.pool-182-52.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
