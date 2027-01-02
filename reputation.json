@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T00:00:07Z",
+ "generated": "2027-01-02T00:15:06Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3562,
+ "count": 3563,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -2846,24 +2846,6 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
-   "download_url_count": 0
-  },
-  {
-   "ip": "180.76.229.30",
-   "reputation_score": 35,
-   "honeypot_attempts": 5,
-   "first_seen": "2026-11-28T00:29:27.611069Z",
-   "last_seen": "2027-01-01T20:41:20.698008Z",
-   "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   "as_name": "Baidu",
-   "country": "CN",
-   "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   "is_hosting": true,
-   "is_proxy": false,
-   "is_mobile": false,
-   "rdns": "",
-   "creds_tried_count": 2,
-   "command_count": 2,
    "download_url_count": 0
   },
   {
@@ -6732,7 +6714,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "50-6-204-156.unifiedlayer.com",
-   "creds_tried_count": 7,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -17586,7 +17568,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -18406,6 +18388,24 @@
    "honeypot_attempts": 5,
    "first_seen": "2026-10-20T01:15:43.154111Z",
    "last_seen": "2026-10-28T14:50:03.067901Z",
+   "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "as_name": "Baidu",
+   "country": "CN",
+   "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "180.76.229.30",
+   "reputation_score": 25,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-11-28T00:29:27.611069Z",
+   "last_seen": "2027-01-01T20:41:20.698008Z",
    "asn": "AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",
    "as_name": "Baidu",
    "country": "CN",
@@ -21941,7 +21941,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "ppuodsd.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -25470,7 +25470,7 @@
    "is_proxy": true,
    "is_mobile": false,
    "rdns": "v160-251-231-65.m6tz.static.cnode.jp",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -31607,7 +31607,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33785,7 +33785,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36683,7 +36683,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -44766,7 +44766,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47610,7 +47610,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -47719,6 +47719,24 @@
    "is_mobile": false,
    "rdns": "76.247.53.177.in-addr.arpa.verointernet.com.br",
    "creds_tried_count": 0,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "178.49.109.109",
+   "reputation_score": 13,
+   "honeypot_attempts": 5,
+   "first_seen": "2026-10-26T16:46:56.566881Z",
+   "last_seen": "2027-01-02T00:07:11.692606Z",
+   "asn": "AS31200 Novotelecom Ltd",
+   "as_name": "NTK",
+   "country": "RU",
+   "org": "Novotelecom ltd.",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "l49-109-109.novotelecom.ru",
+   "creds_tried_count": 2,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -56502,7 +56520,7 @@
    "is_proxy": false,
    "is_mobile": true,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -58571,7 +58589,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.sd4510.com.tw",
+   "rdns": "www.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -60138,7 +60156,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
@@ -61326,7 +61344,7 @@
    "is_proxy": false,
    "is_mobile": false,
    "rdns": "customer-187-141-109-234-sta.uninet-ide.com.mx",
-   "creds_tried_count": 2,
+   "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
   },
