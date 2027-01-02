@@ -1,8 +1,8 @@
 # threat-ledger - SSH honeypot blocklist
 # SSH brute-force source IPs captured on a honeypot. Plain list, one IP per line.
-# Generated: 2027-01-02T00:30:06Z
+# Generated: 2027-01-02T02:30:06Z
 # Criteria: more than 3 login attempts, seen within 365 days
-# Entries: 3564
+# Entries: 3566
 #
 1.212.225.99
 1.214.214.114
@@ -551,6 +551,7 @@
 45.232.225.49
 45.251.34.198
 45.255.125.243
+45.255.133.76
 46.6.127.33
 46.8.224.240
 46.8.245.94
@@ -3265,6 +3266,7 @@
 202.145.0.61
 202.152.148.30
 202.152.201.166
+202.164.149.101
 202.165.15.132
 202.165.22.173
 202.165.25.206
