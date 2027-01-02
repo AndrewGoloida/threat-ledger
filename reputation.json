@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T16:30:07Z",
+ "generated": "2027-01-02T16:45:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3579,
+ "count": 3580,
  "records": [
   {
    "ip": "77.239.124.233",
@@ -8801,7 +8801,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -23315,6 +23315,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "213.202.255.105",
+   "reputation_score": 24,
+   "honeypot_attempts": 4,
+   "first_seen": "2027-01-02T03:57:27.181108Z",
+   "last_seen": "2027-01-02T16:43:25.076547Z",
+   "asn": "AS24961 WIIT AG",
+   "as_name": "MYLOC-AS",
+   "country": "DE",
+   "org": "myLoc managed IT AG",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "vps2444100.dedi.server-hosting.expert",
+   "creds_tried_count": 4,
+   "command_count": 0,
+   "download_url_count": 0
+  },
+  {
    "ip": "216.10.11.59",
    "reputation_score": 24,
    "honeypot_attempts": 16,
@@ -31535,7 +31553,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "static.reserve.wtt.net.hk",
+   "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36809,7 +36827,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "hoangmin1-35045-40151.tino",
+   "rdns": "infoczof-4961-41965.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
