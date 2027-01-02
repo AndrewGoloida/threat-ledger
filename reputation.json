@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T14:00:06Z",
+ "generated": "2027-01-02T14:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3577,
+ "count": 3578,
  "records": [
   {
    "ip": "77.239.124.233",
@@ -17483,6 +17483,24 @@
    "download_url_count": 0
   },
   {
+   "ip": "99.213.58.119",
+   "reputation_score": 25,
+   "honeypot_attempts": 7,
+   "first_seen": "2026-09-04T10:16:25.072939Z",
+   "last_seen": "2027-01-02T14:01:59.396095Z",
+   "asn": "AS812 Rogers Communications Canada Inc.",
+   "as_name": "ROGERS-COMMUNICATIONS",
+   "country": "CA",
+   "org": "Rogers Cable Inc. FLFRD",
+   "is_hosting": false,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 4,
+   "download_url_count": 0
+  },
+  {
    "ip": "101.36.116.204",
    "reputation_score": 25,
    "honeypot_attempts": 5,
@@ -31715,7 +31733,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "2-55-122-202.orange.net.il",
+   "rdns": "31-154-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33893,7 +33911,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -34559,7 +34577,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "invtfm5.ma",
+   "rdns": "adsl-32-46-192-81.adsl.iam.net.ma",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -36791,7 +36809,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "infoczof-4961-41965.tino",
+   "rdns": "hoangmin1-35045-40151.tino",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -58805,7 +58823,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "www.sd4510.com.tw",
+   "rdns": "mail.sd4510.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
