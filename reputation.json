@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T07:00:07Z",
+ "generated": "2027-01-02T07:15:07Z",
  "source": "Cowrie SSH honeypot (AndrewGoloida)",
  "note": "IPs observed making repeated unauthenticated SSH login attempts. Passive enrichment + first-party activity counts; no scan-back.",
- "count": 3572,
+ "count": 3573,
  "records": [
   {
    "ip": "2.57.121.25",
@@ -3638,6 +3638,24 @@
    "rdns": "",
    "creds_tried_count": 0,
    "command_count": 0,
+   "download_url_count": 0
+  },
+  {
+   "ip": "185.136.205.177",
+   "reputation_score": 34,
+   "honeypot_attempts": 4,
+   "first_seen": "2026-12-20T02:58:35.147459Z",
+   "last_seen": "2027-01-02T07:03:56.482496Z",
+   "asn": "AS203377 Mehmet Uzunca",
+   "as_name": "FiberNET-Teknoloji-LTD",
+   "country": "TR",
+   "org": "Mehmet Uzunca",
+   "is_hosting": true,
+   "is_proxy": false,
+   "is_mobile": false,
+   "rdns": "",
+   "creds_tried_count": 2,
+   "command_count": 6,
    "download_url_count": 0
   },
   {
@@ -8765,7 +8783,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "",
+   "rdns": "node-1byh.pool-180-180.dynamic.nt-isp.net",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -21977,7 +21995,7 @@
    "is_hosting": true,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "knfcwki.cn",
+   "rdns": "phifaxa.cn",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -31643,7 +31661,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": true,
-   "rdns": "31-154-122-202.orange.net.il",
+   "rdns": "2-55-122-202.orange.net.il",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
@@ -33821,7 +33839,7 @@
    "is_hosting": false,
    "is_proxy": false,
    "is_mobile": false,
-   "rdns": "mail.lmresort.com.tw",
+   "rdns": "dns.lmresort.com.tw",
    "creds_tried_count": 0,
    "command_count": 0,
    "download_url_count": 0
